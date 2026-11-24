@@ -1415,7 +1415,7 @@
     {
       "id": "community-survey",
       "name": "Custom community survey",
-      "value": "Your questions in front of 3,600+ engineering leaders in CEE. Results plus a short readout.",
+      "value": "Your questions in front of 3,700+ engineering leaders in CEE. Results plus a short readout.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -1444,7 +1444,7 @@
     {
       "id": "research-report",
       "name": "Co-branded research report",
-      "value": "For example State of CEE Product and Engineering Leadership: a survey across 3,600+ leaders plus named interviews, shared across all ELC channels.",
+      "value": "For example State of CEE Product and Engineering Leadership: a survey across 3,700+ leaders plus named interviews, shared across all ELC channels.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -2211,7 +2211,7 @@
         "cadence": "monthly"
       },
       "name": "ELC community Slack",
-      "value": "Ask the room before you decide. 3,600+ leaders on the other end, answers usually land in hours.",
+      "value": "Ask the room before you decide. 3,700+ leaders on the other end, answers usually land in hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2553,13 +2553,13 @@
     {
       "id": "media-features",
       "name": "Stories in partner media",
-      "value": "Your story placed with Wired, Forbes, Husta or The Recursive. Priced per placement.",
+      "value": "Your story in Forbes, Wired, Hospodářské noviny or Lupa.cz, also Husta or The Recursive. €4,000 per article, per outlet.",
       "category": "addon-content",
       "interests": [
         "hiring",
         "product"
       ],
-      "price_display": "on_request",
+      "price_display": "per_article",
       "tiers": {
         "visibility": {
           "role": "addon",
@@ -2570,7 +2570,8 @@
           "price": 0
         }
       },
-      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
+      "notes": "[redacted for the public repo — internal pricing rationale, not published]",
+      "unit_price": 4000
     },
     {
       "id": "starter-circle-seats",
@@ -3225,7 +3226,7 @@
         "Which platforms teams plan to leave"
       ],
       "outcomes": [
-        "3,600+ members in the pool, 69% Manager+ · 21% Senior/Staff IC"
+        "3,700+ members in the pool, 69% Manager+ · 21% Senior/Staff IC"
       ],
       "price": 4000,
       "lead_time": "1 month",
