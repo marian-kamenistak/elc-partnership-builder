@@ -255,7 +255,7 @@ async function runTool(env: ChatEnv, name: string, input: any, side: SideEvent[]
 		case "book_intro_call": {
 			side.push({ type: "suggestions", chips: ["Book the intro call", "Back to the package", "Start with the free layer"] });
 			return {
-				booking_url: "https://app.reclaim.ai/m/meet-marian/now",
+				booking_url: "https://www.engineeringleaders.io/partner-call",
 				what: "Direct calendar booking, 30 minutes with Marian. The conversation starts from whatever was built here.",
 				also: "Not ready for either? The free layer runs today, no invoice: https://www.engineeringleaders.io/partner/membership/free/",
 			};
@@ -318,7 +318,7 @@ export async function handleChat(request: Request, env: ChatEnv, ctx?: Execution
 		new Response(sse({ type: "error", message }) + sse({ type: "done" }), { status, headers });
 
 	if ((env.CHAT_ENABLED ?? "true") === "false") {
-		return fail("The chat is asleep right now. Book a call instead: https://app.reclaim.ai/m/meet-marian/now", 503);
+		return fail("The chat is asleep right now. Book a call instead: https://www.engineeringleaders.io/partner-call", 503);
 	}
 	if (!env.ANTHROPIC_API_KEY) return fail("chat_not_configured", 503);
 
@@ -364,7 +364,7 @@ export async function handleChat(request: Request, env: ChatEnv, ctx?: Execution
 	// ── input caps ────────────────────────────────────────────────────────────────────────────
 	let messages: { role: "user" | "assistant"; content: any }[] = Array.isArray(body.messages) ? body.messages : [];
 	if (!messages.length) return fail("empty_messages");
-	if (messages.length > MAX_MESSAGES) return fail("This conversation is long enough — book the call: https://app.reclaim.ai/m/meet-marian/now");
+	if (messages.length > MAX_MESSAGES) return fail("This conversation is long enough — book the call: https://www.engineeringleaders.io/partner-call");
 	messages = messages.slice(-KEEP_LAST).map((m) => ({
 		role: m.role === "assistant" ? "assistant" : "user",
 		content: typeof m.content === "string" ? m.content.slice(0, MAX_CHARS) : m.content,

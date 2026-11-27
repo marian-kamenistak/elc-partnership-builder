@@ -142,6 +142,68 @@ export function extractMeetingId(o: unknown): string {
 	return "unknown";
 }
 
+/**
+ * Match the booker to an Attio person -> company -> elc_partners_queue entry and write `marker`
+ * into queue_notes. Shared by the Reclaim and Cal.com hooks. `replaces` (optional) is the marker of
+ * an earlier booking to rewrite in place (reschedule). Returns a short status string for Slack.
+ */
+export async function markPartnerQueue(env: ReclaimEnv, email: string, marker: string, replaces?: string): Promise<string> {
+	let attioNote = "attio_skipped";
+	if (env.ATTIO_TOKEN) {
+		try {
+			const headers = { Authorization: `Bearer ${env.ATTIO_TOKEN}`, "content-type": "application/json" };
+			const personRes = await fetch("https://api.attio.com/v2/objects/people/records/query", {
+				method: "POST",
+				headers,
+				body: JSON.stringify({ filter: { email_addresses: email }, limit: 1 }),
+			});
+			const person: any = personRes.ok ? await personRes.json().catch(() => ({ data: [] })) : { data: [] };
+			const personId: string | undefined = person?.data?.[0]?.id?.record_id;
+			const companyRef = person?.data?.[0]?.values?.company?.[0]?.target_record_id;
+			if (companyRef) {
+				const entriesRes = await fetch(`https://api.attio.com/v2/objects/companies/records/${companyRef}/entries?limit=100`, {
+					headers: { Authorization: `Bearer ${env.ATTIO_TOKEN}` },
+				});
+				const entries: any = entriesRes.ok ? await entriesRes.json().catch(() => ({ data: [] })) : { data: [] };
+				const queueEntry = (entries.data ?? []).find((e: any) => e.list_api_slug === "elc_partners_queue");
+				if (queueEntry) {
+					const entryRes = await fetch(`https://api.attio.com/v2/lists/elc_partners_queue/entries/${queueEntry.entry_id}`, {
+						headers: { Authorization: `Bearer ${env.ATTIO_TOKEN}` },
+					});
+					const entry: any = entryRes.ok ? await entryRes.json().catch(() => null) : null;
+					const existingNotes: string = entry?.data?.entry_values?.queue_notes?.[0]?.value ?? "";
+					if (existingNotes.includes(marker)) {
+						attioNote = "already_marked"; // idempotency: repeat delivery, same meeting
+					} else if (replaces && existingNotes.includes(replaces)) {
+						// Reschedule: rewrite the old booking's line in place instead of adding a second "booked".
+						const patch = await fetch(`https://api.attio.com/v2/lists/elc_partners_queue/entries/${queueEntry.entry_id}`, {
+							method: "PATCH",
+							headers,
+							body: JSON.stringify({ data: { entry_values: { queue_notes: existingNotes.replace(replaces, marker) } } }),
+						});
+						attioNote = patch.ok ? "queue_updated" : `queue_patch_failed_${patch.status}`;
+					} else {
+						const patch = await fetch(`https://api.attio.com/v2/lists/elc_partners_queue/entries/${queueEntry.entry_id}`, {
+							method: "PATCH",
+							headers,
+							body: JSON.stringify({ data: { entry_values: { queue_notes: `${existingNotes}\n${marker} — ${email}`.trim() } } }),
+						});
+						attioNote = patch.ok ? "queue_marked" : `queue_patch_failed_${patch.status}`;
+					}
+				} else {
+					attioNote = "no_queue_entry";
+				}
+			} else {
+				attioNote = personId ? "person_without_company" : "person_not_found";
+			}
+		} catch (e) {
+			console.error("[RECLAIM_HOOK_ATTIO]", String(e));
+			attioNote = "attio_exception";
+		}
+	}
+	return attioNote;
+}
+
 export async function handleReclaimHook(request: Request, env: ReclaimEnv): Promise<Response> {
 	const ok = (msg: string) => new Response(JSON.stringify({ ok: true, note: msg }), { status: 200, headers: { "content-type": "application/json" } });
 	const raw = await request.text();
@@ -204,52 +266,7 @@ export async function handleReclaimHook(request: Request, env: ReclaimEnv): Prom
 	}
 
 	// ── Attio: person by email → company → partners-queue entry → append the booked line ──────
-	let attioNote = "attio_skipped";
-	if (env.ATTIO_TOKEN) {
-		try {
-			const headers = { Authorization: `Bearer ${env.ATTIO_TOKEN}`, "content-type": "application/json" };
-			const personRes = await fetch("https://api.attio.com/v2/objects/people/records/query", {
-				method: "POST",
-				headers,
-				body: JSON.stringify({ filter: { email_addresses: email }, limit: 1 }),
-			});
-			const person: any = personRes.ok ? await personRes.json().catch(() => ({ data: [] })) : { data: [] };
-			const personId: string | undefined = person?.data?.[0]?.id?.record_id;
-			const companyRef = person?.data?.[0]?.values?.company?.[0]?.target_record_id;
-			if (companyRef) {
-				const entriesRes = await fetch(`https://api.attio.com/v2/objects/companies/records/${companyRef}/entries?limit=100`, {
-					headers: { Authorization: `Bearer ${env.ATTIO_TOKEN}` },
-				});
-				const entries: any = entriesRes.ok ? await entriesRes.json().catch(() => ({ data: [] })) : { data: [] };
-				const queueEntry = (entries.data ?? []).find((e: any) => e.list_api_slug === "elc_partners_queue");
-				if (queueEntry) {
-					const entryRes = await fetch(`https://api.attio.com/v2/lists/elc_partners_queue/entries/${queueEntry.entry_id}`, {
-						headers: { Authorization: `Bearer ${env.ATTIO_TOKEN}` },
-					});
-					const entry: any = entryRes.ok ? await entryRes.json().catch(() => null) : null;
-					const existingNotes: string = entry?.data?.entry_values?.queue_notes?.[0]?.value ?? "";
-					const marker = `Call booked (Reclaim meeting ${meetingId})`;
-					if (existingNotes.includes(marker)) {
-						attioNote = "already_marked"; // idempotency: repeat delivery, same meeting
-					} else {
-						const patch = await fetch(`https://api.attio.com/v2/lists/elc_partners_queue/entries/${queueEntry.entry_id}`, {
-							method: "PATCH",
-							headers,
-							body: JSON.stringify({ data: { entry_values: { queue_notes: `${existingNotes}\n${marker} — ${email}`.trim() } } }),
-						});
-						attioNote = patch.ok ? "queue_marked" : `queue_patch_failed_${patch.status}`;
-					}
-				} else {
-					attioNote = "no_queue_entry";
-				}
-			} else {
-				attioNote = personId ? "person_without_company" : "person_not_found";
-			}
-		} catch (e) {
-			console.error("[RECLAIM_HOOK_ATTIO]", String(e));
-			attioNote = "attio_exception";
-		}
-	}
+	const attioNote = await markPartnerQueue(env, email, `Call booked (Reclaim meeting ${meetingId})`);
 
 	await postSlack(
 		env,
@@ -258,7 +275,7 @@ export async function handleReclaimHook(request: Request, env: ReclaimEnv): Prom
 	return ok(`processed: ${attioNote}`);
 }
 
-async function postSlack(env: ReclaimEnv, text: string, channel?: string): Promise<void> {
+export async function postSlack(env: ReclaimEnv, text: string, channel?: string): Promise<void> {
 	const target = channel || env.SLACK_PARTNERS_CHANNEL;
 	if (!env.SLACK_BOT_TOKEN_ELC || !target) return;
 	const send = async (ch: string) => {

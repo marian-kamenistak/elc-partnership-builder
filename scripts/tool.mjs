@@ -130,7 +130,7 @@ const TOOLS = {
 
 	book_intro_call: ({ preset_id, item_ids } = {}) => {
 		const base = {
-			booking_url: "https://app.reclaim.ai/m/meet-marian/now",
+			booking_url: "https://www.engineeringleaders.io/partner-call",
 			what: "Direct calendar booking, 30 minutes with Marian. No form before it, no qualification call script — the conversation starts from whatever was built here.",
 			also: "Not ready for either? The free layer runs today, no invoice: https://www.engineeringleaders.io/partner/membership/free/",
 		};
@@ -181,7 +181,7 @@ const TOOLS = {
 			offer_email_sent_to: email,
 			would_have_recorded: { name, company, kpis: kpis ?? null, visibility_interest: visibility_interest ?? null },
 			next_step:
-				"The offer is in their inbox and Marian has the same list. The discounted figure becomes the contract price on the confirmation call: https://app.reclaim.ai/m/meet-marian/now",
+				"The offer is in their inbox and Marian has the same list. The discounted figure becomes the contract price on the confirmation call: https://www.engineeringleaders.io/partner-call",
 		});
 	},
 };

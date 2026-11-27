@@ -479,7 +479,7 @@ export function renderSubmitted(o: {
 		);
 	}
 	if (o.test) out.push("Test mode: a test name was detected, so emails were sent and the CRM was untouched.");
-	out.push("The quoted figure becomes the contract price on the confirmation call, and booking it is the real close: https://app.reclaim.ai/m/meet-marian/now");
+	out.push("The quoted figure becomes the contract price on the confirmation call, and booking it is the real close: https://www.engineeringleaders.io/partner-call");
 	out.push(
 		"Next: share the confirmation and the booking link. Then make ONE optional ask: would they post publicly about building their ELC membership through AI? It is not a condition of anything.",
 	);

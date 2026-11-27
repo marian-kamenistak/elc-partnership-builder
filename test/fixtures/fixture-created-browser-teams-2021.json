@@ -1,0 +1,162 @@
+{
+ "triggerEvent": "BOOKING_CREATED",
+ "createdAt": "2026-11-27T20:50:15.064Z",
+ "payload": {
+  "bookerUrl": "https://cal.com",
+  "bookerOrganizationId": null,
+  "title": "Marian and Calcom Browser - Mentoring open door",
+  "startTime": "2026-12-02T13:30:00.000Z",
+  "endTime": "2026-12-02T14:00:00.000Z",
+  "additionalNotes": "",
+  "type": "mentoring",
+  "eventTypeTitle": "\ud83d\ude80 Mentoring open door",
+  "description": "Hey, I'm Marian.\n\nI help engineering leaders grow faster, from first-time managers to CTOs. Since 2019: 3,400+ mentoring sessions with 300+ leaders, average review 9.2/10.\n\nThis 30-min intro is simple:\n\n\u25b7 You tell me what's going on and what you're trying to figure out.\n\u25b7 I explain how I work (we set 1\u20132 concrete goals, small homework, mix of mentoring and coaching).\n\u25b7 We check if there's a fit. This only works if it's win-win.\n\nBuilt your offer with my AI wizard? Paste the claim code (AI16-...) into the booking note \u2014 that's what locks your price: https://marian.coach/pricing/\n\nNo prep needed. Everything we discuss stays between us.\n\nFull FAQ: https://www.marian.coach/\n\n\nLooking forward to meeting you.\nMy phone: +420 736 519 879\n",
+  "eventTypeId": 8094478,
+  "hideCalendarNotes": false,
+  "hideCalendarEventDetails": false,
+  "privateNoteEnabled": false,
+  "privateNoteMode": null,
+  "privateNoteTemplate": null,
+  "hideOrganizerEmail": false,
+  "schedulingType": null,
+  "seatsPerTimeSlot": null,
+  "seatsShowAttendees": true,
+  "seatsShowAvailabilityCount": true,
+  "customReplyToEmail": null,
+  "disableRescheduling": false,
+  "disableReschedulingScope": "HOST_AND_ATTENDEE",
+  "disableCancelling": false,
+  "disableCancellingScope": "HOST_AND_ATTENDEE",
+  "organizer": {
+   "id": 3529270,
+   "name": "Marian Kamenistak",
+   "email": "marian@engineeringleaders.io",
+   "username": "meet-marian",
+   "timeZone": "Europe/Prague",
+   "language": {
+    "locale": "en"
+   },
+   "timeFormat": "h:mma",
+   "utcOffset": 60
+  },
+  "organizerCalendarReminderMinutes": 10,
+  "attendees": [
+   {
+    "name": "Calcom Browser",
+    "email": "marian+calcomtest2@kamenistak.com",
+    "timeZone": "Europe/Prague",
+    "language": {
+     "locale": "en"
+    },
+    "phoneNumber": null,
+    "bookingSeat": null,
+    "utcOffset": 60,
+    "firstName": "Calcom",
+    "lastName": "Browser"
+   }
+  ],
+  "customInputs": {},
+  "responses": {
+   "name": {
+    "label": "your_name",
+    "value": "Calcom Browser",
+    "isHidden": false
+   },
+   "email": {
+    "label": "email_address",
+    "value": "marian+calcomtest2@kamenistak.com",
+    "isHidden": false
+   },
+   "location": {
+    "label": "location",
+    "value": {
+     "value": "integrations:office365_video",
+     "optionValue": ""
+    },
+    "isHidden": false
+   },
+   "title": {
+    "label": "what_is_this_meeting_about",
+    "isHidden": true
+   },
+   "notes": {
+    "label": "additional_notes",
+    "isHidden": false
+   },
+   "guests": {
+    "label": "additional_guests",
+    "value": [],
+    "isHidden": false
+   },
+   "rescheduleReason": {
+    "label": "reason_for_reschedule",
+    "isHidden": false
+   }
+  },
+  "userFieldsResponses": {},
+  "location": "integrations:office365_video",
+  "iCalUID": "53TQ7mtHrsiUaehT2Ldn6B@Cal.com",
+  "iCalSequence": 0,
+  "requiresConfirmation": false,
+  "oneTimePassword": null,
+  "platformClientId": "",
+  "platformRescheduleUrl": "",
+  "platformCancelUrl": "",
+  "platformBookingUrl": "",
+  "uid": "53TQ7mtHrsiUaehT2Ldn6B",
+  "organizationId": null,
+  "hashedLink": null,
+  "cancellationReason": null,
+  "rejectionReason": null,
+  "hideBranding": false,
+  "videoCallData": {
+   "type": "office365_video",
+   "id": "MSo2MjhjOGFjNy01MzE0LTQ1YWQtOGQ1MS02OTNkNDQ4MzQ5ZjIqMCoqMTk6bWVldGluZ19NMkZqT1dFMk1USXRNamMxTkMwMFpHVTJMVGxrTldZdE1EWXhObVV5TnpNeU9UTmxAdGhyZWFkLnYy",
+   "password": "",
+   "url": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2FjOWE2MTItMjc1NC00ZGU2LTlkNWYtMDYxNmUyNzMyOTNl%40thread.v2/0?context=%7b%22Tid%22%3a%224e0bf8fa-fafd-4bed-8806-e7c78f2fd693%22%2c%22Oid%22%3a%22628c8ac7-5314-45ad-8d51-693d448349f2%22%7d"
+  },
+  "appsStatus": [
+   {
+    "appName": "Microsoft 365/Teams (Requires work/school account)",
+    "type": "office365_video",
+    "success": 1,
+    "failures": 0,
+    "errors": []
+   },
+   {
+    "appName": "Google Calendar",
+    "type": "google_calendar",
+    "success": 1,
+    "failures": 0,
+    "errors": []
+   }
+  ],
+  "destinationCalendar": [
+   {
+    "id": 1845921,
+    "integration": "google_calendar",
+    "externalId": "marian@engineeringleaders.io",
+    "primaryEmail": "marian@engineeringleaders.io",
+    "userId": 3529270,
+    "credentialId": 2963464,
+    "delegationCredentialId": null,
+    "customCalendarReminder": 10
+   }
+  ],
+  "bookingId": 29600051,
+  "status": "ACCEPTED",
+  "eventTitle": "\ud83d\ude80 Mentoring open door",
+  "eventDescription": "Hey, I'm Marian.\n\nI help engineering leaders grow faster, from first-time managers to CTOs. Since 2019: 3,400+ mentoring sessions with 300+ leaders, average review 9.2/10.\n\nThis 30-min intro is simple:\n\n\u25b7 You tell me what's going on and what you're trying to figure out.\n\u25b7 I explain how I work (we set 1\u20132 concrete goals, small homework, mix of mentoring and coaching).\n\u25b7 We check if there's a fit. This only works if it's win-win.\n\nBuilt your offer with my AI wizard? Paste the claim code (AI16-...) into the booking note \u2014 that's what locks your price: https://marian.coach/pricing/\n\nNo prep needed. Everything we discuss stays between us.\n\nFull FAQ: https://www.marian.coach/\n\n\nLooking forward to meeting you.\nMy phone: +420 736 519 879\n",
+  "price": 0,
+  "currency": "usd",
+  "length": 30,
+  "assignmentReason": [],
+  "metadata": {
+   "attr": "fedcba9876543210",
+   "item": "intro",
+   "claim": "MC-261127-BROWSER1",
+   "videoCallUrl": "https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2FjOWE2MTItMjc1NC00ZGU2LTlkNWYtMDYxNmUyNzMyOTNl%40thread.v2/0?context=%7b%22Tid%22%3a%224e0bf8fa-fafd-4bed-8806-e7c78f2fd693%22%2c%22Oid%22%3a%22628c8ac7-5314-45ad-8d51-693d448349f2%22%7d"
+  },
+  "platformOAuthClientId": null
+ }
+}

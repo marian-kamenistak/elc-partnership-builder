@@ -23,6 +23,7 @@
 	"secrets_store_secrets": [
 		{ "binding": "CHAT_TURNSTILE_SECRET", "store_id": "e5f76638e1054323adf7fda88007bd94", "secret_name": "PARTNER_CHAT_TURNSTILE_SECRET" },
 		{ "binding": "RECLAIM_WEBHOOK_SECRET", "store_id": "e5f76638e1054323adf7fda88007bd94", "secret_name": "RECLAIM_WEBHOOK_SECRET" },
+		{ "binding": "CALCOM_WEBHOOK_SECRET", "store_id": "e5f76638e1054323adf7fda88007bd94", "secret_name": "CALCOM_WEBHOOK_SECRET" },
 	],
 	"name": "elc-partnership-builder",
 	"main": "src/index.ts",

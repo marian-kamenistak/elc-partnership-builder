@@ -20,6 +20,7 @@ import { handleApi } from "./api";
 import { handleChat, type ChatEnv } from "./chat";
 import { POSTHOG_KEY } from "./llm-analytics";
 import { handleReclaimHook, type ReclaimEnv } from "./reclaim";
+import { handleBookingHook, type BookingEnv } from "./booking";
 import { resolveSecrets } from "./lib/read-secret";
 import { aiDiscount, availableItems, discountFor, eur, isCreditPreset, journeyItemsFor, meta, ONEOFF_IDS, PRESET_IDS, presetById, quoteOneoffs, resolveBasket } from "./core/catalog";
 import { reachOptions } from "./core/reach";
@@ -479,7 +480,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 					// branch below; only supplied-and-wrong arguments are an error.
 					if (!parsed.ok && !parsed.probe) return guidance(parsed);
 					const { preset_id, item_ids } = parsed.ok ? parsed.data : { preset_id: undefined, item_ids: undefined };
-					const bookingUrl = "https://app.reclaim.ai/m/meet-marian/now";
+					const bookingUrl = "https://www.engineeringleaders.io/partner-call";
 					const freeUrl = "https://www.engineeringleaders.io/partner/membership/free/";
 					if (!preset_id || !item_ids?.length) return reply(renderBook({ bookingUrl, freeUrl }));
 					const preset = presetById(preset_id);
@@ -605,7 +606,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 					if (!success) {
 						return errorResult({
 							error: "rate_limited",
-							message: `Too many submissions from this connection. Wait a minute, or book a call directly: https://app.reclaim.ai/m/meet-marian/now`,
+							message: `Too many submissions from this connection. Wait a minute, or book a call directly: https://www.engineeringleaders.io/partner-call`,
 						});
 					}
 				}
@@ -702,7 +703,7 @@ const TOOL_DOCS: ToolDoc[] = [
 // answers invalid-input-secret and fails the gate CLOSED) or an HMAC check.
 // CHAT_SESSION_SECRET is deliberately absent: it is unmanaged, Cloudflare-only, and stays a
 // plain Worker secret. readSecret passes plain strings through untouched either way.
-const STORE_BACKED_SECRETS = ["CHAT_TURNSTILE_SECRET", "RECLAIM_WEBHOOK_SECRET"] as const;
+const STORE_BACKED_SECRETS = ["CHAT_TURNSTILE_SECRET", "RECLAIM_WEBHOOK_SECRET", "CALCOM_WEBHOOK_SECRET"] as const;
 
 async function handleFetch(request: Request, env: Env, ctx: ExecutionContext) {
 	env = (await resolveSecrets(env as unknown as Record<string, unknown>, STORE_BACKED_SECRETS)) as unknown as Env;
@@ -730,6 +731,17 @@ async function handleFetch(request: Request, env: Env, ctx: ExecutionContext) {
 			});
 		}
 		return handleReclaimHook(request, env as unknown as ReclaimEnv);
+	}
+
+	// Cal.com booking webhook (2026-11-27): POST-only, HMAC-signed (x-cal-signature-256), log-only until the secret is set.
+	if (path === "/mcp/partnership/booking-hook") {
+		if (request.method !== "POST") {
+			return new Response(JSON.stringify({ ok: false, error: "use_post" }), {
+				status: 405,
+				headers: { "content-type": "application/json; charset=utf-8" },
+			});
+		}
+		return handleBookingHook(request, env as unknown as BookingEnv);
 	}
 
 	if (path === "/mcp/partnership/chat") {
