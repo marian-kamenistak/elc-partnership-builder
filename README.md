@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.engineeringleaders%2Felc--partnership--builder-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=elc-partnership-builder)
-[![Smithery](https://img.shields.io/badge/Smithery-engineeringleaders%2Felc--partnership--builder-8A2BE2)](https://smithery.ai/servers/engineeringleaders/elc-partnership-builder)
+[![mcptry](https://mcptry.com/badge/io.engineeringleaders/elc-partnership-builder)](https://mcptry.com/servers/io.engineeringleaders/elc-partnership-builder)
 
 "What does it cost to partner with an engineering community in Central Europe, and what do we get month by month?"
 
