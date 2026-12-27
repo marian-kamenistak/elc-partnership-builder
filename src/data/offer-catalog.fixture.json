@@ -2246,6 +2246,22 @@
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
     },
     {
+      "id": "team-seats-ai-coach",
+      "name": "Marian AI Coach for each seat",
+      "value": "Marian AI Coach for 12 months for each named employee, in Claude, ChatGPT, Copilot or the browser: a coach for the weeks between meetups. EUR 240 a seat a year on top of the seat, so a seat with the coach is EUR 489.",
+      "category": "addon-development",
+      "interests": [
+        "talent"
+      ],
+      "tiers": {
+        "team-seats": {
+          "role": "addon",
+          "price": 1200
+        }
+      },
+      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
+    },
+    {
       "id": "cand-bundle-ladder",
       "name": "Published multi-event and multi-year ladder",
       "value": "A public discount schedule that prices commitment: better rate for community plus conference signed together, better rate for multi-year, never retroactive, never on year one alone.",
@@ -2934,6 +2950,17 @@
       "price": 29,
       "unit": "per_meetup",
       "status": "pilot"
+    },
+    {
+      "id": "member-plus",
+      "audience": "b2c",
+      "name": "Member Plus",
+      "value": "A held seat at the ELC meetups in your city for a year, plus Marian AI Coach for 12 months. For people who can come to the meetups; AI Coach alone stays at EUR 32 a month on marian.coach.",
+      "price": 489,
+      "unit": "per_year",
+      "status": "live",
+      "cta_url": "https://www.engineeringleaders.io/members/#plus",
+      "checkout_url": "https://buy.stripe.com/4gM8wOdeZahGgdm5f487K0u"
     },
     {
       "id": "circle-seat",
