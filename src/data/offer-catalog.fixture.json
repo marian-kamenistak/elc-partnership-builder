@@ -315,7 +315,7 @@
       "id": "starter",
       "row": "start",
       "name": "Team Circle",
-      "question_band": "Put your managers in ELC circles for a year",
+      "question_band": "Put your managers in 12 Angry Managers peer groups",
       "price": 2970,
       "interest": "talent",
       "items": [
@@ -1415,7 +1415,7 @@
     {
       "id": "community-survey",
       "name": "Custom community survey",
-      "value": "Your questions in front of 3,900+ engineering leaders in CEE. Results plus a short readout.",
+      "value": "Your questions in front of 4,000+ engineering leaders in CEE. Results plus a short readout.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -1444,7 +1444,7 @@
     {
       "id": "research-report",
       "name": "Co-branded research report",
-      "value": "For example State of CEE Product and Engineering Leadership: a survey across 3,900+ leaders plus named interviews, shared across all ELC channels.",
+      "value": "For example State of CEE Product and Engineering Leadership: a survey across 4,000+ leaders plus named interviews, shared across all ELC channels.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -2211,7 +2211,7 @@
         "cadence": "monthly"
       },
       "name": "ELC community Slack",
-      "value": "Ask the room before you decide. 3,900+ leaders on the other end, answers usually land in hours.",
+      "value": "Ask the room before you decide. 4,000+ leaders on the other end, answers usually land in hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2286,8 +2286,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "3 peer circle seats for a year",
-      "value": "Three of your managers each join a facilitated circle. Five circles run today, meeting every two weeks.",
+      "name": "3 peer group seats",
+      "value": "Three of your managers each take a seat in one run of 12 Angry Managers: 12 weekly sessions in a facilitated peer group of up to 12.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2576,8 +2576,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "A bi-weekly circle seat for each of your leaders",
-      "value": "Every seat picks one of the five ELC circles: AI Masters, Product Builders, First-Time Boost, Experienced Leaders, or Communication and Public Speaking. They meet every two weeks, all year.",
+      "name": "A peer group seat for each of your leaders",
+      "value": "Each seat is one place in one run of 12 Angry Managers, in the programme that fits the person: 12 Angry MoMs, 12 Angry EMs, 12 Angry Builders or 12 Angry Candidates. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -3224,7 +3224,7 @@
         "Which platforms teams plan to leave"
       ],
       "outcomes": [
-        "3,900+ members in the pool, 69% Manager+ · 21% Senior/Staff IC"
+        "4,000+ members in the pool, 61% Manager+ · 39% tech leads and ICs"
       ],
       "price": 4000,
       "lead_time": "1 month",
@@ -3267,13 +3267,12 @@
     {
       "id": "circle-seat",
       "audience": "b2c",
-      "name": "ELC Circle",
-      "value": "A seat for a year in a small facilitated peer group of engineering leaders that meets every two weeks, plus a seat at every meetup in your city.",
+      "name": "12 Angry Managers",
+      "value": "A seat in one run of a peer group for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run.",
       "price": 990,
-      "unit": "per_year",
+      "unit": "per_run",
       "status": "live",
-      "cta_url": "https://www.engineeringleaders.io/members/",
-      "checkout_url": "https://buy.stripe.com/9B64gy4ItblKe5e36W87K09"
+      "cta_url": "https://www.engineeringleaders.io/peer-groups/"
     }
   ]
 }
