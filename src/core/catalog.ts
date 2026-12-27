@@ -116,13 +116,13 @@ export type MemberOffer = { id: string; audience: string; name: string; value: s
 
 const catalog = raw as unknown as Catalog;
 
-/** Same allowlist as elc-web membership.astro PRESET_IDS. Team Seats + Team Circle (id `starter`) since 2026-10-25. */
-export const PRESET_IDS = ["free", "team-seats", "starter", "pilot-meetup", "hiring-meetup", "intro-sprint", "launch-audit", "community-launch", "launch-run", "hiring", "education", "vital", "visibility", "story", "product"];
+/** Same allowlist as elc-web membership.astro PRESET_IDS. Team Seats + 12 Angry Managers seats (id `starter`) since 2026-10-25. */
+export const PRESET_IDS = ["free", "team-seats", "starter", "pilot-meetup", "hiring-meetup", "intro-sprint", "launch-audit", "community-launch", "launch-run", "hiring", "education", "visibility", "product"];
 
 /**
  * Presets that keep the 100% credit instead of the AI-channel percentage (catalog
  * meta.discounts.ai_channel.excluded_presets), read from the catalog so a new credit-mechanic rung
- * cannot ship with the discount framing. Pilot Meetup and the Community Launch ladder as of
+ * cannot ship with the discount framing. The one-off meetup preset and the Community Launch ladder as of
  * 2026-10-20 (Signature Meetup retired that day).
  */
 export const creditPresetIds = (): string[] => catalog.meta.discounts?.ai_channel?.excluded_presets ?? [];

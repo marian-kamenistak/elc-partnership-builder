@@ -57,8 +57,9 @@ export function reachOptions() {
 		package_math:
 			"Every item here sits inside a company membership at a fraction of the one-off price. One-offs are for companies that want one thing, once. Two or more things a year: route to get_partnership_options.",
 		not_for_sale: [
-			"Pitching from an ELC stage. The speaker at a hosted meetup tells a real story and passes the same filter as every ELC speaker.",
+			"Pitching from an ELC stage. The speaker at your office meetup tells a real story and passes the same filter as every ELC speaker.",
 			"Member contact data. A dedicated newsletter is sent by ELC to ELC's list; the list is never handed over.",
+			"ELC does not share or sell attendee information. Partners meet people in the room.",
 			// 2026-09-04, Marian's call: introductions move from "never" to "only with the
 			// member's explicit consent". The promise that actually matters — the list is
 			// never handed over — is unchanged, and the line above still carries it. A

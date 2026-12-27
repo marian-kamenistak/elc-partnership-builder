@@ -50,7 +50,7 @@ export const RECRUITER_FEE_PCT_HIGH = 25;
  * lives here until the YAML carries a `term` field.
  */
 const PACKAGE_TERM: Record<string, { label: string; memo: string; annual: boolean }> = {
-	"pilot-meetup": { label: "a single meetup", memo: "as a one-off pilot meetup, not an annual commitment", annual: false },
+	"pilot-meetup": { label: "a single meetup", memo: "as a one-off Meetup at your office, not an annual commitment", annual: false },
 	"hiring-meetup": { label: "one meetup and 3 months of intros", memo: "as a one-off Hiring Meetup with 3 months of intros, credited against Talent reach within 90 days", annual: false },
 	"intro-sprint": { label: "one role", memo: "as intros for one role with nothing to pay upfront, not an annual commitment", annual: false },
 	"launch-audit": { label: "one audit", memo: "as a one-off Launch Audit, credited against a Community Launch within 90 days", annual: false },
@@ -219,7 +219,7 @@ export function buildBusinessCase(input: BusinessCaseInput) {
 	// Hiring items justify the recruiter comparison directly. For a talent/retention basket the
 	// same published band still applies, but as the cost of REPLACING a leader who leaves, not
 	// the cost of adding one — a distinction a CPO will check and a CFO will respect.
-	const hiringItems = ["marians-list", "job-roles-featured", "intro-sprint", "in-person-intro", "roles-at-meetups", "hiring-dedicated-newsletter", "hosted-meetup", "attendee-lists"];
+	const hiringItems = ["marians-list", "job-roles-featured", "intro-sprint", "in-person-intro", "roles-at-meetups", "hiring-dedicated-newsletter", "hosted-meetup"];
 	const hasHiring = [...standard, ...addons].some((i) => hiringItems.includes(i.id));
 	// 2026-10-20 (Marian): every hire through ELC carries meta.hire_fee, so a hire saves the agency
 	// fee MINUS that fee, not the whole agency fee. Break-even is the spend over that saving. When

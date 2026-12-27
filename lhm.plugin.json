@@ -74,12 +74,10 @@
               "leadership-pilot",
               "pilot-meetup",
               "starter",
-              "vital",
               "hiring",
               "visibility",
               "education",
-              "product",
-              "story"
+              "product"
             ],
             "description": "The package being customized"
           },
@@ -121,12 +119,10 @@
               "leadership-pilot",
               "pilot-meetup",
               "starter",
-              "vital",
               "hiring",
               "visibility",
               "education",
-              "product",
-              "story"
+              "product"
             ]
           },
           "item_ids": {
@@ -189,12 +185,10 @@
               "leadership-pilot",
               "pilot-meetup",
               "starter",
-              "vital",
               "hiring",
               "visibility",
               "education",
-              "product",
-              "story"
+              "product"
             ]
           },
           "item_ids": {

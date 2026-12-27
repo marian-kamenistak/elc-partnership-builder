@@ -259,8 +259,8 @@ describe("no stacking: pilot-meetup keeps credit, not the pct", () => {
 		expect(text).not.toContain("count toward the package price");
 	});
 
-	it("guardrails keep the Pilot Meetup credit", () => {
-		expect(guardrailLines().join(" ")).toContain("Pilot Meetup keeps its 100% credit");
+	it("guardrails keep the Meetup at your office credit", () => {
+		expect(guardrailLines().join(" ")).toContain("Meetup at your office keeps its 100% credit");
 	});
 });
 
@@ -309,7 +309,7 @@ describe("one-offs", () => {
 		}
 	});
 
-	it("hosted meetup one-off equals the Pilot Meetup preset price (one meetup, one standalone price)", () => {
+	it("hosted meetup one-off equals the pilot-meetup preset price (one meetup, one standalone price)", () => {
 		const meetup = oneoffs.find((o) => o.item === "hosted-meetup");
 		const pilot = presets.find((p) => p.id === "pilot-meetup");
 		expect(meetup?.price).toBe(pilot?.price);

@@ -38,9 +38,7 @@
         "hiring",
         "visibility",
         "product",
-        "story",
-        "education",
-        "vital"
+        "education"
       ],
       "meetup_start": [
         "hiring",
@@ -51,9 +49,7 @@
         "hiring": "meetup",
         "visibility": "meetup",
         "product": "meetup",
-        "story": "stage_or_video",
-        "education": "mentoring_session",
-        "vital": "workshop"
+        "education": "mentoring_session"
       },
       "month_one": {
         "food_drinks": 1500,
@@ -222,9 +218,6 @@
       "solid": {
         "talent": [
           {
-            "preset": "vital"
-          },
-          {
             "preset": "education"
           }
         ],
@@ -236,9 +229,6 @@
         "product": [
           {
             "preset": "product"
-          },
-          {
-            "preset": "story"
           }
         ],
         "newsite": [
@@ -314,7 +304,7 @@
     {
       "id": "starter",
       "row": "start",
-      "name": "Team Circle",
+      "name": "12 Angry Managers seats",
       "question_band": "Put your managers in 12 Angry Managers peer groups",
       "price": 2970,
       "interest": "talent",
@@ -345,7 +335,7 @@
         "heavy": true
       },
       "row": "start",
-      "name": "Pilot Meetup",
+      "name": "Meetup at your office",
       "question_band": "Low: try one real activation",
       "price": 3000,
       "items": [
@@ -369,8 +359,7 @@
         "hosted-meetup",
         "hiring-dedicated-newsletter",
         "roles-at-meetups",
-        "marians-list",
-        "attendee-lists"
+        "marians-list"
       ],
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
     },
@@ -446,29 +435,12 @@
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
     },
     {
-      "id": "vital",
-      "row": "solid",
-      "name": "Vital",
-      "question_band": "Keep your leaders healthy and durable",
-      "price": 10000,
-      "interest": "talent"
-    },
-    {
       "id": "visibility",
       "row": "solid",
       "name": "Visibility",
       "question_band": "Make your speakers and story impossible to miss",
       "price": 14000,
       "interest": "hiring"
-    },
-    {
-      "id": "story",
-      "row": "solid",
-      "name": "LinkedIn",
-      "question_band": "A year of LinkedIn, video and stages, produced for you",
-      "price": 25000,
-      "interest": "product",
-      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
     },
     {
       "id": "product",
@@ -508,41 +480,7 @@
         },
         "product": {
           "role": "standard",
-          "price": 2000,
-          "foundation": true
-        },
-        "story": {
-          "role": "standard",
-          "price": 1000
-        }
-      }
-    },
-    {
-      "id": "attendee-lists",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "Attendee lists for every meetup",
-      "value": "Guest list before, attendee list after: names and companies. Not an outbound list; members never opted in to vendor email.",
-      "category": "community-access",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "tiers": {
-        "hiring-meetup": {
-          "role": "standard",
-          "price": 500,
-          "foundation": true
-        },
-        "hiring": {
-          "role": "standard",
-          "price": 500,
-          "foundation": true
-        },
-        "product": {
-          "role": "standard",
-          "price": 1500,
+          "price": 3000,
           "foundation": true
         }
       }
@@ -664,11 +602,6 @@
           "role": "standard",
           "price": 600,
           "foundation": true
-        },
-        "story": {
-          "role": "standard",
-          "price": 0,
-          "foundation": true
         }
       }
     },
@@ -696,10 +629,6 @@
         "product": {
           "role": "standard",
           "price": 900
-        },
-        "story": {
-          "role": "standard",
-          "price": 0
         }
       }
     },
@@ -728,11 +657,6 @@
         "product": {
           "role": "standard",
           "price": 1300,
-          "foundation": true
-        },
-        "story": {
-          "role": "standard",
-          "price": 0,
           "foundation": true
         }
       }
@@ -789,10 +713,6 @@
           "price": 0
         },
         "product": {
-          "role": "standard",
-          "price": 0
-        },
-        "story": {
           "role": "standard",
           "price": 0
         }
@@ -903,11 +823,11 @@
       "tiers": {
         "hiring-meetup": {
           "role": "standard",
-          "price": 1000
+          "price": 1500
         },
         "hiring": {
           "role": "standard",
-          "price": 1500,
+          "price": 2000,
           "foundation": true
         }
       }
@@ -1148,7 +1068,7 @@
       "tiers": {
         "product": {
           "role": "standard",
-          "price": 3500,
+          "price": 4000,
           "foundation": true
         }
       }
@@ -1353,10 +1273,6 @@
         "education": {
           "role": "addon",
           "price": 3500
-        },
-        "story": {
-          "role": "standard",
-          "price": 3500
         }
       }
     },
@@ -1380,10 +1296,6 @@
         "visibility": {
           "role": "standard",
           "price": 500
-        },
-        "story": {
-          "role": "standard",
-          "price": 0
         }
       }
     },
@@ -1583,10 +1495,6 @@
         "visibility": {
           "role": "exclusive",
           "price": 12000
-        },
-        "story": {
-          "role": "exclusive",
-          "price": 12000
         }
       },
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
@@ -1608,8 +1516,8 @@
     },
     {
       "id": "prime-conference-stage",
-      "name": "Main-stage priority at ELC Conference",
-      "value": "We help you pick the right topic, assign you a public speaking coach and make you shine in front of 500+ people, with photos and a public video on YouTube. Your talk still passes the same bar as every ELC speaker.",
+      "name": "Main-stage speaker preparation",
+      "value": "We help your speaker shine and pass the ELC speaker criteria: the right topic, a public speaking coach and a first review for the April main stage, in front of 500+ people. A place on the stage is earned through the same criteria as the rest of the programme.",
       "category": "addon-stage",
       "journey": {
         "cadence": "one-off",
@@ -1630,10 +1538,6 @@
           "price": 6500
         },
         "visibility": {
-          "role": "addon",
-          "price": 6500
-        },
-        "story": {
           "role": "addon",
           "price": 6500
         },
@@ -2419,113 +2323,6 @@
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
     },
     {
-      "id": "story-linkedin-program",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "3 LinkedIn posts a week, all year",
-      "value": "ELC co-writes and publishes posts from your leaders and your company, shared from the ELC page and Marian's profile. You bring the raw stories.",
-      "category": "visibility",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "tiers": {
-        "story": {
-          "role": "standard",
-          "price": 7300,
-          "foundation": true
-        }
-      }
-    },
-    {
-      "id": "story-monthly-video",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "1 produced video a month",
-      "value": "Your people, milestones and engineering culture, shot, edited and shared by ELC on LinkedIn and YouTube.",
-      "category": "visibility",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "tiers": {
-        "story": {
-          "role": "standard",
-          "price": 6000,
-          "foundation": true
-        }
-      }
-    },
-    {
-      "id": "story-meetup-stage",
-      "journey": {
-        "cadence": "quarterly",
-        "spacing_months": 3
-      },
-      "name": "4 speaker slots at ELC meetups",
-      "value": "Monthly in Prague plus Brno, Bratislava and Kraków editions, 120+ registrations each time. Your talks pass the same bar as every ELC speaker.",
-      "category": "events-access",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "tiers": {
-        "story": {
-          "role": "standard",
-          "price": 4000,
-          "foundation": true
-        }
-      }
-    },
-    {
-      "id": "story-podcasts",
-      "journey": {
-        "cadence": "half-yearly",
-        "lead_time_months": 2,
-        "spacing_months": 5
-      },
-      "name": "2 ELC podcast episodes a year",
-      "value": "Your leaders as guests. Published on YouTube, with clips for LinkedIn and a feature in the Leaders' Brief.",
-      "category": "visibility",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "cap": {
-        "per_partner_per_year": 2
-      },
-      "tiers": {
-        "story": {
-          "role": "standard",
-          "price": 3200,
-          "foundation": true
-        }
-      },
-      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
-    },
-    {
-      "id": "story-instagram",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "Your moments on ELC Instagram",
-      "value": "Meetup and conference moments featuring your people, posted to ELC Instagram through the year.",
-      "category": "visibility",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "price_display": "included",
-      "tiers": {
-        "story": {
-          "role": "standard",
-          "price": 0
-        }
-      }
-    },
-    {
       "id": "speaker-alumni-circle",
       "journey": {
         "cadence": "one-off",
@@ -2543,10 +2340,6 @@
         "visibility": {
           "role": "standard",
           "price": 0
-        },
-        "story": {
-          "role": "standard",
-          "price": 0
         }
       }
     },
@@ -2561,10 +2354,6 @@
       ],
       "tiers": {
         "visibility": {
-          "role": "addon",
-          "price": 12000
-        },
-        "story": {
           "role": "addon",
           "price": 12000
         }
@@ -2693,7 +2482,7 @@
         "lead_time_months": 2
       },
       "name": "1 hands-on product demo session",
-      "value": "For leaders who opt in separately from the meetup, and the registrant list is yours. A working session with your engineer, not a sales pitch; content agreed with you first.",
+      "value": "For leaders who sign up separately from the meetup. A working session with your engineer, not a sales pitch; content agreed with you first.",
       "category": "addon-content",
       "interests": [
         "product"
@@ -2702,123 +2491,6 @@
         "product": {
           "role": "addon",
           "price": 1500
-        }
-      }
-    },
-    {
-      "id": "vital-workshops",
-      "journey": {
-        "cadence": "quarterly",
-        "spacing_months": 3
-      },
-      "name": "4 workshops a year",
-      "value": "Longevity, work-life balance, self-management and communication, for your leaders.",
-      "category": "leadership-development",
-      "interests": [
-        "talent"
-      ],
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 3000,
-          "foundation": true
-        }
-      }
-    },
-    {
-      "id": "vital-checkins",
-      "journey": {
-        "cadence": "quarterly",
-        "spacing_months": 3
-      },
-      "name": "8 coaching sessions a year",
-      "value": "A shared pool for your nominated leaders, drawn 2 per quarter.",
-      "category": "leadership-development",
-      "interests": [
-        "talent"
-      ],
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 3000,
-          "foundation": true
-        }
-      }
-    },
-    {
-      "id": "vital-meetups",
-      "journey": {
-        "cadence": "half-yearly",
-        "lead_time_months": 2,
-        "spacing_months": 5,
-        "heavy": true
-      },
-      "name": "2 Vital meetups a year",
-      "value": "Two health and longevity themed ELC meetups a year. Your leaders in the room with peers who take durability seriously.",
-      "category": "events-access",
-      "interests": [
-        "talent"
-      ],
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 1500
-        }
-      }
-    },
-    {
-      "id": "vital-circle",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "Sustainable-leadership peer circle, 3 seats",
-      "value": "Three of your leaders in a facilitated circle on energy, health and sustainable pace, for a full year.",
-      "category": "leadership-development",
-      "interests": [
-        "talent"
-      ],
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 1250
-        }
-      }
-    },
-    {
-      "id": "vital-agent-playbooks",
-      "journey": {
-        "cadence": "half-yearly",
-        "spacing_months": 5
-      },
-      "name": "2 sessions on leading people and agents",
-      "value": "Hands-on sessions on leading hybrid teams of people and AI agents without burning either out.",
-      "category": "leadership-development",
-      "interests": [
-        "talent"
-      ],
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 1250
-        }
-      }
-    },
-    {
-      "id": "vital-feed",
-      "journey": {
-        "cadence": "monthly"
-      },
-      "name": "Monthly vitality digest for your team channel",
-      "value": "A monthly digest on health, longevity and sustainable leadership, ready for your team Slack, MS Teams or Notion.",
-      "category": "community-access",
-      "interests": [
-        "talent"
-      ],
-      "price_display": "included",
-      "tiers": {
-        "vital": {
-          "role": "standard",
-          "price": 0
         }
       }
     },
@@ -3024,7 +2696,7 @@
     {
       "id": "meetup-hosted",
       "item": "hosted-meetup",
-      "name": "One ELC meetup, run by ELC end to end",
+      "name": "Meetup at your office",
       "value": "Your speaker on stage and a full room of senior engineering leaders. ELC runs the rest: the launch, registrations, ELC speakers, the newsletter, social media, pro video and photos. You host and cater at your office, or ELC secures a coworking venue.",
       "examples": [
         "Show the engineering culture you want to hire into",
@@ -3111,8 +2783,8 @@
     {
       "id": "conference-main-stage",
       "item": "prime-conference-stage",
-      "name": "Your talk on the ELC Conference main stage",
-      "value": "We help you pick the right topic, assign you a public speaking coach and make you shine in front of 500+ people, with photos and a public video on YouTube. Your talk is reviewed first for the April main stage and still passes the same bar as every ELC speaker.",
+      "name": "Main-stage speaker preparation",
+      "value": "We help your speaker shine and pass the ELC speaker criteria: the right topic, a public speaking coach and a first review for the April main stage, in front of 500+ people. A place on the stage is earned through the same criteria as the rest of the programme.",
       "examples": [
         "Your CTO tells the story of one hard technical decision",
         "Put your engineering brand in front of the whole CEE community in one talk",
@@ -3128,7 +2800,6 @@
         "hiring",
         "education",
         "visibility",
-        "story",
         "product"
       ]
     },

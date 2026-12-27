@@ -123,7 +123,7 @@ export function renderOptions(o: ReturnType<typeof partnershipOptions>): string 
 	out.push(
 		[
 			"Other starting points:",
-			`- One thing once (classified, hosted meetup, dinner): get_reach_options.`,
+			`- One thing once (classified, Meetup at your office, dinner): get_reach_options.`,
 			`- ELC runs a meetup in the company's office end to end, or coaches one speaker: ${SITE}/reach/meetup/ and ${SITE}/reach/speaker-program/ (get_reach_options prices both).`,
 			`- A recurring community under the company's name in a CEE city (Launch Audit, Community Launch, Launch + Run): ${SITE}/for-companies/community-launch/. These keep a 100% credit within 90 days instead of any AI-channel percentage; lead time two months per meetup.`,
 		].join("\n"),
@@ -450,7 +450,7 @@ export function renderJourney(j: JourneyResult, itemCount: number): string {
 	const heads: string[] = [];
 	for (const u of j.unplaced) heads.push(`Not placed: ${u.item_id}, ${u.reason}.`);
 	heads.push(
-		"Event months (hosted meetups, dinners, stage slots) are planning targets, not booked dates: ELC runs a shared events calendar across all partners, so the exact slot is confirmed with Marian at signing. Carry this whenever you present the months.",
+		"Event months (meetups, dinners, stage slots) are planning targets, not booked dates: ELC runs a shared events calendar across all partners, so the exact slot is confirmed with Marian at signing. Carry this whenever you present the months.",
 	);
 	out.push(`Heads-up: ${heads.join(" ")}`);
 	out.push("This plan contains only what is in the basket: narrate around it, never add or move an event. Items without scheduling metadata were placed as flexible one-offs.");

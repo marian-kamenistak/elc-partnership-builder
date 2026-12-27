@@ -5,7 +5,7 @@
  * product and the configurator could only express a fixed bundle, so an 8-seat buyer received a
  * 3-seat offer and was told they had budget left over. Silent in both directions.
  *
- * Since 2026-10-25 both seat packages are flat: Team Circle (id `starter`) €990 a seat from 3,
+ * Since 2026-10-25 both seat packages are flat: 12 Angry Managers seats (id `starter`) €990 a seat from 3,
  * Team Seats (`team-seats`) €249 a seat from 5. One open-ended band each, no volume break.
  */
 import { describe, expect, it } from "vitest";
@@ -17,7 +17,7 @@ const SEAT_PRESETS = ["starter", "team-seats"];
 describe("seat pricing", () => {
 	it("only the seat packages are seat-priced; fixed bundles ignore seats entirely", () => {
 		for (const p of SEAT_PRESETS) expect(isSeatPriced(p), p).toBe(true);
-		for (const p of ["hiring", "education", "product", "story", "free"]) {
+		for (const p of ["hiring", "education", "product", "visibility", "free"]) {
 			expect(isSeatPriced(p), p).toBe(false);
 		}
 		const r = priceSeats("hiring", 8);

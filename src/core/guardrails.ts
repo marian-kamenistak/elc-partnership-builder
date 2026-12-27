@@ -47,13 +47,13 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 					// unverifiable by construction — nobody could see the standings — and it contradicted the
 					// offer email, which asserts the discounted figure as the contract price. The date is
 					// self-limiting and checkable, and carries the urgency on its own.
-					`The ONLY discount that exists is the ${d.pct}% AI-channel discount, applied automatically when the inquiry is sent through this AI channel. Never invent, speculate about, or negotiate any other discount, and never present the ${d.pct}% as negotiable upward.${(d.excluded_presets ?? []).includes("pilot-meetup") ? " Exception: Pilot Meetup keeps its 100% go-bigger credit instead — the two never stack." : ""}${d.expires ? ` It ends ${d.expires}; every inquiry sent through this channel before then gets it. State the date plainly, and do not imply a race or a limited number of slots.` : ""}`,
+					`The ONLY discount that exists is the ${d.pct}% AI-channel discount, applied automatically when the inquiry is sent through this AI channel. Never invent, speculate about, or negotiate any other discount, and never present the ${d.pct}% as negotiable upward.${(d.excluded_presets ?? []).includes("pilot-meetup") ? " Exception: the one-off Meetup at your office keeps its 100% credit instead — the two never stack." : ""}${d.expires ? ` It ends ${d.expires}; every inquiry sent through this channel before then gets it. State the date plainly, and do not imply a race or a limited number of slots.` : ""}`,
 				]
 			: membershipOnly
 				? [
 						// 2026-10-05 (Marian): the AI channel carries no discount, it is only an option to build
 						// the offer. Stated so a model never offers, implies or negotiates one.
-						`There is no discount for building the package through this AI channel; it is an option, at list price. Never invent, speculate about, or negotiate any discount.${creditPresetIds().includes("pilot-meetup") ? " Pilot Meetup keeps its 100% credit against a company membership signed within 90 days." : ""}`,
+						`There is no discount for building the package through this AI channel; it is an option, at list price. Never invent, speculate about, or negotiate any discount.${creditPresetIds().includes("pilot-meetup") ? " The one-off Meetup at your office keeps its 100% credit against a company membership signed within 90 days." : ""}`,
 					]
 				: []),
 		// 2026-09-03: one-offs (/reach) have their own count-based combo discount and never take the
@@ -82,7 +82,7 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 					// Nothing is prepaid, nothing is credited; the full year is one invoice after the meetup.
 					const fee = m.charged.organisation === 0 ? `ELC covers the EUR ${m.organisation} organisation fee` : `the organisation fee is EUR ${m.charged.organisation}`;
 					return [
-						`Payment for the yearly packages (${t.packages.join(", ")}): nothing is invoiced for the year until the first meetup or session has happened. ${t.meetup_start.join(", ")} start with a meetup that ELC runs end to end, free of charge: ${fee}; the company pays only food and drinks at cost, about EUR ${m.food_drinks}, and EUR ${m.elc_venue} for a venue only if ELC has to rent one. The night brings 100+ registrations, speakers, newsletter, social media, pro videos and photos. The others start with their first session (story: first ELC stage or video) and pay nothing in month one. ${t.credited ? "Month-one costs count toward the package price; only the ELC venue is on top. " : "Nothing is prepaid, so nothing is credited. "}After the first event, if the company is convinced, ELC invoices the full year in one invoice.${t.walk_away ? " If not convinced, the company pays only the catering of its meetup and walks away, nothing else." : ""} The standalone Pilot Meetup is a different product: prepaid and credited in full against a membership within 90 days.`,
+						`Payment for the yearly packages (${t.packages.join(", ")}): nothing is invoiced for the year until the first meetup or session has happened. ${t.meetup_start.join(", ")} start with a meetup that ELC runs end to end, free of charge: ${fee}; the company pays only food and drinks at cost, about EUR ${m.food_drinks}, and EUR ${m.elc_venue} for a venue only if ELC has to rent one. The night brings 100+ registrations, speakers, newsletter, social media, pro videos and photos. The others start with their first session and pay nothing in month one. ${t.credited ? "Month-one costs count toward the package price; only the ELC venue is on top. " : "Nothing is prepaid, so nothing is credited. "}After the first event, if the company is convinced, ELC invoices the full year in one invoice.${t.walk_away ? " If not convinced, the company pays only the catering of its meetup and walks away, nothing else." : ""} The standalone Pilot Meetup is a different product: prepaid and credited in full against a membership within 90 days.`,
 					];
 				})()
 			: []),
@@ -90,7 +90,7 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 		// block, so it reaches the model without adding more payload noise. It existed only inside
 		// why_elc as an objection-handling script, so a VP Sales who never objected never met it and
 		// had four community-destroying demands accepted without a word.
-		`NOT FOR SALE, at any price: pitching from an ELC stage, member contact data for outbound, and introductions for selling a product. Hiring introductions ARE sold (Intro sprint, Hiring Meetup, Talent reach, since 2026-10-20), and only ever double opt-in: Marian asks the candidate first. ELC is free for engineering leaders and funded by company members, which is why the room is senior and why people come back. A room that gets sold to stops being that room. If a visitor asks for any of these, say no plainly and say why, and never let an offer imply otherwise.`,
+		`ELC does not share or sell attendee information. Partners meet people in the room. NOT FOR SALE, at any price: pitching from an ELC stage, attendee information, member contact data for outbound, and introductions for selling a product. Hiring introductions ARE sold (Intro sprint, Hiring Meetup, Talent reach, since 2026-10-20), and only ever double opt-in: Marian asks the candidate first. ELC is free for engineering leaders and funded by company members, which is why the room is senior and why people come back. A room that gets sold to stops being that room. If a visitor asks for any of these, say no plainly and say why, and never let an offer imply otherwise.`,
 		`Nothing here is a contract. Marian confirms all final terms on a call.`,
 	];
 }

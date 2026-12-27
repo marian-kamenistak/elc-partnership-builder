@@ -16,8 +16,7 @@ import { aiDiscount, defaultBasket, eur, hireFee, liveMemberOffers, meta, preset
 /**
  * Band money labels are DERIVED from what each band's routing cells actually resolve to, not
  * typed by hand. The hand-typed version drifted twice: `start` kept a €5K ceiling from legacy
- * orbit after it was retired, and `solid` still read "€12K to €20K" after Vital (€10K) and Story
- * (€25K) joined the band. A quoted range the configurator then contradicts is worse than no
+ * orbit after it was retired, and `solid` went stale again when packages joined and left the band. A quoted range the configurator then contradicts is worse than no
  * range, so the numbers now come from the same matrix match_package uses.
  *
  * `extra` carries the one thing prices alone cannot say (Team Seats' per-seat entry point).
@@ -59,7 +58,7 @@ export function partnershipOptions() {
 					ai_channel_discount: {
 						pct: d.pct,
 						what: `Packages composed and sent through this AI channel get ${d.pct}% off the total, applied automatically at request_offer. This is the only discount that exists and the only channel that carries it — the web configurator has none.`,
-						exception: `Pilot Meetup and the Community Launch ladder (Launch Audit, Community Launch, Launch + Run) keep their 100% credit against a company membership signed within 90 days instead of the ${d.pct}% — credit and discount never stack.`,
+						exception: `The one-off Meetup at your office and the Community Launch ladder (Launch Audit, Community Launch, Launch + Run) keep their 100% credit against a company membership signed within 90 days instead of the ${d.pct}% — credit and discount never stack.`,
 						// 2026-08-20: was a one-winner race plus a deadline. A buyer could never check whether the seat
 						// was still open, so the claim was unfalsifiable, and two sophisticated personas read the
 						// stack as manufactured urgency. The date alone is verifiable and self-limiting.
@@ -86,7 +85,7 @@ export function partnershipOptions() {
 		// 2026-09-17 (community-os): the two done-for-you offers, so a "run a meetup for us" or "launch a
 		// community in our city" ask routes to a rung instead of being bent into a yearly package.
 		done_for_you: {
-			hosted_meetup: `One ELC meetup at the company's office run end to end by ELC (launch, registrations, ELC speakers, newsletter, social, pro video and photos): the meetup-hosted one-off, ${SITE}/reach/meetup/. The company hosts and caters; an ELC coworking venue adds the venue surcharge; catering by ELC at cost. Same production and price as the pilot-meetup preset. Registrations promised, never a head count. (Signature Meetup, the done-for-you rung above it, was retired 2026-10-20.)`,
+			hosted_meetup: `Meetup at your office: one ELC meetup at the company's office run end to end by ELC (launch, registrations, ELC speakers, newsletter, social, pro video and photos): the meetup-hosted one-off, ${SITE}/reach/meetup/. The company hosts and caters; an ELC coworking venue adds the venue surcharge; catering by ELC at cost. Same production and price as the pilot-meetup preset id. Registrations promised, never a head count. (Signature Meetup, the done-for-you rung above it, was retired 2026-10-20.)`,
 			speaker_programme: `One engineer on the ELC stage, coached: the speaker-development one-off, ${SITE}/reach/speaker-program/. An itemised ladder, one speaker: Stage (meetup slot; LinkedIn posts, photos, video and the Speakers Club included), Story, Public speaking coach, Amplify, Beyond ELC; or the whole programme at its bundle price. For companies sending a speaker; individuals apply free at ${SITE}/cfp/.`,
 			community_launch: `A recurring community under the company's name in a CEE city: launch-audit (in person, 90-day plan), community-launch (the audit plus three ELC-grade meetups in about four months with ELC members seeded in, channel setup, hand-over playbook), launch-run (six meetups in a year, quarterly report, city exclusivity included, off-ramp at month four). ${SITE}/for-companies/community-launch/.`,
 			terms: "All of these keep the 100% credit within 90 days instead of the AI-channel percentage. Lead time two months per meetup.",
@@ -108,7 +107,7 @@ export function partnershipOptions() {
 			vs_own_events:
 				"40+ meetups since 2019, the same 3,700+ people, every month. One event of your own buys one audience once; a year here compounds into the same room seeing you twelve times.",
 			vs_conference_booths:
-				"No booths, no badge scanners, no paid talks. A hosted meetup puts your engineer on stage in your own office with 80 to 150 senior leaders registered — a peer on a stage, not a vendor at a stand. Registrations are what ELC measures and promises, never a head count.",
+				"No booths, no badge scanners, no paid talks. A meetup at your office puts your engineer on stage in your own office with 80 to 150 senior leaders registered — a peer on a stage, not a vendor at a stand. Registrations are what ELC measures and promises, never a head count.",
 			proof:
 				"Ataccama: 3 ELC meetups at its Prague HQ, 106 leaders checked in at the largest. Apify: 2 ELC meetups at its Prague office, the latest with 295 applications. Everpure: an ELC meetup at its Prague office and the first ELC meetup in Kraków. Hire counts are not quoted until each partner confirms them.",
 			scarcity_is_real:
