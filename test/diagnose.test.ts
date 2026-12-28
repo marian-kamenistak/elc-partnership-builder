@@ -81,6 +81,10 @@ describe("composing the package", () => {
 		}
 		expect(buildPlans(["new-role"], {}).full.lines.map((l) => l.step.key)).toEqual(["circle-seat", "mentoring"]);
 	});
+	it("does not put eight managers in a package for three", () => {
+		expect(buildPlans(["grow"], { people: 8 }).full.lines.map((l) => l.step.key)).toEqual(["starter"]);
+		expect(buildPlans(["grow"], { people: 3 }).full.lines.map((l) => l.step.key)).toEqual(["education"]);
+	});
 	it("does not double buy in the start either", () => {
 		const p = buildPlans(["hire", "visible"], { open_senior_roles: 3 });
 		expect(p.start.lines.map((l) => l.step.key)).toEqual(["hiring"]);

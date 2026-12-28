@@ -29,6 +29,8 @@ export type Step = {
 	/** Set when the package tools can price and send it. */
 	preset?: string;
 	oneoff?: string;
+	/** False when the visitor's numbers rule the step out. */
+	fits?: (c: Context) => boolean;
 	/** Other problems this step also answers, by the items inside the package. */
 	covers?: string[];
 	note?: (c: Context) => string | undefined;
@@ -123,7 +125,7 @@ export const PROBLEMS: Problem[] = [
 			presetStep("free", "Your managers use the meetups, newsletter, Slack and talks this month, with no invoice.", "free"),
 			seatStep("team-seats", "Each person you name has a held seat at the meetups in their city.", "a year"),
 			seatStep("starter", "Each manager works through real cases with up to 12 peers in the same role.", "for one run"),
-			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year."),
+			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "a year", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
 		start: (c) => (c.people === undefined ? 0 : c.people >= 5 ? 1 : c.people >= 3 ? 2 : 0),
 	},
@@ -369,6 +371,7 @@ export function buildPlans(ids: string[], c: Context): { start: Plan; full: Plan
 	// problem's package counts as fully answered, so nothing is bought twice; cheaper wins a tie.
 	let best: { plan: Plan; depth: number } | null = null;
 	for (const picks of allPicks(problems)) {
+		if (picks.some((k, i) => problems[i].steps[k]?.fits?.(c) === false)) continue;
 		const plan = compose(problems, picks, c);
 		if (!plan || (c.budget !== undefined && plan.total > c.budget)) continue;
 		const depth = picks.reduce((s, k, i) => s + (k < 0 ? 1 : (k + 1) / depths(problems[i])), 0);

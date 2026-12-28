@@ -37,7 +37,7 @@ export const PROOF: Proof[] = [
 	{
 		topics: ["hiring"],
 		claim: "Partners hire 2.7 engineering leaders a month from this community. ELC counts it from the introductions Marian makes.",
-		check_at: `${SITE}/partner/`,
+		check_at: `${SITE}/hire-engineers-czech-republic/`,
 		facts: { "partnerships.hires_per_month": "2.7" },
 	},
 	{
@@ -79,7 +79,7 @@ export const PROOF: Proof[] = [
 	{
 		topics: ["reaching_buyers", "visibility", "new_city"],
 		claim: "400+ people came to ELC Conference 2026.",
-		check_at: "https://elc-conference.io/",
+		check_at: STATS,
 		facts: { "elc_conference.attendees_2026": "400+" },
 	},
 	{
