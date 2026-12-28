@@ -5,7 +5,7 @@
  * product and the configurator could only express a fixed bundle, so an 8-seat buyer received a
  * 3-seat offer and was told they had budget left over. Silent in both directions.
  *
- * Since 2026-10-25 both seat packages are flat: 12 Angry Managers seats (id `starter`) €990 a seat from 3,
+ * Since 2026-10-25 both seat packages are flat: 12 Angry Men seats (id `starter`) €990 a seat from 3,
  * Team Seats (`team-seats`) €249 a seat from 5. One open-ended band each, no volume break.
  */
 import { describe, expect, it } from "vitest";

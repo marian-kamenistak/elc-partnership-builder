@@ -1,7 +1,7 @@
 /**
  * Per-seat pricing for the packages that are sold by headcount rather than as a fixed bundle.
  *
- * Why this exists (2026-08-20 persona testing): the circle package (id `starter`, now 12 Angry Managers seats)
+ * Why this exists (2026-08-20 persona testing): the circle package (id `starter`, now 12 Angry Men seats)
  * is a per-seat product living inside a fixed-price configurator, and the mismatch was silent in
  * both directions. The front door advertised its per-seat price exactly once, then no tool could
  * express a seat count. An
@@ -12,7 +12,7 @@
  *
  * The band table was never the missing piece — `meta.per_seat.<preset>` has carried it all along.
  * Nothing read it. This module is the reader. Since 2026-10-25 both seat-priced packages are flat,
- * one open-ended band each: 12 Angry Managers seats (id `starter`) €990 a seat, minimum 3; Team Seats
+ * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Team Seats
  * (`team-seats`) €249 a seat, minimum 5. The band logic stays, so a volume break can come back
  * through the catalog alone.
  *

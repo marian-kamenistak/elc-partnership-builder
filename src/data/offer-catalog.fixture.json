@@ -305,8 +305,8 @@
     {
       "id": "starter",
       "row": "start",
-      "name": "12 Angry Managers seats",
-      "question_band": "Put your managers in 12 Angry Managers peer groups",
+      "name": "12 Angry Men seats",
+      "question_band": "Put your managers in 12 Angry Men peer groups",
       "price": 2970,
       "interest": "talent",
       "items": [
@@ -2192,7 +2192,7 @@
         "cadence": "monthly"
       },
       "name": "3 peer group seats",
-      "value": "Three of your managers each take a seat in one run of 12 Angry Managers: 12 weekly sessions in a facilitated peer group of up to 12.",
+      "value": "Three of your managers each take a seat in one run of 12 Angry Men: 12 weekly sessions in a facilitated peer group of up to 12.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2383,7 +2383,7 @@
         "cadence": "monthly"
       },
       "name": "A peer group seat for each of your leaders",
-      "value": "Each seat is one place in one run of 12 Angry Managers, in the programme that fits the person: 12 Angry MoMs, 12 Angry EMs, 12 Angry Builders or 12 Angry Candidates. One run is 12 weekly sessions of 2 hours.",
+      "value": "Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry MoMs, 12 Angry EMs, 12 Angry Builders or 12 Angry Candidates. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2998,7 +2998,7 @@
     {
       "id": "circle-seat",
       "audience": "b2c",
-      "name": "12 Angry Managers",
+      "name": "12 Angry Men",
       "value": "A seat in one run of a peer group for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run.",
       "price": 990,
       "unit": "per_run",

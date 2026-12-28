@@ -21,7 +21,7 @@ const PARTNERS_QUEUE_URL = "https://app.attio.com/elc/list/b4c5827b-95f8-4307-99
 const BOOK_CALL = "https://www.engineeringleaders.io/partner-call";
 const TIER_FIT: Record<string, string> = {
 	"team-seats": "Team Seats",
-	starter: "12 Angry Managers seats",
+	starter: "12 Angry Men seats",
 	hiring: "Talent reach",
 	"hiring-meetup": "Hiring Meetup",
 	"intro-sprint": "Intro sprint",

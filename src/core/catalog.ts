@@ -116,7 +116,7 @@ export type MemberOffer = { id: string; audience: string; name: string; value: s
 
 const catalog = raw as unknown as Catalog;
 
-/** Same allowlist as elc-web membership.astro PRESET_IDS. Team Seats + 12 Angry Managers seats (id `starter`) since 2026-10-25. */
+/** Same allowlist as elc-web membership.astro PRESET_IDS. Team Seats + 12 Angry Men seats (id `starter`) since 2026-10-25. */
 export const PRESET_IDS = ["free", "team-seats", "starter", "pilot-meetup", "hiring-meetup", "intro-sprint", "launch-audit", "community-launch", "launch-run", "hiring", "education", "visibility", "product"];
 
 /**
