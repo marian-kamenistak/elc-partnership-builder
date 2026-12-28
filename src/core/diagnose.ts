@@ -303,7 +303,7 @@ export const PROBLEMS: Problem[] = [
 		together: true,
 		steps: [
 			linkStep("profile-strength", "Profile Strength", "How recruiters and AI screening read your profile, with a fix list.", "/engineering-profile-strength/", OWN_PAGE_PRICE.profileReport, "a report"),
-			linkStep("candidates", "12 Angry Candidates", "A peer group for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
+			linkStep("candidates", "12 Angry Talents", "A peer group for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
 		],
 	},
 ];

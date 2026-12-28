@@ -2356,7 +2356,7 @@
         "cadence": "monthly"
       },
       "name": "A peer group seat for each of your leaders",
-      "value": "Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry MoMs, 12 Angry EMs, 12 Angry Builders or 12 Angry Candidates. One run is 12 weekly sessions of 2 hours.",
+      "value": "Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry EMs, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2971,7 +2971,7 @@
       "id": "circle-seat",
       "audience": "b2c",
       "name": "12 Angry Men",
-      "value": "A seat in one run of a peer group for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run.",
+      "value": "A seat in one run of a peer group for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run. The first 2 sessions are free of charge.",
       "price": 990,
       "unit": "per_run",
       "status": "live",
