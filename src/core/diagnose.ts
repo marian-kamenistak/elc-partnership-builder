@@ -121,7 +121,7 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(our|my|new|first-time|junior|engineering) (engineering )?(managers?|team leads?|leads|leaders)\b/, /\b(leadership|management) (skills?|development|training|programme?)\b/, /\b(train|upskill|develop|coach|mentor)(ing)? (our|my|the|new|\d+) /, /\b\d+ (new )?(engineering )?(managers|team leads|leads)\b/, /\b(attrition|retention|turnover)\b|\bkeep leaving\b|\b(people|engineers|leaders) (are leaving|leave|quit)\b/, /\bpromoted\b.*\b(manager|lead)/, /\bl&d\b|learning budget/, /manaže(ř|r)i|rozvoj/],
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
-			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education covers three leaders." },
+			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education partnership covers three leaders." },
 			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Member Plus." },
 			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: an Academy course, ${SITE}/academy/. Nobody to compare notes with: seats or a peer group. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
 		],

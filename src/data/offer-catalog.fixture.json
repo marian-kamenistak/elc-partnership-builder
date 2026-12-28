@@ -451,7 +451,7 @@
     {
       "id": "education",
       "row": "solid",
-      "name": "Education",
+      "name": "Education partnership",
       "question_band": "Grow the leaders you already have",
       "price": 15000,
       "interest": "talent",
@@ -3888,20 +3888,20 @@
         "stripe": []
       },
       {
-        "id": "masterclass",
-        "name": "Academy masterclass",
-        "name_cs": "Masterclass Akademie",
+        "id": "course",
+        "name": "Academy course",
+        "name_cs": "Kurz Akademie",
         "categories": [
           "academy"
         ],
         "tier": "lof",
         "pays_eur": 527.93,
         "price": {
-          "amount": "12,900 CZK",
+          "amount": "from 12,900 CZK",
           "unit": "a seat"
         },
         "price_cs": {
-          "amount": "12 900 Kč",
+          "amount": "od 12 900 Kč",
           "unit": "za místo"
         },
         "goals": [
@@ -3910,19 +3910,20 @@
           "engineers"
         ],
         "situations": [
+          "new-role",
           "skill",
           "grow",
           "engineers"
         ],
         "text": {
-          "leader": "One day on one topic: AI adoption, hard conversations, budget talks. 6 topics.",
-          "grow": "One day on one topic: AI adoption, hard conversations, budget talks. 6 topics.",
-          "engineers": "One day for tech leads and staff engineers: outcomes over features, hard conversations, speaking on stage."
+          "leader": "Take a seat in an open course with people from other companies. One day on one topic 12,900 CZK, two days from 27,560 CZK.",
+          "grow": "Send one or two managers to an open course with people from other companies. One day 12,900 CZK, two days from 27,560 CZK.",
+          "engineers": "Send one or two tech leads or staff engineers to an open one-day course: outcomes over features, hard conversations, speaking on stage."
         },
         "text_cs": {
-          "leader": "Jeden den na jedno téma: zavádění AI, těžké rozhovory, obhajoba rozpočtu. 6 témat.",
-          "grow": "Jeden den na jedno téma: zavádění AI, těžké rozhovory, obhajoba rozpočtu. 6 témat.",
-          "engineers": "Jeden den pro tech leady a staff inženýry: výsledky místo funkcí, těžké rozhovory, vystupování."
+          "leader": "Místo na otevřeném kurzu s lidmi z jiných firem. Jeden den na jedno téma 12 900 Kč, dva dny od 27 560 Kč.",
+          "grow": "Pošlete jednoho nebo dva manažery na otevřený kurz s lidmi z jiných firem. Jeden den 12 900 Kč, dva dny od 27 560 Kč.",
+          "engineers": "Pošlete jednoho nebo dva tech leady či staff inženýry na otevřený jednodenní kurz: výsledky místo funkcí, těžké rozhovory, vystupování."
         },
         "url": "https://www.engineeringleaders.io/academy/",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/",
@@ -4125,44 +4126,6 @@
         },
         "url": "https://www.engineeringleaders.io/reach/speaker-program/",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/speaker-program/",
-        "stripe": []
-      },
-      {
-        "id": "course",
-        "name": "Academy course",
-        "name_cs": "Kurz Akademie",
-        "categories": [
-          "academy"
-        ],
-        "tier": "mid",
-        "pays_eur": 1127.89,
-        "price": {
-          "amount": "27,560 CZK",
-          "unit": "a seat"
-        },
-        "price_cs": {
-          "amount": "27 560 Kč",
-          "unit": "za místo"
-        },
-        "goals": [
-          "leader",
-          "grow"
-        ],
-        "situations": [
-          "new-role",
-          "skill",
-          "grow"
-        ],
-        "text": {
-          "leader": "2 days for engineering managers. Senior course 32,000 CZK, AI-Native course 42,000 CZK.",
-          "grow": "2 days for engineering managers. Senior course 32,000 CZK, AI-Native course 42,000 CZK."
-        },
-        "text_cs": {
-          "leader": "2 dny pro engineering manažery. Kurz pro seniorní 32 000 Kč, AI-Native kurz 42 000 Kč.",
-          "grow": "2 dny pro engineering manažery. Kurz pro seniorní 32 000 Kč, AI-Native kurz 42 000 Kč."
-        },
-        "url": "https://www.engineeringleaders.io/academy/",
-        "url_cs": "https://www.engineeringleaders.io/academy/cs/",
         "stripe": []
       },
       {
@@ -4794,12 +4757,12 @@
           "engineers"
         ],
         "text": {
-          "grow": "At your office, up to 12 people. Rated below 9 of 10, you do not pay.",
-          "engineers": "At your office, up to 12 engineers, on your own codebase."
+          "grow": "We come to your office and train your team only: one group, up to 12 people. Rated below 9 of 10, you do not pay.",
+          "engineers": "We come to your office and train your team only: up to 12 engineers, on your own codebase."
         },
         "text_cs": {
-          "grow": "U vás v kanceláři, až 12 lidí. Pod 9 z 10 neplatíte.",
-          "engineers": "U vás v kanceláři, až 12 inženýrů, nad vaším kódem."
+          "grow": "Přijedeme k vám a školíme jen váš tým: jedna skupina, až 12 lidí. Pod 9 z 10 neplatíte.",
+          "engineers": "Přijedeme k vám a školíme jen váš tým: až 12 inženýrů, nad vaším kódem."
         },
         "url": "https://www.engineeringleaders.io/for-companies/",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/",
@@ -4945,40 +4908,6 @@
         "stripe": []
       },
       {
-        "id": "academy-year",
-        "name": "Academy yearly plan",
-        "name_cs": "Roční plán Akademie",
-        "categories": [
-          "academy",
-          "subscription"
-        ],
-        "tier": "high",
-        "pays_eur": 10435.85,
-        "price": {
-          "amount": "255,000 CZK",
-          "unit": "for 12 months"
-        },
-        "price_cs": {
-          "amount": "255 000 Kč",
-          "unit": "na 12 měsíců"
-        },
-        "goals": [
-          "grow"
-        ],
-        "situations": [
-          "grow"
-        ],
-        "text": {
-          "grow": "2 in-house workshops, 2 course seats, 6 masterclass seats. 4 workshops: 510,000 CZK. 6 workshops: 765,000 CZK."
-        },
-        "text_cs": {
-          "grow": "2 in-house workshopy, 2 místa na kurzech, 6 míst na masterclass. 4 workshopy: 510 000 Kč. 6 workshopů: 765 000 Kč."
-        },
-        "url": "https://www.engineeringleaders.io/academy/subscription",
-        "url_cs": "https://www.engineeringleaders.io/academy/cs/subscription",
-        "stripe": []
-      },
-      {
         "id": "fractional-cto",
         "name": "Fractional CTO",
         "name_cs": "Fractional CTO",
@@ -5115,8 +5044,8 @@
       },
       {
         "id": "education",
-        "name": "Education",
-        "name_cs": "Education",
+        "name": "Education partnership",
+        "name_cs": "Education partnership",
         "categories": [
           "subscription",
           "mentoring",

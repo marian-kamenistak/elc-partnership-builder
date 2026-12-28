@@ -25,7 +25,7 @@ const TIER_FIT: Record<string, string> = {
 	hiring: "Talent reach",
 	"hiring-meetup": "Hiring Meetup",
 	"intro-sprint": "Intro sprint",
-	education: "Education",
+	education: "Education partnership",
 	visibility: "Visibility",
 	product: "Product",
 	"launch-audit": "Launch Audit",
