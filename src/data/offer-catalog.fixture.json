@@ -3005,16 +3005,6 @@
       "unit": "per_run",
       "status": "live",
       "cta_url": "https://www.engineeringleaders.io/peer-groups/"
-    },
-    {
-      "id": "circle-mentoring",
-      "audience": "b2c",
-      "name": "12 Angry Men add-on: 4 mentoring sessions",
-      "value": "Optional, on top of a 12 Angry Men seat: 4 one-to-one mentoring sessions of 60 minutes with the person who leads your group. Marian for MoMs, EMs and Candidates, Petr Kubelka for Builders.",
-      "price": 1316,
-      "unit": "per_run",
-      "status": "live",
-      "cta_url": "https://www.engineeringleaders.io/peer-groups/"
     }
   ]
 }
