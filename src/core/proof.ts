@@ -124,7 +124,7 @@ export const VOICES: { topics: readonly Topic[]; quote: string; who: string; che
 		topics: ["ai_adoption", "growing_managers"],
 		quote: "His recommendations extended beyond technical solutions, offering strategic advice on improving the overall robustness of the system.",
 		who: "Ondrej Stastny, Chief Digital Officer at TrinityBank, about Marian's advisory work, not about AI adoption",
-		check_at: `${SITE}/mentor/`,
+		check_at: "https://www.marian.coach/testimonials/",
 	},
 	{
 		topics: ["visibility", "reaching_buyers", "hiring"],
