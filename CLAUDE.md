@@ -9,7 +9,7 @@ message to the right tool below), `get_partnership_options`, `match_package`,
 `design_journey`, `request_offer` — price a partnership from the published catalog, no AI-channel
 discount since 2026-10-05 — plus `get_reach_options` and `quote_reach_combo` (2026-09-03), the one-off
 menu behind engineeringleaders.io/reach: single items bought once, combo discount by item count,
-no AI-channel percentage. Registered on the MCP Registry and Smithery.
+no AI-channel percentage. Registered on the MCP Registry and LobeHub (Smithery shut down 2026-10-31).
 
 ## Stack
 - Cloudflare Worker + Durable Object `ElcPartnershipBuilder` (`MCP_OBJECT`), `McpAgent` (`agents` ^0.17), streamable HTTP

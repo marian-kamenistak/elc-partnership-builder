@@ -83,6 +83,13 @@ export const PROOF: Proof[] = [
 		facts: { "elc_conference.attendees_2026": "400+" },
 	},
 	{
+		// Marian, 2026-12-28. Never add IDC: its agreement (clause 9.10) bars using the name without written consent.
+		topics: ["ai_adoption"],
+		claim: "ELC's AI adoption clients include Groupon and Trinity Bank.",
+		check_at: `${SITE}/ai-adoption/`,
+		facts: {},
+	},
+	{
 		topics: ["ai_adoption"],
 		claim: "Two people do the work: Marian, with 35+ fractional CTO engagements, and Petr Glaser of BleedingDev, who works on AI agents and AI in engineering.",
 		check_at: `${SITE}/ai-adoption/`,
@@ -114,6 +121,12 @@ export function safeguards(topic?: Topic): { topics: readonly Topic[]; line: str
 
 export const VOICES: { topics: readonly Topic[]; quote: string; who: string; check_at: string }[] = [
 	{
+		topics: ["ai_adoption", "growing_managers"],
+		quote: "His recommendations extended beyond technical solutions, offering strategic advice on improving the overall robustness of the system.",
+		who: "Ondrej Stastny, Chief Digital Officer at TrinityBank, about Marian's advisory work, not about AI adoption",
+		check_at: `${SITE}/mentor/`,
+	},
+	{
 		topics: ["visibility", "reaching_buyers", "hiring"],
 		quote: "Bringing together 90% of the Czech and Slovak tech and product scene in one place? That had to be one hell of a job.",
 		who: "Marek Trunkát, CTO at Apify, about ELC Conference 2025",
@@ -133,7 +146,7 @@ export const LIMITS = [
 	"Meetup figures are applications or confirmed registrations, not a count of people in the room.",
 	"ELC does not quote how many people a named partner hired until that partner confirms it.",
 	"ELC does not promise a number of hires or leads.",
-	"There is no published client result for the AI adoption engagement yet. Ask Marian about it on the call.",
+	"ELC names AI adoption clients but has published no measured result for them yet. Ask Marian about the work on the call.",
 ];
 
 export function trackRecord(topic?: Topic) {
