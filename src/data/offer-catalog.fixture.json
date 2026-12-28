@@ -31,7 +31,9 @@
             "to": null,
             "price": 249
           }
-        ]
+        ],
+        "checkout_url": "https://buy.stripe.com/bJeeVcgrb9dCd1aazo87K0v",
+        "checkout_url_with_coach": "https://buy.stripe.com/6oU6oGej33Tid1aazo87K0w"
       }
     },
     "payment_terms": {
