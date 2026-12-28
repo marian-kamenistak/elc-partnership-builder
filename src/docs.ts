@@ -29,17 +29,17 @@ export function docsHtml(tools: ToolDoc[], discountPct: number | null): string {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ELC Membership Builder — MCP server | Engineering Leaders Community</title>
+<title>ELC Package Builder — MCP server | Engineering Leaders Community</title>
 <meta name="description" content="Build a tailored ELC membership package from your own AI assistant: qualify, match a tier, customize priced line items, and send the inquiry${discountPct ? ` with a ${discountPct}% AI-channel discount` : ""}. Free remote MCP server, no auth.">
 <link rel="canonical" href="${ENDPOINT}">
-<meta property="og:title" content="ELC Membership Builder — MCP server">
+<meta property="og:title" content="ELC Package Builder — MCP server">
 <meta property="og:description" content="Build a tailored ELC membership from your AI assistant${discountPct ? ` — ${discountPct}% AI-channel discount applied at inquiry` : ""}. 4,000+ engineering leaders in Central Europe.">
 <meta property="og:url" content="${ENDPOINT}">
 <meta property="og:type" content="website">
 <script type="application/ld+json">${JSON.stringify({
 		"@context": "https://schema.org",
 		"@type": "SoftwareApplication",
-		name: "ELC Membership Builder",
+		name: "ELC Package Builder",
 		applicationCategory: "BusinessApplication",
 		operatingSystem: "Any (MCP server, streamable HTTP)",
 		url: ENDPOINT,
@@ -62,7 +62,7 @@ export function docsHtml(tools: ToolDoc[], discountPct: number | null): string {
 </style>
 </head>
 <body>
-<h1>ELC Membership Builder — MCP server</h1>
+<h1>ELC Package Builder — MCP server</h1>
 <p>Build a tailored company membership with Engineering Leaders Community — 4,000+ engineering leaders across Prague, Brno, Bratislava and Kraków — directly from your AI assistant. Start with what hurts, for you or for your company: it asks the questions that find the cause, shows the steps that solve it, and builds one package with prices. Then change it line item by line item and send the inquiry.</p>
 ${discountLine}
 <p><strong>Endpoint:</strong> <code>${ENDPOINT}</code> (streamable HTTP, no auth, no signup)</p>

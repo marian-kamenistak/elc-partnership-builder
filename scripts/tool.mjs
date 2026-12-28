@@ -150,7 +150,7 @@ const TOOLS = {
 		return toolResult({
 			...base,
 			composed_package: { package: preset?.name ?? preset_id, items: count, list_total: total, ...(d ? { ai_channel_total: d.discounted, discount_pct: d.pct } : {}) },
-			booking_note: `${preset?.name ?? preset_id} package, ${count} items, ${eur(d ? d.discounted : total)}/year${d ? ` (incl. ${d.pct}% AI-channel discount)` : ""}. Built with the ELC partnership builder.`,
+			booking_note: `${preset?.name ?? preset_id} package, ${count} items, ${eur(d ? d.discounted : total)}/year${d ? ` (incl. ${d.pct}% AI-channel discount)` : ""}. Built with the ELC Package Builder.`,
 			tip: "Give the visitor the booking_note verbatim to paste into the booking form's note field.",
 			...(d ? { discount_caveat: "Booking a call does not itself lock the AI-channel discount; request_offer is what registers it." } : {}),
 		});

@@ -136,10 +136,10 @@ function openapi() {
 	return {
 		openapi: "3.1.0",
 		info: {
-			title: "ELC Membership Builder API",
+			title: "ELC Package Builder API",
 			version: "1.0.0",
 			description:
-				"Read-only REST layer over the ELC Membership Builder: qualify, match, customize and plan a company membership with Engineering Leaders Community (4,000+ engineering leaders, Central Europe). Prices come from the published catalog the website renders. Sending an offer runs through the MCP server at /mcp/partnership or the chat at /partner/chat/.",
+				"Read-only REST layer over the ELC Package Builder: qualify, match, customize and plan a company membership with Engineering Leaders Community (4,000+ engineering leaders, Central Europe). Prices come from the published catalog the website renders. Sending an offer runs through the MCP server at /mcp/partnership or the chat at /partner/chat/.",
 			contact: { name: "Engineering Leaders Community", url: `${SITE}/partner/`, email: "weare@engineeringleaders.io" },
 			license: { name: "MIT" },
 		},

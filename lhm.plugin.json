@@ -3,7 +3,7 @@
   "authorUrl": "https://github.com/marian-kamenistak",
   "cloudEndpoint": "https://www.engineeringleaders.io/mcp/partnership",
   "description": "MCP server: say what hurts and get the cause, the steps that solve it and one priced package from Engineering Leaders Community (4,000+ engineering leaders, Central Europe). Checked track record, real catalog prices, a 12-month plan.",
-  "homepage": "https://www.engineeringleaders.io/partner/ai/",
+  "homepage": "https://www.engineeringleaders.io/partner/package-builder/",
   "identifier": "marian-kamenistak-elc-partnership-builder",
   "name": "elc-partnership-builder",
   "prompts": [],

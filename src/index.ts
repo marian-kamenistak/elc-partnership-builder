@@ -281,6 +281,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 	server = new McpServer(
 		{
 			name: "elc-partnership-builder",
+			title: "ELC Package Builder",
 			version: "1.0.0",
 		},
 		{
@@ -547,7 +548,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 									count,
 									listTotal: total,
 									discount: d,
-									note: `${name} package, ${count} items, ${eur(d ? d.discounted : total)}/year${d ? ` (incl. ${d.pct}% AI-channel discount)` : ""}. Built with the ELC membership builder.`,
+									note: `${name} package, ${count} items, ${eur(d ? d.discounted : total)}/year${d ? ` (incl. ${d.pct}% AI-channel discount)` : ""}. Built with the ELC Package Builder.`,
 								},
 							}),
 						),

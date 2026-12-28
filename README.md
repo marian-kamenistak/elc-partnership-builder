@@ -1,4 +1,4 @@
-# elc-partnership-builder
+# ELC Package Builder
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.engineeringleaders%2Felc--partnership--builder-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=elc-partnership-builder)
@@ -30,7 +30,7 @@ Cursor (`.cursor/mcp.json`):
 
 ChatGPT (developer mode): Settings → Connectors → Add → the endpoint as the MCP server URL.
 
-No MCP-capable tool? The same builder runs as a chat at [engineeringleaders.io/partner/chat](https://www.engineeringleaders.io/partner/chat/?ref=github), and the connect guide lives at [engineeringleaders.io/partner/ai](https://www.engineeringleaders.io/partner/ai/?ref=github).
+No MCP-capable tool? The same builder runs as a chat at [engineeringleaders.io/partner/chat](https://www.engineeringleaders.io/partner/chat/?ref=github), and the connect guide lives at [engineeringleaders.io/partner/package-builder](https://www.engineeringleaders.io/partner/package-builder/?ref=github).
 
 ## Tools
 
