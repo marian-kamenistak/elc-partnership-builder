@@ -328,7 +328,7 @@
       "id": "starter",
       "row": "start",
       "name": "12 Angry Men seats",
-      "question_band": "Put your managers in 12 Angry Men peer groups",
+      "question_band": "Put your managers and engineers in 12 Angry Men peer groups",
       "price": 2970,
       "interest": "talent",
       "items": [
@@ -2355,8 +2355,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "A peer group seat for each of your leaders",
-      "value": "Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry EMs, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
+      "name": "A peer group seat for each person you enrol",
+      "value": "For managers and for engineers. Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry EMs, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2453,7 +2453,7 @@
     {
       "id": "edu-inhouse-workshop",
       "name": "In-house workshop, 2 days",
-      "value": "Two days at your office for up to 12 of your people, built on the Academy curriculum for your situation. EUR 2,048 a day. Rated below 9 of 10 on site, you do not pay.",
+      "value": "Two days at your office for up to 12 of your managers or engineers, built on the Academy curriculum for your situation. EUR 2,048 a day. Rated below 9 of 10 on site, you do not pay.",
       "category": "addon-development",
       "interests": [
         "talent"

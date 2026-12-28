@@ -3,12 +3,12 @@
  * it, and one composed package across all their problems (2026-12-28, Marian: "situate it the way
  * it finds the problems, and offers solutions, and builds the full package").
  *
- * The ten home-page problems (elc-web ProblemPicker.astro) plus the new-city one. Same problems,
+ * The eleven home-page problems (elc-web ProblemPicker.astro) plus the new-city one. Same problems,
  * same first step: change both together. Everything is deterministic; the connecting model only
  * talks. Text that matches no problem returns the list, never a guess.
  */
 import { SITE } from "../content";
-import { defaultBasket, eur, hireFee, liveMemberOffers, oneoffById, presetById, resolveBasket } from "./catalog";
+import { defaultBasket, eur, hireFee, liveItems, liveMemberOffers, oneoffById, presetById, resolveBasket } from "./catalog";
 import { PROOF, safeguards, TOPICS, type Topic } from "./proof";
 import { isSeatPriced, priceSeats, seatSpecFor } from "./seats";
 
@@ -106,6 +106,8 @@ const memberPrice = (id: string): number => {
 	if (!o) throw new Error(`diagnose: unknown member offer ${id}`);
 	return o.price;
 };
+// In the catalog as an Education add-on; also sold on its own on /for-companies/#engineers.
+const INHOUSE_WORKSHOP = liveItems.find((i) => i.id === "edu-inhouse-workshop")!.tiers.education.price;
 const coachYear = liveMemberOffers().find((m) => m.id === "ai-coach")!.price_12_months!;
 const mentoring = (why: string) => linkStep("mentoring", "1:1 mentoring", why, "/mentor/", OWN_PAGE_PRICE.mentoringSession, "a session", "6 sessions in a quarter cost less per session");
 
@@ -131,6 +133,30 @@ export const PROBLEMS: Problem[] = [
 			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
 		start: (c) => (c.people === undefined ? 0 : c.people >= 5 ? 1 : c.people >= 3 ? 2 : 0),
+	},
+	{
+		id: "engineers",
+		audience: "company",
+		topic: "growing_managers",
+		says: "Our engineers need to become product builders.",
+		match: [/\b(product|ai) builders?\b/, /\b(engineers|developers)\b.{0,40}\b(ship|build|work)(ing)? .{0,12}\b(ai|agents?)\b/, /\b(train|upskill|grow|develop|teach|reskill)(ing)?\b.{0,30}\b(engineers|developers|programmers)\b/, /\b(engineers|developers)\b.{0,30}\b(need|have|want|should|must) to (grow|learn|become|own|think)\b/, /\b(workshops?|training|courses?)\b.{0,20}\bfor (our |my |the |\d+ )?(senior |staff )?(engineers|developers)\b/, /(rozvíjet|školení|vyškolit|workshop).{0,30}(inženýr|vývojář)/],
+		ask: [
+			{ q: "Do these engineers manage people?", then: "No: 12 Angry Builders is for them. Yes: that is the managers' problem, use a manager peer group." },
+			{ q: "What should they do in six months that they do not do today?", then: "Ship real work with AI: the AI workshops. Own the product decision: the masterclass Ship Outcomes, Not Features at the Academy. Compare notes with builders outside your company: 12 Angry Builders." },
+			{ q: "One or two people, or a whole team?", then: "One or two: seats. From about five: the in-house workshop costs less per person." },
+			{ q: "Do they follow a discussion in Czech?", then: "12 Angry Builders and the AI workshops run in Czech. If not, start with an in-house workshop and agree the language on a call." },
+		],
+		wrong_tool: "Your engineers have the skills and the process stops them from using them: that is AI adoption or a management problem, a course does not fix it.",
+		steps: [
+			seatStep("starter", "Each engineer gets a place in 12 Angry Builders, the peer group for product builders who ship with AI and do not manage a team.", "for one run"),
+			{ ...linkStep("academy-ai", "Academy AI workshops", "Six live workshops for senior and staff engineers on their own work.", "/academy/ai-augmented", 0, ""), price: "CZK 97,000 for the first seat, the next seats cost less", fits: (c) => (c.people ?? 1) <= 12 },
+			{
+				...linkStep("inhouse-workshop", "In-house workshop", "Two days at your office for up to 12 engineers, built on your codebase.", "/for-companies/#engineers", INHOUSE_WORKSHOP, "for 2 days"),
+				amount: (c) => INHOUSE_WORKSHOP * Math.ceil((c.people ?? 1) / 12),
+				note: (c) => `${(c.people ?? 1) > 12 ? `${Math.ceil(c.people! / 12)} groups of up to 12; ` : ""}rated below 9 of 10, you do not pay`,
+			},
+		],
+		start: (c) => ((c.people ?? 1) >= 5 ? 2 : 0),
 	},
 	{
 		id: "hire",

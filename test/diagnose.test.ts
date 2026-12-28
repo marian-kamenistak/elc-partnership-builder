@@ -31,6 +31,9 @@ describe("finding the problem", () => {
 		["we want to buy a list of CTOs", "buyers"],
 		["I have a hard conversation with a report next week", "skill"],
 		["Nemůžeme najít seniorní vývojáře", "hire"],
+		["We want to train our engineers to become product builders", "engineers"],
+		["Our developers need to learn to ship with AI agents", "engineers"],
+		["Is there a workshop for our senior engineers?", "engineers"],
 	];
 	for (const [text, id] of cases) it(`"${text}" → ${id}`, () => expect(first(text)[0]).toBe(id));
 
@@ -84,6 +87,11 @@ describe("composing the package", () => {
 	it("does not put eight managers in a package for three", () => {
 		expect(buildPlans(["grow"], { people: 8 }).full.lines.map((l) => l.step.key)).toEqual(["starter"]);
 		expect(buildPlans(["grow"], { people: 3 }).full.lines.map((l) => l.step.key)).toEqual(["education"]);
+	});
+	it("sizes the engineers' offer by headcount", () => {
+		expect(buildPlans(["engineers"], { people: 2 }).start.lines.map((l) => l.step.key)).toEqual(["starter"]);
+		expect(buildPlans(["engineers"], { people: 8 }).start).toMatchObject({ total: 4096 });
+		expect(buildPlans(["engineers"], { people: 20 }).full).toMatchObject({ total: 2 * 4096 });
 	});
 	it("does not double buy in the start either", () => {
 		const p = buildPlans(["hire", "visible"], { open_senior_roles: 3 });
