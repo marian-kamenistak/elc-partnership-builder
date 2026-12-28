@@ -1,7 +1,7 @@
 # elc-partnership-builder
 
 ## What this is
-The Partnership AI Builder for the **elc** stream: an authless MCP server at
+The **ELC Package Builder** (public name since 2026-12-28; repo, Worker, registry id and endpoint keep `elc-partnership-builder`) for the **elc** stream: an authless MCP server at
 `https://www.engineeringleaders.io/mcp/partnership` plus the chat backend for the
 `/partner/chat/` widget on elc-web. Thirteen tools: `diagnose_problem` (2026-12-28, the first call: a problem in, its cause, steps and one composed package out; `src/core/diagnose.ts`), `get_track_record` (proof, guarantees, limits; `src/core/proof.ts`), `get_started` (routes a greeting/test/unclear
 message to the right tool below), `get_partnership_options`, `match_package`,
@@ -44,6 +44,7 @@ no AI-channel percentage. Registered on the MCP Registry and LobeHub (Smithery s
 - [ ] `wrangler deploy` exits 0
 - [ ] `tools/list` POST to `https://www.engineeringleaders.io/mcp/partnership` returns **14** — the 13 tools above plus `get_more_tools`, which `instrumentMcpUsage` injects; GET returns 200 HTML
 - [ ] `wrangler tail --format json` for 60s: zero `console.error`, zero exceptions
+- [ ] `server.json` changed (title, description, websiteUrl): bump its `version` and republish with `mcp-publisher` (recipe: LAUNCH-STATUS.md), then read the entry back from the registry API. A deploy does not update the listing: it advertised the 16% AI discount for 12 weeks after the discount ended (found 2026-12-28)
 - [ ] Any offer change also walked through the stream checklist in `business/elc/CLAUDE.md` (pages, elc-web, llms, schemas)
 
 ## Gotchas
