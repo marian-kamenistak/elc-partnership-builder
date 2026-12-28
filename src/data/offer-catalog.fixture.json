@@ -1276,30 +1276,6 @@
       }
     },
     {
-      "id": "conference-speaker-slot",
-      "journey": {
-        "cadence": "one-off",
-        "anchor": "2027-04"
-      },
-      "name": "Speaker slot at ELC Conference",
-      "value": "Your CTO or VP gets a priority talk slot in April, with 500+ engineering leaders attending.",
-      "category": "addon-stage",
-      "interests": [
-        "hiring",
-        "talent"
-      ],
-      "tiers": {
-        "hiring": {
-          "role": "addon",
-          "price": 3500
-        },
-        "education": {
-          "role": "addon",
-          "price": 3500
-        }
-      }
-    },
-    {
       "id": "speaking-coach",
       "name": "1:1 speaking coach session",
       "value": "Your speaker preps the talk with a coach before going on stage.",
@@ -1556,7 +1532,7 @@
     {
       "id": "prime-conference-stage",
       "name": "Main-stage speaker preparation",
-      "value": "We help your speaker shine and pass the ELC speaker criteria: the right topic, a public speaking coach and a first review for the April main stage, in front of 500+ people. A place on the stage is earned through the same criteria as the rest of the programme.",
+      "value": "We make your speaker interesting for the April main stage: content sessions to find and shape the story, a public speaking coach, dry runs and a first review. 500+ people are expected in the room. A place on the main stage cannot be bought; it is earned through the same criteria as the rest of the programme.",
       "category": "addon-stage",
       "journey": {
         "cadence": "one-off",
@@ -2830,7 +2806,7 @@
       "id": "conference-main-stage",
       "item": "prime-conference-stage",
       "name": "Main-stage speaker preparation",
-      "value": "We help your speaker shine and pass the ELC speaker criteria: the right topic, a public speaking coach and a first review for the April main stage, in front of 500+ people. A place on the stage is earned through the same criteria as the rest of the programme.",
+      "value": "We make your speaker interesting for the April main stage: content sessions to find and shape the story, a public speaking coach, dry runs and a first review. 500+ people are expected in the room. A place on the main stage cannot be bought; it is earned through the same criteria as the rest of the programme.",
       "examples": [
         "Your CTO tells the story of one hard technical decision",
         "Put your engineering brand in front of the whole CEE community in one talk",
@@ -3007,6 +2983,10 @@
       "name": "ELC Conference pass",
       "value": "One day in Prague on 22 April 2027: main-stage talks, hands-on workshops and 1:1 mentoring. 15% off from 4 passes in one order, 25% off from 10. Rate the day below 4 out of 5, tell us why in one sentence, and the ticket money comes back.",
       "price": 395,
+      "next_price": {
+        "from": "2027-03-12",
+        "price": 519
+      },
       "unit": "per_pass",
       "status": "live",
       "cta_url": "https://www.elc-conference.io/passes"
