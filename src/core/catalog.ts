@@ -145,6 +145,15 @@ export const liveItems: Item[] = catalog.items
 		return i;
 	});
 
+/** Published price of a conference item. The conference has its own scope, so liveItems leaves it out. */
+export const conferencePrice = (id: string): number => {
+	const price = catalog.items.find((i) => i.id === id)?.tiers?.conference?.price;
+	if (price === undefined) throw new Error(`catalog has no conference price for ${id}`);
+	return price;
+};
+/** The wizard's situations (catalog.yaml `offering`), for the check that diagnose.ts asks about the same ones. */
+export const offeringSituations = (raw as unknown as { offering: { situations: { id: string; goal: string; en: string }[] } }).offering.situations;
+
 export const presets: Preset[] = catalog.presets.filter((p) => PRESET_IDS.includes(p.id));
 export const routing = catalog.routing;
 export const meta = catalog.meta;

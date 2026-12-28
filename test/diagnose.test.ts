@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildPlans, diagnose, findProblems, PROBLEMS, renderDiagnosis } from "../src/core/diagnose";
-import { presetById } from "../src/core/catalog";
+import { offeringSituations, presetById } from "../src/core/catalog";
 import { serverInstructions } from "../src/core/render";
 
 const first = (text: string) => {
@@ -37,6 +37,10 @@ describe("finding the problem", () => {
 	];
 	for (const [text, id] of cases) it(`"${text}" → ${id}`, () => expect(first(text)[0]).toBe(id));
 
+	it("asks about the same situations as the home-page wizard and the offering map", () => {
+		const wizard = offeringSituations.filter((s) => s.goal !== "agents").map((s) => `${s.id}: ${s.en}`);
+		expect(PROBLEMS.map((p) => `${p.id}: ${p.says}`).sort()).toEqual(wizard.sort());
+	});
 	it("recognises each problem by its own label", () => {
 		for (const p of PROBLEMS) expect(findProblems(p.says, p.audience), p.says).toContain(p.id);
 	});

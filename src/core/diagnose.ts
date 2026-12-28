@@ -3,12 +3,12 @@
  * it, and one composed package across all their problems (2026-12-28, Marian: "situate it the way
  * it finds the problems, and offers solutions, and builds the full package").
  *
- * The eleven home-page problems (elc-web ProblemPicker.astro) plus the new-city one. Same problems,
- * same first step: change both together. Everything is deterministic; the connecting model only
+ * The situations of catalog.yaml `offering`, which the home-page wizard (elc-web ProblemPicker.astro)
+ * and the offering map show: change both together, test/diagnose.test.ts fails when they differ. Everything is deterministic; the connecting model only
  * talks. Text that matches no problem returns the list, never a guess.
  */
 import { SITE } from "../content";
-import { defaultBasket, eur, hireFee, liveItems, liveMemberOffers, oneoffById, presetById, resolveBasket } from "./catalog";
+import { conferencePrice, defaultBasket, eur, hireFee, liveItems, liveMemberOffers, oneoffById, presetById, resolveBasket } from "./catalog";
 import { PROOF, safeguards, TOPICS, type Topic } from "./proof";
 import { isSeatPriced, priceSeats, seatSpecFor } from "./seats";
 
@@ -162,7 +162,7 @@ export const PROBLEMS: Problem[] = [
 		id: "hire",
 		audience: "company",
 		topic: "hiring",
-		says: "We cannot find senior engineers.",
+		says: "We need to hire top talent.",
 		match: [/\bhir(e|es|ing)\b/, /\b(open|senior|unfilled)\b.{0,30}\b(roles?|positions?|vacanc)/, /\bvacanc(y|ies)\b/, /\bcandidates?\b/, /\brecruit(ing|ment|er|ers)?\b/, /\btalent (acquisition|pipeline|pool)\b|\battract\b.{0,20}\btalent\b/, /\b(recruitment |hiring )?agenc(y|ies)\b/, /\b(find|attract|fill)\b.*\b(engineers?|developers?|roles?|cto|vp|manager)\b/, /nábor|najmout|kandidát|seniorní/],
 		ask: [
 			{ q: "How many senior roles in the next 12 months?", then: "One or two: Coffee Direct, where you pay only when someone starts. Three or more: Full-year Talent reach, because people see you all year." },
@@ -233,7 +233,7 @@ export const PROBLEMS: Problem[] = [
 		id: "new-city",
 		audience: "company",
 		topic: "new_city",
-		says: "We are opening in a new city and nobody knows us there.",
+		says: "We are opening in a new city.",
 		match: [/\b(new|open(ing)?|build(ing)?|launch(ing)?|set(ting)? up)\b.{0,25}\b(site|office|hub|city|location|branch|community)\b/, /\b(expand(ing)?|expansion|enter(ing)?)\b.{0,30}\b(cee|central europe|poland|slovakia|czechia|market|krak[oó]w|brno|bratislava)\b/, /pobočk/],
 		ask: [
 			{ q: "Which city, and when does the first person start?", then: "ELC plans each meetup two months ahead." },
@@ -245,6 +245,24 @@ export const PROBLEMS: Problem[] = [
 			presetStep("launch-audit", "You learn if the city is ready and get a 90-day plan.", "once", { url: `${SITE}/for-companies/community-launch/` }),
 			presetStep("community-launch", "The audit plus three meetups with ELC members in the room, then a hand-over.", "once", { url: `${SITE}/for-companies/community-launch/`, covers: ["visible"] }),
 			presetStep("launch-run", "Six meetups in one year, a quarterly report and the city kept for you.", "for 12 months", { url: `${SITE}/for-companies/community-launch/`, covers: ["visible"] }),
+		],
+	},
+	{
+		id: "conference",
+		audience: "company",
+		topic: "visibility",
+		says: "We want to be at ELC Conference.",
+		match: [/\bconference\b/, /\b(pioneer|navigator|luminary)\b/, /konferenc/],
+		ask: [
+			{ q: "What should the day bring you: hires, buyers, or a day of learning for your team?", then: "Hires: Navigator. To be the company of the day: Luminary. Learning: team passes." },
+			{ q: "Do you have a speaker with a real story?", then: "Apply through the call for speakers, it is free. The stage cannot be bought; preparation with a coach can." },
+		],
+		wrong_tool: "You want to buy a talk on the main stage. It is not for sale.",
+		steps: [
+			linkStep("conference-pass", "Conference pass", "One day for your team, 15% off from 4 passes in one order, 25% off from 10.", "https://www.elc-conference.io/passes", memberPrice("conference-pass"), "a pass"),
+			linkStep("conf-pioneer", "Pioneer partner", "Tickets, a newsletter spotlight and your logo.", "https://www.elc-conference.io/partner/", conferencePrice("conf-pioneer"), "for one conference"),
+			linkStep("conf-navigator", "Navigator partner", "The conference partnership for hiring.", "https://www.elc-conference.io/partner/", conferencePrice("conf-navigator"), "for one conference"),
+			linkStep("conf-luminary", "Luminary partner", "The partner of the day.", "https://www.elc-conference.io/partner/", conferencePrice("conf-luminary"), "for one conference"),
 		],
 	},
 	// ── one person ──────────────────────────────────────────────────────────────────────────────
@@ -331,6 +349,16 @@ export const PROBLEMS: Problem[] = [
 			linkStep("profile-strength", "Profile Strength", "How recruiters and AI screening read your profile, with a fix list.", "/engineering-profile-strength/", OWN_PAGE_PRICE.profileReport, "a report"),
 			linkStep("candidates", "12 Angry Talents", "A peer group for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
 		],
+	},
+	{
+		id: "conference-you",
+		audience: "individual",
+		topic: "individual",
+		says: "I want to be at ELC Conference.",
+		match: [/\bconference\b/, /konferenc/],
+		ask: [{ q: "Do you want to listen or to speak?", then: "Listen: the pass. Speak or mentor: apply through https://www.elc-conference.io/cfp/, it is free." }],
+		wrong_tool: "You want a developer conference on tools: this one is about leading engineering teams.",
+		steps: [linkStep("conference-pass", "Conference pass", "One day in Prague. The ticket money comes back if you rate the day below 4 out of 5.", "https://www.elc-conference.io/passes", memberPrice("conference-pass"), "a pass")],
 	},
 ];
 
