@@ -133,8 +133,7 @@
       },
       "excluded_from_combo": [
         "job-listing",
-        "speaker-development",
-        "newsletter-classified"
+        "speaker-development"
       ],
       "example_combos": [
         {
@@ -2892,22 +2891,6 @@
       "included_in": [
         "hiring"
       ]
-    },
-    {
-      "id": "newsletter-classified",
-      "name": "A classified in the Leaders' Brief",
-      "value": "30 words and one link in the monthly ELC newsletter. For tools and events, never jobs: roles go on the job board. Three classifieds per issue.",
-      "examples": [
-        "A developer tool engineering leaders should try",
-        "A conference, hackathon or open day"
-      ],
-      "outcomes": [
-        "3,000+ subscribers, engineering leaders in Central Europe",
-        "1,500+ of them open every issue"
-      ],
-      "price": 290,
-      "lead_time": "Next monthly issue",
-      "included_in": []
     },
     {
       "id": "dinner",

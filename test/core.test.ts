@@ -299,8 +299,8 @@ import { ONEOFF_IDS, oneoffMeta, oneoffs, quoteOneoffs } from "../src/core/catal
 import { reachOptions } from "../src/core/reach";
 
 describe("one-offs", () => {
-	it("ship nine items with resolved outcomes and no placeholders or notes", () => {
-		expect(oneoffs.length).toBeGreaterThanOrEqual(9);
+	it("ship eight items with resolved outcomes and no placeholders or notes", () => {
+		expect(oneoffs.length).toBeGreaterThanOrEqual(8);
 		for (const o of oneoffs) {
 			expect(o.price).toBeGreaterThan(0);
 			expect(o.examples.length).toBeGreaterThanOrEqual(2);
@@ -343,7 +343,7 @@ describe("one-offs", () => {
 		});
 	});
 
-	it("combo discount: 1 item none, 2 items 10%, 3+ items 15%, job listing and classified never count", () => {
+	it("combo discount: 1 item none, 2 items 10%, 3+ items 15%, the job listing never counts", () => {
 		expect(oneoffMeta?.combo_discounts).toEqual([
 			{ min_items: 2, pct: 10 },
 			{ min_items: 3, pct: 15 },
@@ -367,12 +367,6 @@ describe("one-offs", () => {
 		expect(withJob.combo).toBeNull();
 		expect(withJob.total).toBe(3500);
 		expect(withJob.items.find((i) => i.id === "job-listing")?.counts_toward_combo).toBe(false);
-
-		// Same for the €290 newsletter classified (2026-10-25): excluded from combos by catalog policy.
-		const withClassified = quoteOneoffs(["podcast-episode", "newsletter-classified"]);
-		expect(withClassified.combo).toBeNull();
-		expect(withClassified.total).toBe(3290);
-		expect(withClassified.items.find((i) => i.id === "newsletter-classified")?.counts_toward_combo).toBe(false);
 	});
 
 	it("drops unknown ids by name and de-duplicates", () => {

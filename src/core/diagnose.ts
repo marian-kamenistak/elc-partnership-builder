@@ -178,8 +178,8 @@ export const PROBLEMS: Problem[] = [
 		],
 		wrong_tool: "You want member contact data, a stage pitch or bought introductions. None of them is for sale.",
 		steps: [
-			oneoffStep("newsletter-classified", "Newsletter classified", "30 words and a link in the Leaders' Brief, to test the message.", "/reach/#newsletter-classified"),
 			oneoffStep("dinner", "Decision-maker dinner", "Ten decision-makers from a category you define, at one table.", "/reach/#dinner"),
+			oneoffStep("newsletter-dedicated", "Dedicated newsletter", "One email to the whole list, only your message.", "/reach/#newsletter-dedicated"),
 			presetStep("product", "A dinner, a meetup and speaker slots across one year.", "a year", { covers: ["visible"] }),
 		],
 	},

@@ -92,7 +92,7 @@ export function renderError(p: { error: string; message?: string }): string {
 
 export function renderGetStarted(menu: { question: string; name: string }[], conferenceMcp: string): string {
 	return [
-		`This is the Engineering Leaders Community Package Builder. Tell it what hurts, for you or for your company, and it finds the cause, the steps that solve it and the full package with prices. It also composes a company membership with ELC (${ELC_FACTS.membersLabel} engineering leaders in ${andJoin(ELC_FACTS.cities)}), and quotes single one-off items (a newsletter classified, a hosted meetup, a dinner) for companies that want one thing once.`,
+		`This is the Engineering Leaders Community Package Builder. Tell it what hurts, for you or for your company, and it finds the cause, the steps that solve it and the full package with prices. It also composes a company membership with ELC (${ELC_FACTS.membersLabel} engineering leaders in ${andJoin(ELC_FACTS.cities)}), and quotes single one-off items (a dedicated newsletter, a hosted meetup, a dinner) for companies that want one thing once.`,
 		`Questions it answers:\n${menu.map((m) => `- "${m.question}" → \`${m.name}\``).join("\n")}`,
 		`ELC Conference 2027 partner packages and tickets are not sold here: they have their own MCP server, ${conferenceMcp}`,
 		"Next: ask the user what they want to solve, and if it is for them or for their company. Then call diagnose_problem with their words. If they already know the item they want: get_partnership_options for a year, get_reach_options for one thing once.",
@@ -123,7 +123,7 @@ export function renderOptions(o: ReturnType<typeof partnershipOptions>): string 
 	out.push(
 		[
 			"Other starting points:",
-			`- One thing once (classified, Meetup at your office, dinner): get_reach_options.`,
+			`- One thing once (dedicated newsletter, Meetup at your office, dinner): get_reach_options.`,
 			`- ELC runs a meetup in the company's office end to end, or coaches one speaker: ${SITE}/reach/meetup/ and ${SITE}/reach/speaker-program/ (get_reach_options prices both).`,
 			`- A recurring community under the company's name in a CEE city (Launch Audit, Community Launch, Launch + Run): ${SITE}/for-companies/community-launch/. These keep a 100% credit within 90 days instead of any AI-channel percentage; lead time two months per meetup.`,
 		].join("\n"),
