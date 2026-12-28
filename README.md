@@ -4,13 +4,11 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.engineeringleaders%2Felc--partnership--builder-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=elc-partnership-builder)
 [![mcptry](https://mcptry.com/badge/io.engineeringleaders/elc-partnership-builder)](https://mcptry.com/servers/io.engineeringleaders/elc-partnership-builder)
 
-"What does it cost to partner with an engineering community in Central Europe, and what do we get month by month?"
+"We cannot find senior engineers. What should we do about it?"
 
-This MCP server answers it with real numbers. It builds a tailored company partnership with [Engineering Leaders Community](https://www.engineeringleaders.io/partner/?ref=github) — 3,700+ CTOs, VPs of Engineering, engineering managers and tech leads across Prague, Brno, Bratislava and Kraków — directly from your AI assistant: qualify the goal, match a package, customize priced line items, lay out the 12-month journey, send the itemized offer.
+This MCP server starts from the problem. Say what hurts, for your company or for yourself, and it returns the questions that find the cause, the steps that solve it from free to full, and one package across up to three problems with nothing bought twice. It says when ELC is the wrong tool. [Engineering Leaders Community](https://www.engineeringleaders.io/partner/?ref=github) has 4,000+ members across Prague, Brno, Bratislava and Kraków.
 
-**Inquiries sent through the AI channel get 16% off the composed total**, applied automatically at submission. That is the whole point of connecting: the discount lives on this channel and the web configurator does not carry it.
-
-![The live docs page at engineeringleaders.io/mcp/partnership: the 16% AI-channel discount callout, the endpoint, and the five tools mapped to the buyer questions they answer](docs/docs-page.jpg)
+Prices are list prices. The track record has a public page to check each fact.
 
 ## Connect
 
@@ -38,6 +36,8 @@ No MCP-capable tool? The same builder runs as a chat at [engineeringleaders.io/p
 
 | Tool | Answers |
 |---|---|
+| `diagnose_problem` | This is what hurts. What should we do about it? |
+| `get_track_record` | Why should we trust ELC with this? |
 | `get_partnership_options` | Should my company partner with ELC, and how does membership work? |
 | `get_reach_options` | We want one thing once (a newsletter send, a meetup in our office, a dinner). What does it cost? |
 | `quote_reach_combo` | What do these one-offs cost together? |

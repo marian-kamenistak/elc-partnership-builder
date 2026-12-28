@@ -13,9 +13,9 @@ export function andJoin(items: readonly string[]): string {
 }
 
 export const ELC_FACTS = {
-	// Data Points key `elc_community.members` (Notion registry, read 2026-11-19): display "3,700+".
-	members: 3700,
-	membersLabel: "3,700+",
+	// Data Points key `elc_community.members` (Notion registry, read 2026-12-28): display "4,000+".
+	members: 4000,
+	membersLabel: "4,000+",
 	meetupsPerYear: 12,
 	meetupsHeld: "40+",
 	meetupAttendance: 120,
@@ -28,10 +28,13 @@ export const ELC_FACTS = {
 	newsletterSubscribersLabel: "3,000+",
 	newsletterOpensPerIssueLabel: "1,500+",
 	newsletterOpenRate: 54,
+	// attendees_2026 (achieved) and attendees_target_2027 (a plan: always say "planned").
+	conferenceAttendees2026: 400,
 	conferenceAttendees: 500,
 	nextConference: "April 2027",
-	segmentManagerPlusPct: 69,
-	segmentSeniorIcPct: 21,
+	// derived_segments, 2026-12-21: "61% Manager+ · 39% tech leads and ICs".
+	segmentManagerPlusPct: 61,
+	segmentSeniorIcPct: 39,
 	partnersHiringPerMonth: "2.7",
 } as const;
 

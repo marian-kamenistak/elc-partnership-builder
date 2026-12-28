@@ -10,9 +10,11 @@
 import { SITE } from "./content";
 import { availableItems, discountFor, eur, journeyItemsFor, ONEOFF_IDS, PRESET_IDS, presetById, quoteOneoffs, resolveBasket } from "./core/catalog";
 import { guardrailLines } from "./core/guardrails";
+import { diagnose } from "./core/diagnose";
 import { buildJourney } from "./core/journey";
 import { matchPackage } from "./core/match";
 import { partnershipOptions } from "./core/options";
+import { TOPICS, trackRecord, type Topic } from "./core/proof";
 import { reachOptions } from "./core/reach";
 
 const BASE = "/mcp/partnership/api";
@@ -34,9 +36,33 @@ export function handleApi(path: string, url: URL): Response | null {
 
 	if (route === "/" || route === "") {
 		return json({
-			endpoints: ["/options", "/match", "/customize", "/journey", "/reach", "/reach/quote", "/openapi.json"],
+			endpoints: ["/diagnose", "/track-record", "/options", "/match", "/customize", "/journey", "/reach", "/reach/quote", "/openapi.json"],
 			note: "Read-only. Sending an offer runs through the MCP tool request_offer or the chat at /partner/chat/.",
 		});
+	}
+
+	if (route === "/diagnose") {
+		const num = (k: string) => {
+			const n = Number(url.searchParams.get(k));
+			return n > 0 ? n : undefined;
+		};
+		const who = url.searchParams.get("speaking_for");
+		return json(
+			diagnose({
+				problem: url.searchParams.get("problem")?.slice(0, 2000) || undefined,
+				problem_ids: (url.searchParams.get("problem_ids") ?? "").split(",").filter(Boolean),
+				speaking_for: who === "company" || who === "individual" ? who : undefined,
+				people: num("people"),
+				open_senior_roles: num("open_senior_roles"),
+				budget: num("budget"),
+			}),
+		);
+	}
+
+	if (route === "/track-record") {
+		const topic = url.searchParams.get("topic");
+		if (topic && !(TOPICS as readonly string[]).includes(topic)) return json({ error: `unknown topic, valid: ${TOPICS.join(", ")}` }, 400);
+		return json(trackRecord((topic as Topic) || undefined));
 	}
 
 	if (route === "/options") return json(partnershipOptions());
@@ -95,7 +121,7 @@ export function handleApi(path: string, url: URL): Response | null {
 		return json(openapi());
 	}
 
-	return json({ error: `unknown route — available: /options /match /customize /journey /openapi.json` }, 404);
+	return json({ error: `unknown route — available: /diagnose /track-record /options /match /customize /journey /openapi.json` }, 404);
 }
 
 function openapi() {
@@ -113,12 +139,29 @@ function openapi() {
 			title: "ELC Membership Builder API",
 			version: "1.0.0",
 			description:
-				"Read-only REST layer over the ELC Membership Builder: qualify, match, customize and plan a company membership with Engineering Leaders Community (3,700+ engineering leaders, Central Europe). Prices come from the published catalog the website renders. Sending an offer runs through the MCP server at /mcp/partnership or the chat at /partner/chat/, where the 16% AI-channel discount applies.",
+				"Read-only REST layer over the ELC Membership Builder: qualify, match, customize and plan a company membership with Engineering Leaders Community (4,000+ engineering leaders, Central Europe). Prices come from the published catalog the website renders. Sending an offer runs through the MCP server at /mcp/partnership or the chat at /partner/chat/.",
 			contact: { name: "Engineering Leaders Community", url: `${SITE}/partner/`, email: "weare@engineeringleaders.io" },
 			license: { name: "MIT" },
 		},
 		servers: [{ url: `${SITE}${BASE}` }],
 		paths: {
+			"/diagnose": {
+				get: {
+					summary: "From a problem to its cause, the steps that answer it and one composed package",
+					parameters: [
+						q("problem", "what hurts, in plain words", false),
+						q("problem_ids", "comma-separated problem ids, up to three; call without arguments for the list", false),
+						q("speaking_for", "individual | company", false),
+						q("people", "how many managers this is for", false),
+						q("open_senior_roles", "senior roles to fill in 12 months", false),
+						q("budget", "ceiling in EUR", false),
+					],
+					responses: ok,
+				},
+			},
+			"/track-record": {
+				get: { summary: "Checked results, guarantees, quotes and limits", parameters: [q("topic", TOPICS.join(" | "), false)], responses: ok },
+			},
 			"/options": {
 				get: { summary: "How company membership works + the two qualifying questions", responses: ok },
 			},

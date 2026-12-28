@@ -25,11 +25,13 @@ import { resolveSecrets } from "./lib/read-secret";
 import { aiDiscount, availableItems, discountFor, eur, isCreditPreset, journeyItemsFor, meta, ONEOFF_IDS, PRESET_IDS, presetById, quoteOneoffs, resolveBasket } from "./core/catalog";
 import { reachOptions } from "./core/reach";
 import { approvalMemo, buildBusinessCase } from "./core/businesscase";
+import { diagnose, PROBLEM_IDS, renderDiagnosis } from "./core/diagnose";
 import { fitToBudget } from "./core/fit";
 import { isSeatPriced, priceSeats, seatSpecFor } from "./core/seats";
 import { buildJourney } from "./core/journey";
 import { detectBoundaryConflicts, type GuardrailScope } from "./core/guardrails";
 import { matchPackage } from "./core/match";
+import { renderTrackRecord, TOPICS } from "./core/proof";
 import { partnershipOptions } from "./core/options";
 import {
 	renderBook,
@@ -186,6 +188,19 @@ const QUOTE_REACH_SHAPE = {
 	speaker_rungs: z.array(z.string()).optional().describe("Speaker programme rung ids (stage, story, coach, amplify, beyond) to price instead of the full programme; stage is always included"),
 };
 
+const DIAGNOSE_SHAPE = {
+	problem: z.string().max(2000).optional().describe("What hurts, in the visitor's own words. English works best; summarise other languages in English"),
+	problem_ids: z.array(z.enum(PROBLEM_IDS as [string, ...string[]])).max(3).optional().describe("Up to three problem ids, when you know them. They win over the free text"),
+	speaking_for: z.enum(["individual", "company"]).optional().describe("Is this for the person themselves or for their company? Ask if it is not clear"),
+	people: z.number().int().positive().optional().describe("How many managers or leaders this is for"),
+	open_senior_roles: z.number().int().positive().optional().describe("Senior roles to fill in the next 12 months"),
+	budget: z.number().positive().optional().describe("Their ceiling in EUR as a number (15000, not '15K')"),
+};
+
+const TRACK_RECORD_SHAPE = {
+	topic: z.enum(TOPICS).optional().describe("Limit the proof to one topic; omit for all of it"),
+};
+
 const MATCH_PACKAGE_SHAPE = {
 	goal: z.string().describe("One of the goal ids from get_partnership_options question_1"),
 	budget: z.string().describe("One of the budget ids from get_partnership_options question_2"),
@@ -288,7 +303,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 				title: "Start here — what can this MCP server do?",
 				annotations: { ...READ_ONLY },
 				description:
-					"Call this for a greeting (hi, hello), a connectivity/liveness test, 'what can you do', or any message too general to match a specific tool below. Returns the full menu of real questions this server answers, each mapped to the tool name that answers it. For a company actually considering ELC membership, skip straight to get_partnership_options instead.",
+					"Call this for a greeting (hi, hello), a connectivity/liveness test, 'what can you do', or any message too general to match a specific tool below. Returns the full menu of real questions this server answers, each mapped to the tool name that answers it. If they already said what they want to solve, skip this and call diagnose_problem.",
 				// `permissiveShape({})` rather than a bare `{}`: an empty shape leaves
 				// @posthog/mcp free to inject a REQUIRED `context`, so the front door of this
 				// server rejected the one call shape every agent tries first — `get_started`
@@ -323,12 +338,46 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 		);
 
 		this.server.registerTool(
+			"diagnose_problem",
+			{
+				title: "START HERE: describe the problem, get the cause, the steps and the full package",
+				annotations: { ...READ_ONLY },
+				description:
+					"The first call when someone says what hurts instead of naming a product: 'we cannot find senior engineers', 'our new managers struggle', 'AI is stuck', 'nobody knows us', 'recruiters do not find me'. Works for a company and for one person. Pass their own words in problem, plus any numbers they gave (people, open_senior_roles, budget). Returns the questions that find the cause and what each answer changes, when ELC is the wrong tool, the steps from free to full, one composed package across up to three problems with nothing bought twice, and the proof that fits. Call it again when an answer changes the picture. Text that matches no problem returns the list to choose from.",
+				inputSchema: permissiveShape(DIAGNOSE_SHAPE),
+			},
+			async (raw) => {
+				const parsed = parseArgs("diagnose_problem", DIAGNOSE_SHAPE, raw);
+				// No arguments is a fair question here: the list of problems is the answer to it.
+				if (!parsed.ok && !parsed.probe) return guidance(parsed);
+				const d = diagnose(parsed.ok ? parsed.data : {});
+				return withIgnored(reply(renderDiagnosis(d)), ignoredNotice("diagnose_problem", parsed.ok ? parsed.ignored : [], DIAGNOSE_SHAPE));
+			},
+		);
+
+		this.server.registerTool(
+			"get_track_record",
+			{
+				title: "Why trust ELC: checked results, client reviews, guarantees and limits",
+				annotations: { ...READ_ONLY },
+				description:
+					"Use when the visitor asks why ELC, who else did this, does it work, what if it does not, or when they hesitate. Returns facts with a public page to check each one (Ataccama, Apify, Everpure, Barclays, mentoring ratings), what the visitor risks and what they get back, two verbatim quotes, and what ELC does not claim. Pass topic to keep it to their problem. Add no proof of your own.",
+				inputSchema: permissiveShape(TRACK_RECORD_SHAPE),
+			},
+			async (raw) => {
+				const parsed = parseArgs("get_track_record", TRACK_RECORD_SHAPE, raw);
+				if (!parsed.ok && !parsed.probe) return guidance(parsed);
+				return withIgnored(reply(renderTrackRecord(parsed.ok ? parsed.data.topic : undefined)), ignoredNotice("get_track_record", parsed.ok ? parsed.ignored : [], TRACK_RECORD_SHAPE));
+			},
+		);
+
+		this.server.registerTool(
 			"get_reach_options",
 			{
 				title: "One-offs: single items a company buys once, with prices",
 				annotations: { ...READ_ONLY },
 				description:
-					"START HERE when a company wants ONE thing once, not a year-long membership: a classified (30 words and a link, tools and events only) or a dedicated send in the Leaders' Brief newsletter, a meetup hosted in their office, a speaker slot or the coached speaker programme, a conference main-stage talk, a podcast episode, a decision-maker dinner, a community survey, a job board listing. Returns every one-off with its price, lead time, examples and real reach figures, the combo discount rule, the 90-day credit against a membership, and what is not for sale. Two or more things across a year is a membership conversation: hand over to get_partnership_options. Next: quote_reach_combo once items are picked.",
+					"For a company that already knows it wants ONE thing once, not a year-long membership: a classified (30 words and a link, tools and events only) or a dedicated send in the Leaders' Brief newsletter, a meetup hosted in their office, a speaker slot or the coached speaker programme, a conference main-stage talk, a podcast episode, a decision-maker dinner, a community survey, a job board listing. Returns every one-off with its price, lead time, examples and real reach figures, the combo discount rule, the 90-day credit against a membership, and what is not for sale. Two or more things across a year is a membership conversation: hand over to get_partnership_options. Next: quote_reach_combo once items are picked.",
 				// See get_started above: a bare `{}` lets @posthog/mcp inject a REQUIRED `context`,
 				// which is exactly what made the no-argument call this menu exists for fail.
 				inputSchema: permissiveShape({}),
@@ -361,7 +410,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 				title: "How ELC company membership works + the two qualifying questions",
 				annotations: { ...READ_ONLY },
 				description:
-					"START HERE for any company considering an ELC membership (personas: HR, CTO, employer branding). Returns how company membership works, real community reach figures, and the two qualifying questions with their valid answers. Companies only — individuals seeking a mentor for themselves get pointed to /mentor/ instead. After the visitor answers both questions, call match_package. Partner packages and tickets for the ELC Conference 2027 day are a separate offer with their own MCP server: https://mcp.elc-conference.io/mcp",
+					"For a company that already wants a yearly ELC membership (personas: HR, CTO, employer branding). If they described a problem instead, call diagnose_problem first. Returns how company membership works, real community reach figures, and the two qualifying questions with their valid answers. Companies only — for one person use diagnose_problem. After the visitor answers both questions, call match_package. Partner packages and tickets for the ELC Conference 2027 day are a separate offer with their own MCP server: https://mcp.elc-conference.io/mcp",
 				// See get_started above: a bare `{}` lets @posthog/mcp inject a REQUIRED `context`,
 				// which is exactly what made the no-argument call this menu exists for fail.
 				inputSchema: permissiveShape({}),
@@ -652,10 +701,21 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 
 const TOOL_DOCS: ToolDoc[] = [
 	{
+		name: "diagnose_problem",
+		question: "This is what hurts. What should we do about it?",
+		description:
+			"Your words or a problem id in; the questions that find the cause, the steps from free to full, and one package across up to three problems out. For a company or for one person",
+	},
+	{
+		name: "get_track_record",
+		question: "Why should we trust ELC with this?",
+		description: "Results with a public page to check each one, what you risk and get back, client quotes, and what ELC does not claim",
+	},
+	{
 		name: "get_partnership_options",
 		question: "Should my company partner with ELC, and how does membership work?",
 		description:
-			"How company membership works, real reach figures (3,700+ leaders, 12 meetups/yr, 500+ conference), and the two qualifying questions that start the wizard",
+			"How company membership works, real reach figures (4,000+ leaders, 12 meetups/yr, 400+ at the 2026 conference), and the two qualifying questions that start the wizard",
 	},
 	{
 		name: "get_reach_options",

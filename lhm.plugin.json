@@ -2,7 +2,7 @@
   "author": "marian-kamenistak",
   "authorUrl": "https://github.com/marian-kamenistak",
   "cloudEndpoint": "https://www.engineeringleaders.io/mcp/partnership",
-  "description": "MCP server: build and price a partnership with Engineering Leaders Community (3,700+ engineering leaders, Central Europe) from your AI assistant. Real catalog prices, a 12-month plan, 16% AI-channel discount.",
+  "description": "MCP server: say what hurts and get the cause, the steps that solve it and one priced package from Engineering Leaders Community (4,000+ engineering leaders, Central Europe). Checked track record, real catalog prices, a 12-month plan.",
   "homepage": "https://www.engineeringleaders.io/partner/ai/",
   "identifier": "marian-kamenistak-elc-partnership-builder",
   "name": "elc-partnership-builder",
@@ -10,9 +10,75 @@
   "resources": [],
   "tools": [
     {
+      "name": "diagnose_problem",
+      "title": "Describe the problem, get the cause, the steps and the full package",
+      "description": "The first call when someone says what hurts. Returns the questions that find the cause, the steps that answer it and one composed package across up to three problems.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "problem": {
+            "type": "string"
+          },
+          "problem_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "speaking_for": {
+            "type": "string",
+            "enum": [
+              "individual",
+              "company"
+            ]
+          },
+          "people": {
+            "type": "number"
+          },
+          "open_senior_roles": {
+            "type": "number"
+          },
+          "budget": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    {
+      "name": "get_track_record",
+      "title": "Why trust ELC",
+      "description": "Results with a public page to check each one, guarantees, client quotes and limits.",
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "execution": {
+        "taskSupport": "forbidden"
+      },
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
       "name": "get_partnership_options",
       "title": "How ELC company membership works + the two qualifying questions",
-      "description": "START HERE for any company considering an ELC partnership or membership (personas: HR, CTO, employer branding). Returns how company membership works, real community reach figures, and the two qualifying questions with their valid answers. Companies only — individuals seeking a mentor for themselves get pointed to /mentor/ instead. After the visitor answers both questions, call match_package.",
+      "description": "For a company that already wants an ELC partnership or membership (personas: HR, CTO, employer branding). Returns how company membership works, real community reach figures, and the two qualifying questions with their valid answers. Companies only — individuals seeking a mentor for themselves get pointed to /mentor/ instead. After the visitor answers both questions, call match_package.",
       "inputSchema": {
         "type": "object",
         "properties": {},

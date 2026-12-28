@@ -17,6 +17,8 @@
 import { partnershipOptions } from "../src/core/options.ts";
 import { matchPackage } from "../src/core/match.ts";
 import { buildBusinessCase, approvalMemo } from "../src/core/businesscase.ts";
+import { diagnose, renderDiagnosis } from "../src/core/diagnose.ts";
+import { renderTrackRecord } from "../src/core/proof.ts";
 import { fitToBudget } from "../src/core/fit.ts";
 import { isSeatPriced, priceSeats, seatSpecFor } from "../src/core/seats.ts";
 import { buildJourney } from "../src/core/journey.ts";
@@ -43,6 +45,10 @@ function toolResult(payload, note) {
 }
 
 const TOOLS = {
+	diagnose_problem: (a = {}) => renderDiagnosis(diagnose(a)),
+
+	get_track_record: ({ topic } = {}) => renderTrackRecord(topic),
+
 	get_partnership_options: () => toolResult(partnershipOptions()),
 
 	match_package: ({ goal, budget }) => {

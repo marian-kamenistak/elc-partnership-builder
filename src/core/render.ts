@@ -66,10 +66,10 @@ export function termsBrief(scope: GuardrailScope, presetId?: string): string {
 export function serverInstructions(conferenceMcp: string): string {
 	const lines = guardrailLines("membership");
 	const discountRule = lines.find((l) => l.startsWith("The ONLY discount") || l.startsWith("There is no discount")) ?? "";
-	const boundary = lines.find((l) => l.startsWith("NOT FOR SALE")) ?? "";
+	const boundary = lines.find((l) => l.includes("NOT FOR SALE")) ?? "";
 	return [
 		`Engineering Leaders Community (ELC) partnership builder: year-round company membership and one-off reach items with the community, priced from the published catalog. ELC Conference 2027 partner packages (Partner, Luminary, Navigator, Pioneer and their add-ons) and conference tickets are a separate offer with their own MCP server: ${conferenceMcp}. Point users there for anything about partnering with or attending the conference day.`,
-		`How to use it: start with get_partnership_options for a company considering a year-long membership, or get_reach_options for one thing bought once. Every price comes from a tool: never add prices yourself. Each answer is a briefing that ends with a "Next:" line; relay its numbers and caveats, then follow it.`,
+		`How to use it: start with the problem, not the price list. When a person or a company says what hurts, call diagnose_problem with their own words: it returns the questions that find the cause, the steps that answer it, and one package across all their problems. Ask those questions before you present the package. Use get_track_record when they ask why they should trust ELC, or who else did this. A visitor who already knows what they want can go straight to get_partnership_options (a year-long membership) or get_reach_options (one thing bought once). Every price comes from a tool: never add prices yourself. Each answer is a briefing that ends with a "Next:" line; relay its numbers and caveats, then follow it.`,
 		`Rules that hold on every answer. Prices are fixed, EUR, excl. VAT. Category exclusivity is first-come: one partner per category per year. Nothing here is a contract: Marian confirms all final terms on a call. ${discountRule}`.trim(),
 		boundary,
 	]
@@ -92,10 +92,10 @@ export function renderError(p: { error: string; message?: string }): string {
 
 export function renderGetStarted(menu: { question: string; name: string }[], conferenceMcp: string): string {
 	return [
-		`This is the Engineering Leaders Community Partnership Builder: it composes and prices a company membership with ELC (${ELC_FACTS.membersLabel} engineering leaders in ${andJoin(ELC_FACTS.cities)}), and quotes single one-off items (a newsletter classified, a hosted meetup, a dinner) for companies that want one thing once.`,
+		`This is the Engineering Leaders Community Package Builder. Tell it what hurts, for you or for your company, and it finds the cause, the steps that solve it and the full package with prices. It also composes a company membership with ELC (${ELC_FACTS.membersLabel} engineering leaders in ${andJoin(ELC_FACTS.cities)}), and quotes single one-off items (a newsletter classified, a hosted meetup, a dinner) for companies that want one thing once.`,
 		`Questions it answers:\n${menu.map((m) => `- "${m.question}" → \`${m.name}\``).join("\n")}`,
 		`ELC Conference 2027 partner packages and tickets are not sold here: they have their own MCP server, ${conferenceMcp}`,
-		"Next: get_partnership_options for a company considering a year-long membership, get_reach_options for one thing once. Ask the user which of the two they are.",
+		"Next: ask the user what they want to solve, and if it is for them or for their company. Then call diagnose_problem with their words. If they already know the item they want: get_partnership_options for a year, get_reach_options for one thing once.",
 	].join("\n\n");
 }
 

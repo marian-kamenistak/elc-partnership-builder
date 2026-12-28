@@ -33,7 +33,7 @@ export function docsHtml(tools: ToolDoc[], discountPct: number | null): string {
 <meta name="description" content="Build a tailored ELC membership package from your own AI assistant: qualify, match a tier, customize priced line items, and send the inquiry${discountPct ? ` with a ${discountPct}% AI-channel discount` : ""}. Free remote MCP server, no auth.">
 <link rel="canonical" href="${ENDPOINT}">
 <meta property="og:title" content="ELC Membership Builder — MCP server">
-<meta property="og:description" content="Build a tailored ELC membership from your AI assistant${discountPct ? ` — ${discountPct}% AI-channel discount applied at inquiry` : ""}. 3,700+ engineering leaders in Central Europe.">
+<meta property="og:description" content="Build a tailored ELC membership from your AI assistant${discountPct ? ` — ${discountPct}% AI-channel discount applied at inquiry` : ""}. 4,000+ engineering leaders in Central Europe.">
 <meta property="og:url" content="${ENDPOINT}">
 <meta property="og:type" content="website">
 <script type="application/ld+json">${JSON.stringify({
@@ -63,7 +63,7 @@ export function docsHtml(tools: ToolDoc[], discountPct: number | null): string {
 </head>
 <body>
 <h1>ELC Membership Builder — MCP server</h1>
-<p>Build a tailored company membership with Engineering Leaders Community — 3,700+ engineering leaders across Prague, Brno, Bratislava and Kraków — directly from your AI assistant: understand what ELC membership is, match a package to your goal and budget, customize it line item by line item, and send the inquiry.</p>
+<p>Build a tailored company membership with Engineering Leaders Community — 4,000+ engineering leaders across Prague, Brno, Bratislava and Kraków — directly from your AI assistant. Start with what hurts, for you or for your company: it asks the questions that find the cause, shows the steps that solve it, and builds one package with prices. Then change it line item by line item and send the inquiry.</p>
 ${discountLine}
 <p><strong>Endpoint:</strong> <code>${ENDPOINT}</code> (streamable HTTP, no auth, no signup)</p>
 
@@ -85,7 +85,7 @@ ${rows}
 <p>No AI tool that supports MCP? The same builder runs as a chat on <a href="https://www.engineeringleaders.io/partner/chat/?ref=mcp">engineeringleaders.io/partner/chat</a>, and the classic click-through configurator lives at <a href="https://www.engineeringleaders.io/partner/membership/?ref=mcp">/partner/membership/</a>.</p>
 
 <h2>Plain REST, no MCP needed</h2>
-<p>The read-only tools double as GET endpoints for scripts and spreadsheets: <code>${ENDPOINT}/api/options</code>, <code>/api/match?goal=hiring&amp;budget=solid</code>, <code>/api/customize</code>, <code>/api/journey</code>. Spec: <a href="${ENDPOINT}/api/openapi.json">openapi.json</a>. Sending an offer stays on the MCP tool and <a href="https://www.engineeringleaders.io/partner/chat/?ref=mcp">the chat</a> — the doors that carry the discount.</p>
+<p>The read-only tools double as GET endpoints for scripts and spreadsheets: <code>${ENDPOINT}/api/diagnose?problem=we+cannot+hire+senior+engineers</code>, <code>/api/track-record</code>, <code>/api/options</code>, <code>/api/match?goal=hiring&amp;budget=solid</code>, <code>/api/customize</code>, <code>/api/journey</code>. Spec: <a href="${ENDPOINT}/api/openapi.json">openapi.json</a>. Sending an offer stays on the MCP tool and <a href="https://www.engineeringleaders.io/partner/chat/?ref=mcp">the chat</a> — the doors that carry the discount.</p>
 
 <h2>Sibling server</h2>
 <p>ELC's general toolkit (leadership-ratio benchmark, membership business case, community-launch readiness) runs at <a href="https://www.engineeringleaders.io/mcp">engineeringleaders.io/mcp</a> — same pattern, complementary tools. ELC Conference 2027 partner packages and tickets have their own server: <a href="https://mcp.elc-conference.io/mcp">mcp.elc-conference.io/mcp</a>.</p>

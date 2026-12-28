@@ -307,7 +307,7 @@ export function buildBusinessCase(input: BusinessCaseInput) {
 	if (ids.has("priority-seats")) {
 		reach.push({
 			label: "Rooms per year",
-			value: `${ELC_FACTS.meetupsPerYear} meetups, ${ELC_FACTS.meetupAttendance}+ senior leaders each`,
+			value: `${ELC_FACTS.meetupsPerYear} meetups, ${ELC_FACTS.meetupAttendance}+ registrations each`,
 			basis: "ELC published meetup cadence and attendance",
 		});
 		if (term.annual) {
@@ -340,7 +340,7 @@ export function buildBusinessCase(input: BusinessCaseInput) {
 	if (ids.has("conference-tickets")) {
 		reach.push({
 			label: "Conference",
-			value: `${ELC_FACTS.conferenceAttendees}+ attendees, ${ELC_FACTS.nextConference}`,
+			value: `${ELC_FACTS.conferenceAttendees}+ people planned, ${ELC_FACTS.nextConference}`,
 			basis: "ELC published conference figures",
 		});
 	}

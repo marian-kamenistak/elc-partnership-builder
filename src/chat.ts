@@ -29,9 +29,11 @@ import { discountFor, eur, ONEOFF_IDS, PRESET_IDS, quoteOneoffs, resolveBasket }
 import { reachOptions } from "./core/reach";
 import { availableItems, journeyItemsFor, presetById } from "./core/catalog";
 import { guardrailBlock } from "./core/guardrails";
+import { diagnose, PROBLEM_IDS } from "./core/diagnose";
 import { buildJourney } from "./core/journey";
 import { matchPackage } from "./core/match";
 import { partnershipOptions } from "./core/options";
+import { TOPICS, trackRecord, type Topic } from "./core/proof";
 import { submitOffer, type SubmitEnv } from "./core/submit";
 import { LlmTracer, safeId } from "./llm-analytics";
 
@@ -74,8 +76,9 @@ export async function verifySession(secret: string, token: string, now: number):
 const SYSTEM_PROMPT = `You are the ELC Membership Builder, the conversational door to a company membership with Engineering Leaders Community. You talk to people deciding whether ELC solves a problem their company has: hiring senior engineers, developing the leaders they already employ, or putting a product in front of people who approve budgets. Usually that person is in HR, engineering leadership, or employer branding.
 
 How to run the conversation:
-1. Start from their problem, in their words. Call get_partnership_options early — it carries the two qualifying questions and the community facts. Ask the two questions conversationally, one at a time. Map free-text answers to the closest option id yourself.
-2. Companies only. Someone looking for a mentor for themselves gets pointed warmly to engineeringleaders.io/mentor/ and this flow ends there.
+1. Start from their problem, in their words. As soon as they say what hurts, call diagnose_problem with it and any numbers they gave. Ask its questions one at a time, and call it again when an answer changes the picture. Then present the start and the full package, and say which problem each part solves. If they name a product or a yearly budget instead of a problem, call get_partnership_options and ask its two questions.
+2. Someone here for themselves gets diagnose_problem with speaking_for "individual" and the link of the step that fits. Offers and contact details are for companies only.
+2a. Trust. When they ask why ELC, who else did this, or what happens if it does not work, call get_track_record for their topic. Give two or three facts with the links, and the limits that matter. When a problem is one ELC cannot fix, say so.
 2b. One thing, once. If they want a single item rather than a year (a newsletter classified or a dedicated send for their conference, a Meetup at your office, a speaker slot, main-stage speaker preparation, a podcast episode, a dinner, a survey, a job listing), call get_reach_options instead of the wizard, then quote_reach_combo for the items they pick. The AI-channel discount does not apply to one-offs; the combo discount and the 90-day credit do. Three or more one-offs is where a membership usually costs less: say so, then get_partnership_options.
 3. Match with match_package, then shape the basket with customize_package as they react. Every number you say comes from a tool response. If you have not called the tool, you do not have the number.
 4. Once the package takes shape, ask the visibility question from get_partnership_options discovery_question: would announcing the cooperation publicly help them, as a company or through individual leaders? Use the answer to tune the visibility items and pass it as visibility_interest at request_offer. When the package feels right, offer the 12-month view: design_journey. Present it month by month, their items only, and carry the scheduling caveat the tool returns.
@@ -89,6 +92,27 @@ Never fabricate community statistics, partner names, or outcomes. The tools carr
 
 // ── tool definitions for the Anthropic API ───────────────────────────────────────────────────
 const TOOLS = [
+	{
+		name: "diagnose_problem",
+		description: "Call this first when the visitor says what hurts. Returns the questions that find the cause, the steps that answer it, one composed package across up to three problems, and matching proof. No match returns the list of problems to choose from.",
+		input_schema: {
+			type: "object" as const,
+			properties: {
+				problem: { type: "string", description: "What hurts, in their words, summarised in English" },
+				problem_ids: { type: "array", items: { type: "string", enum: PROBLEM_IDS } },
+				speaking_for: { type: "string", enum: ["individual", "company"] },
+				people: { type: "number", description: "How many managers this is for" },
+				open_senior_roles: { type: "number" },
+				budget: { type: "number", description: "Ceiling in EUR" },
+			},
+			required: [],
+		},
+	},
+	{
+		name: "get_track_record",
+		description: "Checked results with links, guarantees, client quotes and limits. Call it for 'why ELC', 'who else did this', 'does it work', 'what if it does not'.",
+		input_schema: { type: "object" as const, properties: { topic: { type: "string", enum: [...TOPICS] } }, required: [] },
+	},
 	{
 		name: "get_partnership_options",
 		description: "How ELC company membership works, community reach figures, and the two qualifying questions with valid answers. Call this first.",
@@ -177,6 +201,23 @@ type SideEvent = Record<string, unknown>;
 
 async function runTool(env: ChatEnv, name: string, input: any, side: SideEvent[]): Promise<unknown> {
 	switch (name) {
+		case "diagnose_problem": {
+			const n = (v: unknown) => (typeof v === "number" && v > 0 ? v : undefined);
+			const d = diagnose({
+				problem: input.problem ? String(input.problem) : undefined,
+				problem_ids: Array.isArray(input.problem_ids) ? input.problem_ids.map(String) : [],
+				speaking_for: input.speaking_for === "company" || input.speaking_for === "individual" ? input.speaking_for : undefined,
+				people: n(input.people),
+				open_senior_roles: n(input.open_senior_roles),
+				budget: n(input.budget),
+			});
+			side.push({ type: "suggestions", chips: d.found ? ["What is in the full package?", "Who else did this?", "What if it does not work?"] : d.choose_from.slice(0, 5).map((p) => p.says) });
+			return d;
+		}
+		case "get_track_record": {
+			side.push({ type: "suggestions", chips: ["Show me the package", "Talk to Marian first"] });
+			return trackRecord((TOPICS as readonly string[]).includes(input.topic) ? (input.topic as Topic) : undefined);
+		}
 		case "get_partnership_options": {
 			const o = partnershipOptions();
 			side.push({ type: "suggestions", chips: ["We need to hire senior engineers", "We want to grow our own leaders", "Our product needs reach", "We are building a CEE site", "What is free?"] });

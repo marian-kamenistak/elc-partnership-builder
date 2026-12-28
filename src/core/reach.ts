@@ -21,7 +21,7 @@ export function reachOptions() {
 		audience: {
 			members: ELC_FACTS.membersLabel,
 			newsletter: `${ELC_FACTS.newsletterSubscribersLabel} subscribers, ${ELC_FACTS.newsletterOpensPerIssueLabel} open every issue`,
-			meetups: `${ELC_FACTS.meetupsPerYear} a year, ${ELC_FACTS.meetupAttendance}+ leaders each`,
+			meetups: `${ELC_FACTS.meetupsPerYear} a year, ${ELC_FACTS.meetupAttendance}+ registrations each`,
 			seniority: `${ELC_FACTS.segmentManagerPlusPct}% Manager+`,
 		},
 		items: oneoffs.map((o) => ({

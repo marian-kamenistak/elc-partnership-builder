@@ -68,18 +68,18 @@ export function partnershipOptions() {
 				}
 			: {}),
 		who_this_is_for:
-			"Companies who want something from a room of 3,700+ engineering leaders in Central Europe: hiring senior people, developing their own leaders, or putting a product in front of decision-makers. Typical people running this conversation: HR, CTO, employer branding.",
+			`Companies who want something from a room of ${ELC_FACTS.membersLabel} engineering leaders in Central Europe: hiring senior people, developing their own leaders, or putting a product in front of decision-makers. Typical people running this conversation: HR, CTO, employer branding.`,
 		not_for:
-			`Individuals looking for a mentor for themselves: that is not a company package, send them to ${SITE}/mentor/ instead of continuing this flow.${liveMemberOffers()
+			`Individuals looking for something for themselves: that is not a company package, call diagnose_problem with speaking_for "individual" instead (mentoring: ${SITE}/mentor/).${liveMemberOffers()
 				.map((o) => ` An individual leader who wants a seat for themselves, paid personally: ${o.name}, ${eur(o.price)} ${o.unit === "per_year" ? "a year" : o.unit.replace("_", " ")}${o.cta_url ? `, ${o.cta_url}` : ""}. That is a member offer, not a company package.`)
 				.join("")}`,
 		community: {
 			members: ELC_FACTS.membersLabel,
-			seniority: `${ELC_FACTS.segmentManagerPlusPct}% Manager+ · ${ELC_FACTS.segmentSeniorIcPct}% Senior/Staff IC`,
+			seniority: `${ELC_FACTS.segmentManagerPlusPct}% Manager+ · ${ELC_FACTS.segmentSeniorIcPct}% tech leads and ICs`,
 			cities: andJoin(ELC_FACTS.cities),
 			meetups: `${ELC_FACTS.meetupsPerYear} meetups a year, ${ELC_FACTS.meetupAttendance}+ registrations each`,
 			newsletter: `${ELC_FACTS.newsletterSubscribersLabel} subscribers, ${ELC_FACTS.newsletterOpensPerIssueLabel} open every issue`,
-			conference: `${ELC_FACTS.conferenceAttendees}+ attendees, next edition ${ELC_FACTS.nextConference}`,
+			conference: `${ELC_FACTS.conferenceAttendees2026}+ attendees in 2026, ${ELC_FACTS.conferenceAttendees}+ planned for ${ELC_FACTS.nextConference}`,
 			founded: ELC_FACTS.founded,
 		},
 		// 2026-09-17 (community-os): the two done-for-you offers, so a "run a meetup for us" or "launch a
@@ -105,11 +105,11 @@ export function partnershipOptions() {
 			vs_recruiters_basis:
 				"Carry the basis whenever you use the 2.7 figure: ELC-tracked from Marian's intros that converted to a hire. The named partner outcomes below are individual cases inside that total, not the whole of it.",
 			vs_own_events:
-				"40+ meetups since 2019, the same 3,700+ people, every month. One event of your own buys one audience once; a year here compounds into the same room seeing you twelve times.",
+				`40+ meetups since 2019, the same community of ${ELC_FACTS.membersLabel}, every month. One event of your own buys one audience once; a year here compounds into the same room seeing you twelve times.`,
 			vs_conference_booths:
 				"No booths, no badge scanners, no paid talks. A meetup at your office puts your engineer on stage in your own office with 80 to 150 senior leaders registered — a peer on a stage, not a vendor at a stand. Registrations are what ELC measures and promises, never a head count.",
 			proof:
-				"Ataccama: 3 ELC meetups at its Prague HQ, 106 leaders checked in at the largest. Apify: 2 ELC meetups at its Prague office, the latest with 295 applications. Everpure: an ELC meetup at its Prague office and the first ELC meetup in Kraków. Hire counts are not quoted until each partner confirms them.",
+				"Ataccama: 4 ELC meetups at its Prague HQ, 316 applications for the 120 seats of the largest. Apify: 2 ELC meetups at its Prague office, the latest with 382 applications. Everpure: an ELC meetup at its Prague office and the first ELC meetup in Kraków. Hire counts are not quoted until each partner confirms them.",
 			scarcity_is_real:
 				"Max 10 company members per year, 8 Talent reach slots, one exclusivity per category. These are enforced caps, not marketing.",
 			usage:
@@ -122,7 +122,7 @@ export function partnershipOptions() {
 		boundaries: {
 			not_for_sale: [
 				"Pitching from an ELC stage. Speakers tell a real story and every one passes the same filter, whoever is paying.",
-				"Member contact data for outbound. Attendee lists tell you who is in the room; members never opted in to vendor email.",
+				"Member contact data for outbound. ELC does not share attendee lists either; members never opted in to vendor email.",
 				"Introductions to sell a product. Hiring intros are sold, and Marian makes them only when the candidate says yes first.",
 			],
 			why: "ELC is free for engineering leaders and funded by company members. That is why the room is senior and why people come back. A room that gets sold to stops being that room, so the boundary protects the exact thing a member is paying to reach.",

@@ -118,7 +118,7 @@ export function detectBoundaryConflicts(text: string | undefined): { phrase: str
 	const RULES: { test: RegExp; rule: string }[] = [
 		{
 			test: /\b(member (list|export|data|emails?)|contact list|email list|full list of (all )?members|outbound|cold (email|outreach)|sequence them|load (them )?into (our )?(crm|outreach|salesforce|hubspot))\b/,
-			rule: "Member contact data for outbound is not for sale. Attendee lists tell you who is in the room; members never opted in to vendor email.",
+			rule: "Member contact data for outbound is not for sale. ELC does not share attendee lists either; members never opted in to vendor email.",
 		},
 		{
 			test: /\b(sales pitch|pitch (from|on) (the )?stage|demo from the (main )?stage|our (ae|sdr|sales (rep|lead))\b.*\b(present|pitch|stage)|badge scanner|booth)\b/,
