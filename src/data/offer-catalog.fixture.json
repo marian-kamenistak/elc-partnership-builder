@@ -83,7 +83,29 @@
         "pct": 10,
         "deadline": "2026-12-31"
       },
-      "renewal": "on_call"
+      "renewal": "on_call",
+      "date": "2027-04-22",
+      "partner_url": "https://www.elc-conference.io/partner/",
+      "speaking": {
+        "url": "https://www.elc-conference.io/cfp/",
+        "price": 0,
+        "selection": "same_for_everyone"
+      },
+      "passes": {
+        "url": "https://www.elc-conference.io/passes",
+        "group_discounts": [
+          {
+            "from": 4,
+            "to": 9,
+            "pct": 15
+          },
+          {
+            "from": 10,
+            "to": 20,
+            "pct": 25
+          }
+        ]
+      }
     },
     "interest_groups": {
       "talent": "Boost your existing talent",
@@ -1581,30 +1603,9 @@
       }
     },
     {
-      "id": "conf-partner",
-      "name": "Conference Partner partnership",
-      "value": "The first to sign is the main partner of the day. A workshop or mentor slot for your leader, 14 tickets, 10 mentoring sessions with Marian, an ELC meetup for 100+ leaders in your office in February 2027, 3 months of social posts and videos, a podcast episode, booth in the Experience Zone, listed on the website and partner boards.",
-      "category": "conference-tier",
-      "interests": [
-        "hiring",
-        "talent",
-        "product"
-      ],
-      "scope": "conference",
-      "cap": {
-        "per_conference": 2
-      },
-      "tiers": {
-        "conference": {
-          "role": "standard",
-          "price": 38000
-        }
-      }
-    },
-    {
       "id": "conf-luminary",
       "name": "Conference Luminary partnership",
-      "value": "For visibility among engineering leaders. 10 tickets, booth in the Experience Zone, dedicated newsletter to 2,900+ subscribers, 2 seats at the speakers' dinner, listed on the website and partner boards.",
+      "value": "The partner of the day. 10 tickets, you host the speakers' dinner, the afterparty in your name, a workshop or mentor slot for your leader, 5 introductions by name, a dedicated newsletter to 2,900+ subscribers and a report within 30 days.",
       "category": "conference-tier",
       "interests": [
         "product",
@@ -1624,7 +1625,7 @@
     {
       "id": "conf-navigator",
       "name": "Conference Navigator partnership",
-      "value": "For hiring and employer brand. 5 tickets, booth in the Experience Zone, 1 month on the ELC Jobs platform, 1 seat at the speakers' dinner, listed on the website and partner boards.",
+      "value": "For hiring and employer brand. 5 tickets, 1 month on the ELC Jobs platform, your roles in one newsletter issue, 1 seat at the speakers' dinner and a report within 30 days.",
       "category": "conference-tier",
       "interests": [
         "hiring",
@@ -1644,7 +1645,7 @@
     {
       "id": "conf-pioneer",
       "name": "Conference Pioneer partnership",
-      "value": "For startups meeting early adopters. 2 tickets, partner spotlight in the newsletter, listed on the website and partner boards.",
+      "value": "For startups meeting early adopters. 2 tickets, a partner spotlight in the newsletter to 2,900+ subscribers, your logo on site and a report within 30 days.",
       "category": "conference-tier",
       "interests": [
         "product"
@@ -1658,9 +1659,9 @@
       }
     },
     {
-      "id": "conf-speakers-dinner",
-      "name": "Speakers' dinner",
-      "value": "Host the evening with the speakers and partners: your welcome word at the dinner, your name on the invitation and in the programme.",
+      "id": "conf-category-exclusivity",
+      "name": "Conference category exclusivity",
+      "value": "With Luminary only: no other partner from your category on the day, named Main Partner of the day, 10 more tickets, an ELC meetup for 100+ leaders in your office in February 2027 and 4 mentoring sessions with Marian.",
       "category": "conference-addon",
       "interests": [
         "product",
@@ -1673,27 +1674,7 @@
       "tiers": {
         "conference": {
           "role": "addon",
-          "price": 5000
-        }
-      }
-    },
-    {
-      "id": "conf-afterparty",
-      "name": "Afterparty",
-      "value": "Your name on the party after the last talk: your welcome word at the party, your name in the programme and on site.",
-      "category": "conference-addon",
-      "interests": [
-        "hiring",
-        "product"
-      ],
-      "scope": "conference",
-      "cap": {
-        "per_conference": 1
-      },
-      "tiers": {
-        "conference": {
-          "role": "addon",
-          "price": 6000
+          "price": 18000
         }
       }
     },
@@ -3019,6 +3000,16 @@
       "unit": "per_run",
       "status": "live",
       "cta_url": "https://www.engineeringleaders.io/peer-groups/"
+    },
+    {
+      "id": "conference-pass",
+      "audience": "b2c",
+      "name": "ELC Conference pass",
+      "value": "One day in Prague on 22 April 2027: main-stage talks, hands-on workshops and 1:1 mentoring. 15% off from 4 passes in one order, 25% off from 10. Rate the day below 4 out of 5, tell us why in one sentence, and the ticket money comes back.",
+      "price": 395,
+      "unit": "per_pass",
+      "status": "live",
+      "cta_url": "https://www.elc-conference.io/passes"
     }
   ]
 }
