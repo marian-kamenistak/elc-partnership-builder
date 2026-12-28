@@ -112,11 +112,11 @@ type Catalog = {
 };
 
 /** A B2C offer an individual leader buys for themselves (catalog `member_offers`). */
-export type MemberOffer = { id: string; audience: string; name: string; value: string; price: number; unit: string; status: string; cta_url?: string };
+export type MemberOffer = { id: string; audience: string; name: string; value: string; price: number; unit: string; status: string; cta_url?: string; price_12_months?: number };
 
 const catalog = raw as unknown as Catalog;
 
-/** Same allowlist as elc-web membership.astro PRESET_IDS. Member Plus for teams + 12 Angry Men seats (id `starter`) since 2026-10-25. */
+/** Same allowlist as elc-web membership.astro PRESET_IDS. Member Plus + 12 Angry Men seats (id `starter`) since 2026-10-25. */
 export const PRESET_IDS = ["free", "team-seats", "starter", "pilot-meetup", "hiring-meetup", "intro-sprint", "launch-audit", "community-launch", "launch-run", "hiring", "education", "visibility", "product"];
 
 /**

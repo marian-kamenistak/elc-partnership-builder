@@ -89,10 +89,10 @@ describe("composing the package", () => {
 		const p = buildPlans(["hire", "visible"], { open_senior_roles: 3 });
 		expect(p.start.lines.map((l) => l.step.key)).toEqual(["hiring"]);
 	});
-	it("prices seats for the headcount, with the minimum as the floor", () => {
+	it("prices seats for the headcount, down to one person", () => {
 		const seats = (people: number) => PROBLEMS.find((p) => p.id === "grow")!.steps.find((s) => s.key === "team-seats")!.amount({ people });
-		expect(seats(8)).toBe(8 * 249);
-		expect(seats(2)).toBe(5 * 249);
+		expect(seats(8)).toBe(8 * 240);
+		expect(seats(2)).toBe(2 * 240);
 	});
 	it("starts with the yearly hiring package only when there are several roles", () => {
 		expect(buildPlans(["hire"], { open_senior_roles: 1 }).start.lines[0].step.key).toBe("intro-sprint");

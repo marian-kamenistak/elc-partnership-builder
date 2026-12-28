@@ -24,16 +24,15 @@
       },
       "team-seats": {
         "unit": "seat_per_year",
-        "minimum_seats": 5,
+        "minimum_seats": 1,
+        "default_seats": 5,
         "bands": [
           {
-            "from": 5,
+            "from": 1,
             "to": null,
-            "price": 249
+            "price": 240
           }
-        ],
-        "checkout_url": "https://buy.stripe.com/bJeeVcgrb9dCd1aazo87K0v",
-        "checkout_url_with_coach": "https://buy.stripe.com/6oU6oGej33Tid1aazo87K0w"
+        ]
       }
     },
     "payment_terms": {
@@ -320,9 +319,9 @@
     {
       "id": "team-seats",
       "row": "start",
-      "name": "Member Plus for teams",
-      "question_band": "Hold a meetup seat for each of your managers",
-      "price": 1245,
+      "name": "Member Plus",
+      "question_band": "Prepay a meetup seat for each of your managers",
+      "price": 1200,
       "interest": "talent",
       "items": [
         "team-seats-meetup"
@@ -2247,8 +2246,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "A guaranteed meetup seat for every person you name",
-      "value": "A held seat at every ELC meetup in their city for 12 months, for each named employee, instead of competing for public RSVPs. Still approved like every guest. ELC holds at most 50 seats at one meetup.",
+      "name": "A prepaid meetup seat for each person you name",
+      "value": "Prepaid for 12 months at the monthly ELC meetups in their city: Prague, Brno, Kraków or Bratislava. Getting approved is hard: 120+ people register for a meetup. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. ELC holds at most 50 seats at one meetup.",
       "category": "community-access",
       "interests": [
         "talent",
@@ -2257,7 +2256,7 @@
       "tiers": {
         "team-seats": {
           "role": "standard",
-          "price": 1245,
+          "price": 1200,
           "foundation": true
         }
       },
@@ -2265,8 +2264,8 @@
     },
     {
       "id": "team-seats-ai-coach",
-      "name": "Marian AI Coach for each seat",
-      "value": "Marian AI Coach for 12 months for each named employee, in Claude, ChatGPT, Copilot or the browser: a coach for the weeks between meetups. EUR 240 a seat on top of the seat, so a seat with the coach is EUR 489.",
+      "name": "Marian AI Coach for 12 months",
+      "value": "A separate service: a coach in Claude, ChatGPT, Copilot or the browser for the weeks between meetups. EUR 384 a person for 12 months, one payment.",
       "category": "addon-development",
       "interests": [
         "talent"
@@ -2274,7 +2273,7 @@
       "tiers": {
         "team-seats": {
           "role": "addon",
-          "price": 1200
+          "price": 1920
         }
       },
       "notes": "[redacted for the public repo — internal pricing rationale, not published]"
@@ -2989,12 +2988,27 @@
       "id": "member-plus",
       "audience": "b2c",
       "name": "Member Plus",
-      "value": "A held seat at the ELC meetups in your city plus Marian AI Coach, both for 12 months from the day you pay. One payment, no renewal. ELC holds at most 50 seats at one meetup. For people who can come to the meetups; AI Coach alone stays at EUR 32 a month on marian.coach.",
-      "price": 489,
-      "unit": "per_year",
+      "value": "A prepaid seat at the monthly ELC meetups in your city: Prague, Brno, Kraków or Bratislava. Getting approved is hard: 120+ people register for a meetup. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. Individuals pay by the month and cancel any month; companies prepay 12 months. ELC holds at most 50 seats at one meetup.",
+      "price": 20,
+      "unit": "per_month",
+      "price_12_months": 240,
       "status": "live",
       "cta_url": "https://www.engineeringleaders.io/members/#plus",
-      "checkout_url": "https://buy.stripe.com/eVq28qej3fC0e5eePE87K0x"
+      "checkout_url": "https://buy.stripe.com/4gMbJ08YJcpO8KU36W87K0y",
+      "checkout_url_12_months": "https://buy.stripe.com/7sYaEWfn7gG4gdm5f487K0z"
+    },
+    {
+      "id": "ai-coach",
+      "audience": "b2c",
+      "name": "Marian AI Coach",
+      "value": "A coach for engineering leaders in Claude, ChatGPT, Copilot or the browser, wherever you live. 100 reviewed answers a month. Individuals pay by the month and cancel any month; companies prepay 12 months.",
+      "price": 32,
+      "unit": "per_month",
+      "price_12_months": 384,
+      "status": "live",
+      "cta_url": "https://www.marian.coach/ai-coach/",
+      "checkout_url": "https://www.marian.coach/companion/subscribe",
+      "checkout_url_12_months": "https://buy.stripe.com/9B65kCfn7gG4aT26j887K0A"
     },
     {
       "id": "circle-seat",

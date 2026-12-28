@@ -12,19 +12,18 @@
  *
  * The band table was never the missing piece — `meta.per_seat.<preset>` has carried it all along.
  * Nothing read it. This module is the reader. Since 2026-10-25 both seat-priced packages are flat,
- * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Member Plus for teams
- * (`team-seats`) €249 a seat, minimum 5. The band logic stays, so a volume break can come back
+ * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Member Plus
+ * (`team-seats`) €240 a person, no minimum, quotes start at `default_seats` (5). The band logic stays, so a volume break can come back
  * through the catalog alone.
  *
- * Relationship to the bundle price: the preset's price IS the minimum-seat entry (3 × €990 =
- * €2,970; 5 × €249 = €1,245), so seat pricing and bundle pricing agree at the minimum and diverge
- * above it, which is the intent.
+ * Relationship to the bundle price: the preset's price IS the entry count (3 × €990 = €2,970; 5 × €240 =
+ * €1,200), so seat pricing and bundle pricing agree there and diverge above it, which is the intent.
  * A test pins that identity so the two can never drift.
  */
 import { eur, meta } from "./catalog";
 
 type Band = { from: number; to: number | null; price: number };
-type SeatSpec = { unit: string; minimum_seats: number; bands: Band[] };
+type SeatSpec = { unit: string; minimum_seats: number; default_seats?: number; bands: Band[] };
 
 const seatSpecs = (meta as unknown as { per_seat?: Record<string, SeatSpec> }).per_seat ?? {};
 

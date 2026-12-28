@@ -52,10 +52,10 @@ type Problem = {
 	start?: (c: Context) => number;
 };
 
-// EUR, published on /mentor/, marian.coach/ai-coach/, /engineering-profile-strength/ and
+// EUR, published on /mentor/, /engineering-profile-strength/ and
 // /ai-adoption/. The Academy's lowest
 // seat price is on /academy/ in CZK. The home page wizard shows the same figures: change them together.
-const OWN_PAGE_PRICE = { mentoringSession: 395, aiCoachMonth: 32, profileReport: 10, aiCheck: 1200, aiQuarter: 25000 };
+const OWN_PAGE_PRICE = { mentoringSession: 395, profileReport: 10, aiCheck: 1200, aiQuarter: 25000 };
 
 const presetStep = (id: string, why: string, unit = "for 12 months", extra: Partial<Step> = {}): Step => {
 	const p = presetById(id);
@@ -72,15 +72,17 @@ const presetStep = (id: string, why: string, unit = "for 12 months", extra: Part
 	};
 };
 const seatStep = (id: string, why: string, unit: string): Step => {
-	const min = seatSpecFor(id)?.minimum_seats ?? 1;
-	const seats = (c: Context) => Math.max(min, Math.floor(c.people ?? min));
+	const spec = seatSpecFor(id);
+	const min = spec?.minimum_seats ?? 1;
+	const start = spec?.default_seats ?? min;
+	const seats = (c: Context) => Math.max(min, Math.floor(c.people ?? start));
 	return presetStep(id, why, unit, {
 		amount: (c) => {
 			const s = priceSeats(id, seats(c));
 			return "error" in s ? presetById(id)!.price : s.total;
 		},
 		note: (c) => {
-			if (c.people === undefined) return `price for the minimum of ${min} seats; ask how many people`;
+			if (c.people === undefined) return start > min ? `price for ${start} people, no minimum; ask how many people` : `price for the minimum of ${min} seats; ask how many people`;
 			return c.people < min ? `sold from ${min} seats, so ${min} are priced` : `${seats(c)} seats`;
 		},
 	});
@@ -104,6 +106,7 @@ const memberPrice = (id: string): number => {
 	if (!o) throw new Error(`diagnose: unknown member offer ${id}`);
 	return o.price;
 };
+const coachYear = liveMemberOffers().find((m) => m.id === "ai-coach")!.price_12_months!;
 const mentoring = (why: string) => linkStep("mentoring", "1:1 mentoring", why, "/mentor/", OWN_PAGE_PRICE.mentoringSession, "a session", "6 sessions in a quarter cost less per session");
 
 export const PROBLEMS: Problem[] = [
@@ -116,14 +119,14 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(our|my|new|first-time|junior|engineering) (engineering )?(managers?|team leads?|leads|leaders)\b/, /\b(leadership|management) (skills?|development|training|programme?)\b/, /\b(train|upskill|develop|coach|mentor)(ing)? (our|my|the|new|\d+) /, /\b\d+ (new )?(engineering )?(managers|team leads|leads)\b/, /\b(attrition|retention|turnover)\b|\bkeep leaving\b|\b(people|engineers|leaders) (are leaving|leave|quit)\b/, /\bpromoted\b.*\b(manager|lead)/, /\bl&d\b|learning budget/, /manaže(ř|r)i|rozvoj/],
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
-			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, held meetup seats cost least per person. Education covers three leaders." },
-			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Member Plus for teams." },
-			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: an Academy course, ${SITE}/academy/. Nobody to compare notes with: seats or a peer group.` },
+			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education covers three leaders." },
+			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Member Plus." },
+			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: an Academy course, ${SITE}/academy/. Nobody to compare notes with: seats or a peer group. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
 		],
 		wrong_tool: "The managers work far from Prague, Brno, Bratislava and Kraków and cannot travel: most of the value is in the room.",
 		steps: [
 			presetStep("free", "Your managers use the meetups, newsletter, Slack and talks this month, with no invoice.", "free"),
-			seatStep("team-seats", "Each person you name has a held seat at the meetups in their city.", "for 12 months"),
+			seatStep("team-seats", "Each person you name has a prepaid seat at the monthly meetups in their city, where approval is hard to get. One payment for the yearly budget.", "for 12 months"),
 			seatStep("starter", "Each manager works through real cases with up to 12 peers in the same role.", "for one run"),
 			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
@@ -227,12 +230,12 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(peers?|network(ing)?|community|meet (other|people)|like-minded)\b/, /\b(learn|advice|hear) from\b/, /\b(alone|lonely|isolated|nobody to talk to)\b/, /komunit|poznat/],
 		ask: [
 			{ q: "Can you get to Prague, Brno, Bratislava or Kraków in the evening?", then: "Yes: the meetups are the core. No: the newsletter, Slack and recorded talks still work." },
-			{ q: "Have you missed a meetup because it was full?", then: "Then a held seat with Member Plus is worth it. If not, stay free." },
+			{ q: "Have you missed a meetup because it was full?", then: "Then a prepaid seat with Member Plus is worth it. If not, stay free." },
 		],
 		wrong_tool: "You need an answer to one private case this week: that is mentoring.",
 		steps: [
 			linkStep("join-free", "Free membership", "Meetups, the Leaders' Brief, Slack and talks.", "/join/", 0, "free"),
-			linkStep("member-plus", "Member Plus", "A held seat at the meetups in your city, plus Marian AI Coach.", "/members/#plus", memberPrice("member-plus"), "for 12 months"),
+			linkStep("member-plus", "Member Plus", "A prepaid seat at the monthly meetups in your city, plus the knowledge base, newsletters, events and learning channels.", "/members/#plus", memberPrice("member-plus"), "a month", "cancel any month; a company prepays 12 months"),
 		],
 	},
 	{
@@ -282,7 +285,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "You need therapy or legal advice: go to a professional in that field.",
 		together: true,
 		steps: [
-			linkStep("ai-coach", "Marian AI Coach", "A coach in Claude, ChatGPT or your browser for the questions between sessions.", "https://www.marian.coach/ai-coach/", OWN_PAGE_PRICE.aiCoachMonth, "a month", "cancel when you want"),
+			linkStep("ai-coach", "Marian AI Coach", "A coach in Claude, ChatGPT or your browser for the questions between sessions.", "https://www.marian.coach/ai-coach/", memberPrice("ai-coach"), "a month", "a separate service, cancel any month; a company prepays 12 months"),
 			mentoring("Sessions with Marian or a mentor from the community."),
 		],
 	},

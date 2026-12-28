@@ -6,7 +6,7 @@
  * 3-seat offer and was told they had budget left over. Silent in both directions.
  *
  * Since 2026-10-25 both seat packages are flat: 12 Angry Men seats (id `starter`) €990 a seat from 3,
- * Member Plus for teams (`team-seats`) €249 a seat from 5. One open-ended band each, no volume break.
+ * Member Plus (`team-seats`) €240 a person, no minimum, entry count 5. One open-ended band each, no volume break.
  */
 import { describe, expect, it } from "vitest";
 import { bandFor, isSeatPriced, priceSeats, seatSpecFor } from "../src/core/seats";
@@ -24,16 +24,16 @@ describe("seat pricing", () => {
 		expect("error" in r && r.error).toBe("not_seat_priced");
 	});
 
-	it("the minimum-seat entry equals the published bundle price exactly", () => {
+	it("the entry count equals the published bundle price exactly", () => {
 		// The identity that stops seat pricing and bundle pricing drifting apart.
 		for (const p of SEAT_PRESETS) {
 			const spec = seatSpecFor(p)!;
-			const r = priceSeats(p, spec.minimum_seats);
+			const r = priceSeats(p, spec.default_seats ?? spec.minimum_seats);
 			if ("error" in r) throw new Error(`${p}: ${r.error}`);
 			expect(r.total, p).toBe(presetById(p)!.price);
 		}
 		expect(seatSpecFor("starter")!.minimum_seats).toBe(3);
-		expect(seatSpecFor("team-seats")!.minimum_seats).toBe(5);
+		expect(seatSpecFor("team-seats")).toMatchObject({ minimum_seats: 1, default_seats: 5 });
 	});
 
 	it("prices a flat rate per seat at every headcount", () => {
@@ -42,9 +42,10 @@ describe("seat pricing", () => {
 			["starter", 3, 990, 2970],
 			["starter", 8, 990, 7920],
 			["starter", 40, 990, 39600],
-			["team-seats", 5, 249, 1245],
-			["team-seats", 12, 249, 2988],
-			["team-seats", 40, 249, 9960],
+			["team-seats", 1, 240, 240],
+			["team-seats", 5, 240, 1200],
+			["team-seats", 12, 240, 2880],
+			["team-seats", 40, 240, 9600],
 		];
 		for (const [p, seats, perSeat, total] of cases) {
 			const r = priceSeats(p, seats);
@@ -58,10 +59,6 @@ describe("seat pricing", () => {
 		for (const n of [1, 2]) {
 			const r = priceSeats("starter", n);
 			expect("error" in r && r.error, `starter ${n} seats`).toBe("below_minimum");
-		}
-		for (const n of [1, 4]) {
-			const r = priceSeats("team-seats", n);
-			expect("error" in r && r.error, `team-seats ${n} seats`).toBe("below_minimum");
 		}
 	});
 
@@ -80,7 +77,7 @@ describe("seat pricing", () => {
 		expect(circle.bands).toEqual([{ seats: "3+", per_seat: 990 }]);
 		const seats = priceSeats("team-seats", 6);
 		if ("error" in seats) throw new Error(seats.error);
-		expect(seats.bands).toEqual([{ seats: "5+", per_seat: 249 }]);
+		expect(seats.bands).toEqual([{ seats: "1+", per_seat: 240 }]);
 	});
 
 	it("names no volume break on a flat price", () => {

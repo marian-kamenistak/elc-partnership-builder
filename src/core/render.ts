@@ -41,7 +41,7 @@ export function termsBrief(scope: GuardrailScope, presetId?: string): string {
 		}
 	} else {
 		parts.push(`One partner per category per year; ELC takes max ${meta.global_caps.partners_per_year} partners a year.`);
-		if (presetId === "team-seats") parts.push("Member Plus for teams is for the company's own named employees only: no vendors, recruiters or agencies.");
+		if (presetId === "team-seats") parts.push("Member Plus for a company is for its own named employees only: no vendors, recruiters or agencies. Marian AI Coach is a separate service.");
 		if (presetId && isCreditPreset(presetId)) {
 			parts.push(`${presetById(presetId)?.name ?? presetId} is 100% credited against a company membership signed within 90 days; no AI-channel percentage on top.`);
 		} else if (d) {

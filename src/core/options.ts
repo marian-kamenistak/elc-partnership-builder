@@ -19,10 +19,10 @@ import { aiDiscount, defaultBasket, eur, hireFee, liveMemberOffers, meta, preset
  * orbit after it was retired, and `solid` went stale again when packages joined and left the band. A quoted range the configurator then contradicts is worse than no
  * range, so the numbers now come from the same matrix match_package uses.
  *
- * `extra` carries the one thing prices alone cannot say (Member Plus for teams' per-seat entry point).
+ * `extra` carries the one thing prices alone cannot say (Member Plus' per-seat entry point).
  */
 const BAND_EXTRA: Record<string, string> = {
-	start: ", or Member Plus for teams from €249 a seat",
+	start: ", or Member Plus from €240 a person",
 };
 
 const compactEur = (n: number): string => {
