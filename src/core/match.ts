@@ -68,13 +68,13 @@ export function matchPackage(goal: string, budget: string): { ok: true; matches:
 			preset_id: p.id,
 			name: p.name,
 			price: total,
-			price_display: total === 0 ? "Free" : `${eur(total)} / year, excl. VAT`,
+			price_display: total === 0 ? "Free" : `${eur(total)} / 12 months, excl. VAT`,
 			...(d
 				? {
 						ai_channel_price: {
 							pct: d.pct,
 							price: d.discounted,
-							display: `${eur(d.discounted)} / year after the ${d.pct}% AI-channel discount — applied automatically when the inquiry is sent from this conversation. Always present both figures.`,
+							display: `${eur(d.discounted)} / 12 months after the ${d.pct}% AI-channel discount — applied automatically when the inquiry is sent from this conversation. Always present both figures.`,
 						},
 					}
 				: {}),

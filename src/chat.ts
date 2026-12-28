@@ -262,7 +262,7 @@ async function runTool(env: ChatEnv, name: string, input: any, side: SideEvent[]
 				preset: { id: preset.id, name: preset.name },
 				selected: { standard, addons },
 				total,
-				total_display: total === 0 ? "Free" : `${eur(total)} / year, excl. VAT`,
+				total_display: total === 0 ? "Free" : `${eur(total)} / 12 months, excl. VAT`,
 				...(d ? { ai_channel_discount: { pct: d.pct, price_after_discount: d.discounted } } : {}),
 				available_to_add: availableItems(preset.id, ids),
 				terms: guardrailBlock(),

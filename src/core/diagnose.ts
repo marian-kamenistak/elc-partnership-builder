@@ -57,7 +57,7 @@ type Problem = {
 // seat price is on /academy/ in CZK. The home page wizard shows the same figures: change them together.
 const OWN_PAGE_PRICE = { mentoringSession: 395, aiCoachMonth: 32, profileReport: 10, aiCheck: 1200, aiQuarter: 25000 };
 
-const presetStep = (id: string, why: string, unit = "a year", extra: Partial<Step> = {}): Step => {
+const presetStep = (id: string, why: string, unit = "for 12 months", extra: Partial<Step> = {}): Step => {
 	const p = presetById(id);
 	if (!p) throw new Error(`diagnose: unknown preset ${id}`);
 	return {
@@ -117,15 +117,15 @@ export const PROBLEMS: Problem[] = [
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
 			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, held meetup seats cost least per person. Education covers three leaders." },
-			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Team Seats." },
+			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Member Plus for teams." },
 			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: an Academy course, ${SITE}/academy/. Nobody to compare notes with: seats or a peer group.` },
 		],
 		wrong_tool: "The managers work far from Prague, Brno, Bratislava and Kraków and cannot travel: most of the value is in the room.",
 		steps: [
 			presetStep("free", "Your managers use the meetups, newsletter, Slack and talks this month, with no invoice.", "free"),
-			seatStep("team-seats", "Each person you name has a held seat at the meetups in their city.", "a year"),
+			seatStep("team-seats", "Each person you name has a held seat at the meetups in their city.", "for 12 months"),
 			seatStep("starter", "Each manager works through real cases with up to 12 peers in the same role.", "for one run"),
-			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "a year", { fits: (c) => (c.people ?? 3) <= 3 }),
+			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
 		start: (c) => (c.people === undefined ? 0 : c.people >= 5 ? 1 : c.people >= 3 ? 2 : 0),
 	},
@@ -143,7 +143,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "The roles are junior, or closed to people who live in Central Europe.",
 		steps: [
 			presetStep("intro-sprint", "Marian introduces people for one role, after each of them says yes.", "upfront", { url: `${SITE}/hire-engineers-czech-republic/` }),
-			presetStep("hiring", "A meetup with your speaker, introductions through the year and a newsletter for your roles.", "a year", { covers: ["visible"] }),
+			presetStep("hiring", "A meetup with your speaker, introductions through the year and a newsletter for your roles.", "for 12 months", { covers: ["visible"] }),
 		],
 		start: (c) => ((c.open_senior_roles ?? 1) >= 3 ? 1 : 0),
 	},
@@ -180,7 +180,7 @@ export const PROBLEMS: Problem[] = [
 		steps: [
 			oneoffStep("dinner", "Decision-maker dinner", "Ten decision-makers from a category you define, at one table.", "/reach/#dinner"),
 			oneoffStep("newsletter-dedicated", "Dedicated newsletter", "One email to the whole list, only your message.", "/reach/#newsletter-dedicated"),
-			presetStep("product", "A dinner, a meetup and speaker slots across one year.", "a year", { covers: ["visible"] }),
+			presetStep("product", "A dinner, a meetup and speaker slots across one year.", "for 12 months", { covers: ["visible"] }),
 		],
 	},
 	{
@@ -215,7 +215,7 @@ export const PROBLEMS: Problem[] = [
 		steps: [
 			presetStep("launch-audit", "You learn if the city is ready and get a 90-day plan.", "once", { url: `${SITE}/for-companies/community-launch/` }),
 			presetStep("community-launch", "The audit plus three meetups with ELC members in the room, then a hand-over.", "once", { url: `${SITE}/for-companies/community-launch/`, covers: ["visible"] }),
-			presetStep("launch-run", "Six meetups in one year, a quarterly report and the city kept for you.", "a year", { url: `${SITE}/for-companies/community-launch/`, covers: ["visible"] }),
+			presetStep("launch-run", "Six meetups in one year, a quarterly report and the city kept for you.", "for 12 months", { url: `${SITE}/for-companies/community-launch/`, covers: ["visible"] }),
 		],
 	},
 	// ── one person ──────────────────────────────────────────────────────────────────────────────
@@ -232,7 +232,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "You need an answer to one private case this week: that is mentoring.",
 		steps: [
 			linkStep("join-free", "Free membership", "Meetups, the Leaders' Brief, Slack and talks.", "/join/", 0, "free"),
-			linkStep("member-plus", "Member Plus", "A held seat at the meetups in your city, plus Marian AI Coach.", "/members/#plus", memberPrice("member-plus"), "a year"),
+			linkStep("member-plus", "Member Plus", "A held seat at the meetups in your city, plus Marian AI Coach.", "/members/#plus", memberPrice("member-plus"), "for 12 months"),
 		],
 	},
 	{

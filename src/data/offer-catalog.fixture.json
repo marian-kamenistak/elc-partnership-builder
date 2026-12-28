@@ -320,7 +320,7 @@
     {
       "id": "team-seats",
       "row": "start",
-      "name": "Team Seats",
+      "name": "Member Plus for teams",
       "question_band": "Hold a meetup seat for each of your managers",
       "price": 1245,
       "interest": "talent",
@@ -2248,7 +2248,7 @@
         "cadence": "monthly"
       },
       "name": "A guaranteed meetup seat for every person you name",
-      "value": "A held seat at every ELC meetup in their city for a year, for each named employee, instead of competing for public RSVPs. Still approved like every guest. ELC holds at most 50 seats at one meetup.",
+      "value": "A held seat at every ELC meetup in their city for 12 months, for each named employee, instead of competing for public RSVPs. Still approved like every guest. ELC holds at most 50 seats at one meetup.",
       "category": "community-access",
       "interests": [
         "talent",
@@ -2266,7 +2266,7 @@
     {
       "id": "team-seats-ai-coach",
       "name": "Marian AI Coach for each seat",
-      "value": "Marian AI Coach for 12 months for each named employee, in Claude, ChatGPT, Copilot or the browser: a coach for the weeks between meetups. EUR 240 a seat a year on top of the seat, so a seat with the coach is EUR 489.",
+      "value": "Marian AI Coach for 12 months for each named employee, in Claude, ChatGPT, Copilot or the browser: a coach for the weeks between meetups. EUR 240 a seat on top of the seat, so a seat with the coach is EUR 489.",
       "category": "addon-development",
       "interests": [
         "talent"
@@ -2528,7 +2528,7 @@
     },
     {
       "id": "edu-mentor-in-residence",
-      "name": "Mentor in residence for a year",
+      "name": "Mentor in residence for 12 months",
       "value": "A senior mentor works with your leadership team on a regular cadence, the marian.coach model brought in-house.",
       "category": "addon-development",
       "interests": [
@@ -2989,12 +2989,12 @@
       "id": "member-plus",
       "audience": "b2c",
       "name": "Member Plus",
-      "value": "A held seat at the ELC meetups in your city for a year, plus Marian AI Coach for 12 months. ELC holds at most 50 seats at one meetup. For people who can come to the meetups; AI Coach alone stays at EUR 32 a month on marian.coach.",
+      "value": "A held seat at the ELC meetups in your city plus Marian AI Coach, both for 12 months from the day you pay. One payment, no renewal. ELC holds at most 50 seats at one meetup. For people who can come to the meetups; AI Coach alone stays at EUR 32 a month on marian.coach.",
       "price": 489,
       "unit": "per_year",
       "status": "live",
       "cta_url": "https://www.engineeringleaders.io/members/#plus",
-      "checkout_url": "https://buy.stripe.com/4gM8wOdeZahGgdm5f487K0u"
+      "checkout_url": "https://buy.stripe.com/eVq28qej3fC0e5eePE87K0x"
     },
     {
       "id": "circle-seat",

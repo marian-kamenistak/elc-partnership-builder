@@ -41,7 +41,7 @@ export function termsBrief(scope: GuardrailScope, presetId?: string): string {
 		}
 	} else {
 		parts.push(`One partner per category per year; ELC takes max ${meta.global_caps.partners_per_year} partners a year.`);
-		if (presetId === "team-seats") parts.push("Team Seats are for the company's own named employees only: no vendors, recruiters or agencies.");
+		if (presetId === "team-seats") parts.push("Member Plus for teams is for the company's own named employees only: no vendors, recruiters or agencies.");
 		if (presetId && isCreditPreset(presetId)) {
 			parts.push(`${presetById(presetId)?.name ?? presetId} is 100% credited against a company membership signed within 90 days; no AI-channel percentage on top.`);
 		} else if (d) {
@@ -324,7 +324,7 @@ export function renderBook(o: {
 	out.push(`Booking link for a 30-minute intro with Marian, ELC's founder: ${o.bookingUrl}. Direct calendar booking, no form before it and no qualification script; the conversation starts from whatever was built here.`);
 	if (o.composed) {
 		const c = o.composed;
-		out.push(`Composed so far: ${c.name}, ${c.count} items, ${eur(c.discount ? c.discount.discounted : c.listTotal)} / year${c.discount ? ` (list ${eur(c.listTotal)})` : ""}.\nBooking note, paste-ready: ${c.note}`);
+		out.push(`Composed so far: ${c.name}, ${c.count} items, ${eur(c.discount ? c.discount.discounted : c.listTotal)} / 12 months${c.discount ? ` (list ${eur(c.listTotal)})` : ""}.\nBooking note, paste-ready: ${c.note}`);
 		out.push("Give the visitor the booking note verbatim and tell them to paste it into the booking form's note field. That is what carries their basket to Marian; do not rely on them remembering it.");
 		if (c.discount) {
 			out.push("Heads-up: booking a call does not itself lock the AI-channel discount; sending the offer through request_offer is what registers it. Say so plainly rather than implying the call preserves it.");

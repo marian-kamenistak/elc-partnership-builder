@@ -108,7 +108,7 @@ export function fitToBudget(input: FitInput) {
 			list_total: priced.list,
 			payable_total: priced.payable,
 			discount_pct: priced.discount_pct,
-			total_display: priced.payable === 0 ? "Free" : `${eur(priced.payable)} / year, excl. VAT`,
+			total_display: priced.payable === 0 ? "Free" : `${eur(priced.payable)} / 12 months, excl. VAT`,
 			headroom: Math.max(0, input.budget - priced.payable),
 			headroom_display:
 				input.budget - priced.payable > 0

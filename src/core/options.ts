@@ -19,10 +19,10 @@ import { aiDiscount, defaultBasket, eur, hireFee, liveMemberOffers, meta, preset
  * orbit after it was retired, and `solid` went stale again when packages joined and left the band. A quoted range the configurator then contradicts is worse than no
  * range, so the numbers now come from the same matrix match_package uses.
  *
- * `extra` carries the one thing prices alone cannot say (Team Seats' per-seat entry point).
+ * `extra` carries the one thing prices alone cannot say (Member Plus for teams' per-seat entry point).
  */
 const BAND_EXTRA: Record<string, string> = {
-	start: ", or Team Seats from €249 a seat",
+	start: ", or Member Plus for teams from €249 a seat",
 };
 
 const compactEur = (n: number): string => {
@@ -71,7 +71,7 @@ export function partnershipOptions() {
 			`Companies who want something from a room of ${ELC_FACTS.membersLabel} engineering leaders in Central Europe: hiring senior people, developing their own leaders, or putting a product in front of decision-makers. Typical people running this conversation: HR, CTO, employer branding.`,
 		not_for:
 			`Individuals looking for something for themselves: that is not a company package, call diagnose_problem with speaking_for "individual" instead (mentoring: ${SITE}/mentor/).${liveMemberOffers()
-				.map((o) => ` An individual leader who wants a seat for themselves, paid personally: ${o.name}, ${eur(o.price)} ${o.unit === "per_year" ? "a year" : o.unit.replace("_", " ")}${o.cta_url ? `, ${o.cta_url}` : ""}. That is a member offer, not a company package.`)
+				.map((o) => ` An individual leader who wants a seat for themselves, paid personally: ${o.name}, ${eur(o.price)} ${o.unit === "per_year" ? "for 12 months" : o.unit.replace("_", " ")}${o.cta_url ? `, ${o.cta_url}` : ""}. That is a member offer, not a company package.`)
 				.join("")}`,
 		community: {
 			members: ELC_FACTS.membersLabel,

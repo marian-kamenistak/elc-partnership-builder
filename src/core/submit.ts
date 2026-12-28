@@ -20,7 +20,7 @@ const PARTNERS_QUEUE_SLUG = "elc_partners_queue";
 const PARTNERS_QUEUE_URL = "https://app.attio.com/elc/list/b4c5827b-95f8-4307-9921-5d28f6d8bedc";
 const BOOK_CALL = "https://www.engineeringleaders.io/partner-call";
 const TIER_FIT: Record<string, string> = {
-	"team-seats": "Team Seats",
+	"team-seats": "Member Plus for teams",
 	starter: "12 Angry Men seats",
 	hiring: "Talent reach",
 	"hiring-meetup": "Hiring Meetup",
@@ -107,10 +107,10 @@ export async function submitOffer(env: SubmitEnv, input: SubmitInput): Promise<S
 
 	const priceLines = discount
 		? [
-				`List total: ${eur(listTotal)} / year (excl. VAT)`,
-				`AI-channel discount (-${discount.pct}%): ${eur(finalTotal)} / year (excl. VAT)`,
+				`List total: ${eur(listTotal)} / 12 months (excl. VAT)`,
+				`AI-channel discount (-${discount.pct}%): ${eur(finalTotal)} / 12 months (excl. VAT)`,
 			]
-		: [`${eur(listTotal)} / year (excl. VAT)`];
+		: [`${eur(listTotal)} / 12 months (excl. VAT)`];
 
 	const basketLines = [
 		`${presetName} — built via ${channel === "chat" ? "the /partner/chat/ widget" : "the MCP server"}`,
@@ -288,7 +288,7 @@ export async function submitOffer(env: SubmitEnv, input: SubmitInput): Promise<S
 				body: JSON.stringify({
 					from: `Marian @ ELC <${notifyFrom}>`,
 					to: email,
-					subject: `Your ${presetName} offer: ${eur(finalTotal)} / year`,
+					subject: `Your ${presetName} offer: ${eur(finalTotal)} / 12 months`,
 					reply_to: notifyFrom,
 					html: offerEmailHtml({ first, presetName, standard, addons, listTotal, finalTotal, discountPct: discount?.pct ?? null }),
 				}),
@@ -329,7 +329,7 @@ function offerEmailHtml(args: {
 		heading: `Here's the offer you built, ${first}.`,
 		intro: `Every item you chose is here, priced. Marian has the same list, so the next conversation starts from your selection, not a blank page.${discountPct ? ` Because you built this through the AI channel, the ${discountPct}% discount is already in the total.` : ""}`,
 		perYear: "/ year, excl. VAT",
-		totalLabel: "Total / year, excl. VAT",
+		totalLabel: "Total / 12 months, excl. VAT",
 		cta: "Book the call with Marian",
 		photosLabel: "What you are buying into",
 		photosCaption: "This is the room. 12 meetups a year in Prague, Brno, Bratislava and Kraków.",

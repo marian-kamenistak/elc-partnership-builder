@@ -96,7 +96,7 @@ export function handleApi(path: string, url: URL): Response | null {
 			preset: { id: presetId, name: preset.name },
 			selected: { standard, addons },
 			total,
-			total_display: total === 0 ? "Free" : `${eur(total)} / year, excl. VAT`,
+			total_display: total === 0 ? "Free" : `${eur(total)} / 12 months, excl. VAT`,
 			...(d ? { ai_channel_discount: { pct: d.pct, price_after_discount: d.discounted, note: "Applied when the inquiry is sent through the MCP tool or the chat, not through this read-only API." } } : {}),
 			available_to_add: availableItems(presetId, ids),
 			terms: guardrailLines(),

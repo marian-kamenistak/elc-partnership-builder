@@ -12,7 +12,7 @@
  *
  * The band table was never the missing piece — `meta.per_seat.<preset>` has carried it all along.
  * Nothing read it. This module is the reader. Since 2026-10-25 both seat-priced packages are flat,
- * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Team Seats
+ * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Member Plus for teams
  * (`team-seats`) €249 a seat, minimum 5. The band logic stays, so a volume break can come back
  * through the catalog alone.
  *
@@ -83,7 +83,7 @@ export function priceSeats(presetId: string, seats: number): SeatPrice | { error
 		seats,
 		per_seat: band.price,
 		total: seats * band.price,
-		total_display: `${eur(seats * band.price)} / year, excl. VAT (${seats} seats at ${eur(band.price)} each)`,
+		total_display: `${eur(seats * band.price)} / 12 months, excl. VAT (${seats} seats at ${eur(band.price)} each)`,
 		minimum_seats: spec.minimum_seats,
 		band: band.to === null ? `${band.from}+ seats` : `${band.from} to ${band.to} seats`,
 		bands: bandsOut,
