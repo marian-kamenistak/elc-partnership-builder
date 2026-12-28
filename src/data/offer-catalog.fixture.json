@@ -1427,6 +1427,22 @@
       }
     },
     {
+      "id": "edu-extra-leader",
+      "name": "One more leader, full set",
+      "value": "The full set for one more leader: a senior mentor for 3 months, an Academy seat, a seat in one 12 Angry Men run and a priority conference seat.",
+      "category": "addon-development",
+      "interests": [
+        "talent"
+      ],
+      "tiers": {
+        "education": {
+          "role": "addon",
+          "price": 5000
+        }
+      },
+      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
+    },
+    {
       "id": "private-cohort",
       "name": "Private leadership cohort, 5 seats",
       "value": "A program built around your scaling challenge. Bespoke external programs start at EUR 15 to 30K.",
