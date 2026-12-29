@@ -341,7 +341,7 @@
     {
       "id": "team-seats",
       "row": "start",
-      "name": "Member Plus",
+      "name": "Member Badge",
       "question_band": "Prepay a meetup seat for each of your managers",
       "price": 1200,
       "interest": "talent",
@@ -2944,8 +2944,8 @@
     {
       "id": "member-plus",
       "audience": "b2c",
-      "name": "Member Plus",
-      "value": "A prepaid seat at the monthly ELC meetups in your city: Prague, Brno, Kraków or Bratislava. Getting approved is hard: 120+ people register for a meetup. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. Individuals pay by the month and cancel any month; companies prepay 12 months. ELC holds at most 50 seats at one meetup.",
+      "name": "Member Badge",
+      "value": "A priority, prepaid seat at the monthly ELC meetups in your city: Prague, Brno, Kraków or Bratislava. Our meetups are free, educational and full: 120+ people register for one. Badge holders hear about a meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. Individuals pay by the month and cancel any month; companies prepay 12 months. ELC holds at most 50 seats at one meetup.",
       "price": 20,
       "unit": "per_month",
       "price_12_months": 240,
@@ -3026,13 +3026,13 @@
     "categories": [
       {
         "id": "academy",
-        "en": "Academy / course",
-        "cs": "Akademie / kurz"
+        "en": "Academy",
+        "cs": "Akademie"
       },
       {
         "id": "circle",
-        "en": "Circle",
-        "cs": "Peer group"
+        "en": "Accelerator",
+        "cs": "Akcelerátor"
       },
       {
         "id": "mentoring",
@@ -3041,13 +3041,18 @@
       },
       {
         "id": "fractional",
-        "en": "Fractional",
-        "cs": "Fractional"
+        "en": "On site",
+        "cs": "U vás ve firmě"
       },
       {
         "id": "subscription",
-        "en": "Subscription",
-        "cs": "Předplatné"
+        "en": "Membership",
+        "cs": "Členství"
+      },
+      {
+        "id": "partnership",
+        "en": "Partnership",
+        "cs": "Partnerství"
       },
       {
         "id": "hiring",
@@ -3241,6 +3246,14 @@
         "id": "membership",
         "name": "Free membership",
         "name_cs": "Členství zdarma",
+        "title": "Join 4,000+ peers in engineering leadership",
+        "title_cs": "Přidejte se k 4 000+ kolegům z engineering leadershipu",
+        "tags": [
+          "40+ meetups held"
+        ],
+        "tags_cs": [
+          "40+ meetupů za námi"
+        ],
         "door": "individual",
         "categories": [
           "subscription"
@@ -3262,10 +3275,10 @@
           "peers"
         ],
         "text": {
-          "leader": "Meetups, the Leaders' Brief, Slack and talks."
+          "leader": "Free, for CTOs, engineering managers and tech leads. Learn from peers at monthly meetups, in the Leaders' Brief, on Slack and in talk recordings."
         },
         "text_cs": {
-          "leader": "Meetupy, newsletter Leaders' Brief, Slack a záznamy přednášek."
+          "leader": "Zdarma, pro CTO, engineering managery a tech leady. Učte se od kolegů na měsíčních meetupech, v newsletteru Leaders' Brief, na Slacku a ze záznamů přednášek."
         },
         "url": "https://www.engineeringleaders.io/join/",
         "url_cs": "https://www.engineeringleaders.io/cs/join/",
@@ -3275,6 +3288,10 @@
         "id": "toolkit",
         "name": "AI Toolkit",
         "name_cs": "AI nástroje",
+        "title": "Leadership answers in your own AI",
+        "title_cs": "Odpovědi na leadership ve vašem AI",
+        "tags": [],
+        "tags_cs": [],
         "ai": true,
         "categories": [
           "tool"
@@ -3296,10 +3313,10 @@
           "skill"
         ],
         "text": {
-          "leader": "Tools and benchmarks you can use today, in the browser or in your own Claude or ChatGPT."
+          "leader": "AI Toolkit: free tools and benchmarks, in the browser or in your Claude or ChatGPT."
         },
         "text_cs": {
-          "leader": "Nástroje a benchmarky, použitelné hned dnes, v prohlížeči nebo ve vašem Claude či ChatGPT."
+          "leader": "AI Toolkit: nástroje a benchmarky zdarma, v prohlížeči nebo ve vašem Claude či ChatGPT."
         },
         "url": "https://www.engineeringleaders.io/toolkit/",
         "url_cs": "https://www.engineeringleaders.io/toolkit/",
@@ -3309,6 +3326,14 @@
         "id": "conference-speak",
         "name": "Speak at the conference",
         "name_cs": "Vystupte na konferenci",
+        "title": "Speak at ELC Conference 2027",
+        "title_cs": "Vystupte na ELC Conference 2027",
+        "tags": [
+          "22 April 2027"
+        ],
+        "tags_cs": [
+          "22. dubna 2027"
+        ],
         "categories": [
           "event"
         ],
@@ -3331,12 +3356,12 @@
           "conference"
         ],
         "text": {
-          "conference-you": "Main-stage talk, workshop or 1:1 mentoring, through the call for speakers. The stage cannot be bought.",
-          "conference": "Main-stage talk, workshop or 1:1 mentoring, through the call for speakers. The stage cannot be bought."
+          "conference-you": "For leaders with a story. Apply through the call for speakers. The stage cannot be bought.",
+          "conference": "For leaders with a story. Apply through the call for speakers. The stage cannot be bought."
         },
         "text_cs": {
-          "conference-you": "Přednáška na hlavním pódiu, workshop nebo mentoring 1:1, přes call for speakers. Pódium se nedá koupit.",
-          "conference": "Přednáška na hlavním pódiu, workshop nebo mentoring 1:1, přes call for speakers. Pódium se nedá koupit."
+          "conference-you": "Pro lídry, kteří mají co říct. Přihlaste se přes call for speakers. Místo na pódiu se nedá koupit.",
+          "conference": "Pro lídry, kteří mají co říct. Přihlaste se přes call for speakers. Místo na pódiu se nedá koupit."
         },
         "url": "https://www.elc-conference.io/cfp/",
         "url_cs": "https://www.elc-conference.io/cfp/",
@@ -3346,7 +3371,16 @@
         "id": "ambassador",
         "name": "ELC Ambassador",
         "name_cs": "ELC Ambassador",
+        "title": "Grow the community, go to the conference free",
+        "title_cs": "Pomozte komunitě růst, na konferenci jdete zdarma",
+        "tags": [
+          "By agreement"
+        ],
+        "tags_cs": [
+          "Po dohodě"
+        ],
         "categories": [
+          "subscription",
           "event"
         ],
         "tier": "free",
@@ -3366,10 +3400,10 @@
           "conference-you"
         ],
         "text": {
-          "conference-you": "You help the community grow. A free conference ticket comes with it."
+          "conference-you": "ELC Ambassador: for members who bring people in. A free conference ticket comes with it."
         },
         "text_cs": {
-          "conference-you": "Pomáháte komunitě růst. Patří k tomu vstupenka na konferenci zdarma."
+          "conference-you": "ELC Ambassador: pro členy, kteří přivádějí další lidi. Vstupenka na konferenci je k tomu zdarma."
         },
         "url": "https://www.engineeringleaders.io/ambassadors/",
         "url_cs": "https://www.engineeringleaders.io/cs/ambassadors/",
@@ -3379,6 +3413,14 @@
         "id": "membership-company",
         "name": "Free company membership",
         "name_cs": "Firemní členství zdarma",
+        "title": "Your whole team in the community, free",
+        "title_cs": "Celý váš tým v komunitě, zdarma",
+        "tags": [
+          "40+ meetups held"
+        ],
+        "tags_cs": [
+          "40+ meetupů za námi"
+        ],
         "door": "company",
         "categories": [
           "subscription"
@@ -3400,10 +3442,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Seats at the meetups, the newsletter, Slack and talks for your whole team. No invoice."
+          "grow": "Meetup seats, the newsletter, Slack and talks. No invoice."
         },
         "text_cs": {
-          "grow": "Místa na meetupech, newsletter, Slack a záznamy přednášek pro celý váš tým. Bez faktury."
+          "grow": "Místa na meetupech, newsletter, Slack a záznamy přednášek. Bez faktury."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/free/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/free/",
@@ -3413,6 +3455,16 @@
         "id": "coffee-direct",
         "name": "Coffee Direct",
         "name_cs": "Coffee Direct",
+        "title": "Meet senior candidates over coffee",
+        "title_cs": "Seznamte se se senior kandidáty u kávy",
+        "tags": [
+          "One role",
+          "2.7 hires a month"
+        ],
+        "tags_cs": [
+          "Jedna role",
+          "2,7 nástupu měsíčně"
+        ],
         "categories": [
           "hiring"
         ],
@@ -3433,10 +3485,10 @@
           "hire"
         ],
         "text": {
-          "hire": "Introductions for one role. You pay when your hire starts."
+          "hire": "Coffee Direct: introductions for one role. You pay the rest when your hire starts."
         },
         "text_cs": {
-          "hire": "Představení kandidátů na jednu roli. Platíte, až člověk nastoupí."
+          "hire": "Coffee Direct: představení kandidátů na jednu roli. Zbytek platíte, až váš nový člověk nastoupí."
         },
         "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
         "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
@@ -3446,6 +3498,10 @@
         "id": "agent-toolkit",
         "name": "ELC tools for agents",
         "name_cs": "ELC nástroje pro agenty",
+        "title": "Benchmarks and prices your agent can read",
+        "title_cs": "Benchmarky a ceny, které přečte váš agent",
+        "tags": [],
+        "tags_cs": [],
         "door": "agent",
         "ai": true,
         "categories": [
@@ -3468,10 +3524,10 @@
           "agents"
         ],
         "text": {
-          "agents": "Benchmarks, prices and the package builder over MCP and A2A. No key."
+          "agents": "ELC tools for agents over MCP and A2A. No key."
         },
         "text_cs": {
-          "agents": "Benchmarky, ceny a builder balíčků přes MCP a A2A. Bez klíče."
+          "agents": "Nástroje ELC pro agenty přes MCP a A2A. Bez klíče."
         },
         "url": "https://www.engineeringleaders.io/agents/",
         "url_cs": "https://www.engineeringleaders.io/agents/",
@@ -3481,6 +3537,10 @@
         "id": "agent-profile",
         "name": "Profile Strength API",
         "name_cs": "Profile Strength API",
+        "title": "Your agent checks a tech profile",
+        "title_cs": "Váš agent zkontroluje tech profil",
+        "tags": [],
+        "tags_cs": [],
         "ai": true,
         "categories": [
           "tool"
@@ -3502,10 +3562,10 @@
           "agents"
         ],
         "text": {
-          "agents": "Your agent checks how a tech profile reads to recruiters and AI screening."
+          "agents": "Profile Strength API: how a profile reads to recruiters and AI screening."
         },
         "text_cs": {
-          "agents": "Váš agent zjistí, jak tech profil čtou recruiteři a AI screening."
+          "agents": "Profile Strength API: jak profil čtou recruiteři a AI screening."
         },
         "url": "https://www.engineeringleaders.io/engineering-profile-strength/",
         "url_cs": "https://www.engineeringleaders.io/engineering-profile-strength/",
@@ -3515,6 +3575,10 @@
         "id": "agent-coach",
         "name": "AI Coach answers",
         "name_cs": "Odpovědi AI kouče",
+        "title": "Your agent asks Marian AI Coach",
+        "title_cs": "Váš agent se ptá Marian AI Coach",
+        "tags": [],
+        "tags_cs": [],
         "ai": true,
         "categories": [
           "mentoring"
@@ -3536,10 +3600,10 @@
           "agents"
         ],
         "text": {
-          "agents": "Your agent asks Marian AI Coach over A2A with a prepaid key, €20 for 50 answers."
+          "agents": "AI Coach answers over A2A with a prepaid key, €20 for 50 answers."
         },
         "text_cs": {
-          "agents": "Váš agent se ptá Marian AI Coach přes A2A s předplaceným klíčem, 20 € za 50 odpovědí."
+          "agents": "Odpovědi AI Coach přes A2A s předplaceným klíčem, 20 € za 50 odpovědí."
         },
         "url": "https://www.marian.coach/ai-coach/",
         "url_cs": "https://www.marian.coach/cs/ai-coach/",
@@ -3554,6 +3618,14 @@
         "id": "profile-strength",
         "name": "Profile Strength report",
         "name_cs": "Report Profile Strength",
+        "title": "See what recruiters see in you",
+        "title_cs": "Podívejte se, co ve vás vidí recruiteři",
+        "tags": [
+          "One-off"
+        ],
+        "tags_cs": [
+          "Jednorázově"
+        ],
         "categories": [
           "tool"
         ],
@@ -3574,10 +3646,10 @@
           "found"
         ],
         "text": {
-          "market-value": "How recruiters and AI screening read you, with a fix list."
+          "market-value": "Profile Strength report for engineers and managers: how recruiters and AI screening read you, with a fix list."
         },
         "text_cs": {
-          "market-value": "Jak vás čtou recruiteři a AI screening, včetně seznamu oprav."
+          "market-value": "Report Profile Strength pro inženýry a manažery: jak vás čtou recruiteři a AI screening, se seznamem oprav."
         },
         "url": "https://www.engineeringleaders.io/engineering-profile-strength/",
         "url_cs": "https://www.engineeringleaders.io/engineering-profile-strength/",
@@ -3585,8 +3657,18 @@
       },
       {
         "id": "member-plus",
-        "name": "Member Plus",
-        "name_cs": "Member Plus",
+        "name": "Member Badge",
+        "name_cs": "Member Badge",
+        "title": "Secure your seat at the full ELC meetups",
+        "title_cs": "Zajistěte si místo na plných meetupech ELC",
+        "tags": [
+          "Monthly",
+          "40+ meetups held"
+        ],
+        "tags_cs": [
+          "Měsíčně",
+          "40+ meetupů za námi"
+        ],
         "categories": [
           "subscription"
         ],
@@ -3607,10 +3689,10 @@
           "peers"
         ],
         "text": {
-          "leader": "A prepaid seat at the monthly meetups, where approval is hard to get."
+          "leader": "Member Badge. Our meetups are free, educational and full: 120+ people register for each one. With the badge your seat has priority, and you hear about a meetup in the first wave, before registration opens to the public."
         },
         "text_cs": {
-          "leader": "Předplacené místo na měsíčních meetupech, na které je těžké se dostat."
+          "leader": "Member Badge. Naše meetupy jsou zdarma, kvalitní a plné: na jeden se registruje 120+ lidí. S odznakem máte místo přednostně a o meetupu se dozvíte v první vlně, než se registrace otevře veřejně."
         },
         "url": "https://www.engineeringleaders.io/members/#plus",
         "url_cs": "https://www.engineeringleaders.io/cs/members/#plus",
@@ -3625,8 +3707,17 @@
         "id": "ai-coach",
         "name": "Marian AI Coach",
         "name_cs": "Marian AI Coach",
+        "title": "Marian AI Coach",
+        "title_cs": "Marian AI Coach",
+        "tags": [
+          "Monthly"
+        ],
+        "tags_cs": [
+          "Měsíčně"
+        ],
         "ai": true,
         "categories": [
+          "tool",
           "mentoring",
           "subscription"
         ],
@@ -3648,10 +3739,10 @@
           "sparring"
         ],
         "text": {
-          "leader": "A coach in Claude, ChatGPT or your browser, for the weeks between sessions."
+          "leader": "Your 1:1 live AI coach at any hour, in Claude, ChatGPT or the browser."
         },
         "text_cs": {
-          "leader": "Kouč v Claude, ChatGPT nebo v prohlížeči na týdny mezi lekcemi."
+          "leader": "Váš živý AI kouč 1:1 v kteroukoli hodinu, v Claude, ChatGPT nebo prohlížeči."
         },
         "url": "https://www.marian.coach/ai-coach/",
         "url_cs": "https://www.marian.coach/cs/ai-coach/",
@@ -3666,6 +3757,14 @@
         "id": "profile-fix",
         "name": "Profile fix pack",
         "name_cs": "Oprava profilu",
+        "title": "Your profile rewritten so recruiters find you",
+        "title_cs": "Profil přepsaný tak, aby vás recruiteři našli",
+        "tags": [
+          "One-off"
+        ],
+        "tags_cs": [
+          "Jednorázově"
+        ],
         "categories": [
           "tool"
         ],
@@ -3686,10 +3785,10 @@
           "found"
         ],
         "text": {
-          "market-value": "The report, your headline and About rewritten, and a plan for the month, reviewed by Marian."
+          "market-value": "The report, a new headline and About, and a plan for the month, reviewed by Marian."
         },
         "text_cs": {
-          "market-value": "Report, přepsaný headline a About a plán na měsíc, zkontrolované Marianem."
+          "market-value": "Report, nový headline a About a plán na měsíc, s kontrolou od Mariana."
         },
         "url": "https://www.engineeringleaders.io/engineering-profile-strength/",
         "url_cs": "https://www.engineeringleaders.io/engineering-profile-strength/",
@@ -3697,8 +3796,18 @@
       },
       {
         "id": "member-plus-company",
-        "name": "Member Plus",
-        "name_cs": "Member Plus",
+        "name": "Member Badge",
+        "name_cs": "Member Badge",
+        "title": "Secure seats for your people at the full ELC meetups",
+        "title_cs": "Zajistěte svým lidem místa na plných meetupech ELC",
+        "tags": [
+          "12 months",
+          "40+ meetups held"
+        ],
+        "tags_cs": [
+          "12 měsíců",
+          "40+ meetupů za námi"
+        ],
         "categories": [
           "subscription"
         ],
@@ -3719,10 +3828,10 @@
           "grow"
         ],
         "text": {
-          "grow": "A prepaid meetup seat for each person you name. One payment a year."
+          "grow": "Member Badge for each person you name: a priority seat and the first wave of invitations. 120+ people register for one meetup. One payment a year."
         },
         "text_cs": {
-          "grow": "Předplacené místo na meetupech pro lidi, které jmenujete. Jedna platba ročně."
+          "grow": "Member Badge pro lidi, které jmenujete: přednostní místo a první vlna pozvánek. Na jeden meetup se registruje 120+ lidí. Jedna platba ročně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/team-seats/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/",
@@ -3737,8 +3846,17 @@
         "id": "ai-coach-company",
         "name": "Marian AI Coach",
         "name_cs": "Marian AI Coach",
+        "title": "Marian AI Coach for your managers",
+        "title_cs": "Marian AI Coach pro vaše manažery",
+        "tags": [
+          "12 months"
+        ],
+        "tags_cs": [
+          "12 měsíců"
+        ],
         "ai": true,
         "categories": [
+          "tool",
           "mentoring",
           "subscription"
         ],
@@ -3759,10 +3877,10 @@
           "grow"
         ],
         "text": {
-          "grow": "A leadership coach in Claude, ChatGPT or the browser for each manager. One payment a year."
+          "grow": "A 1:1 live AI coach at any hour, in Claude, ChatGPT or the browser. One payment a year."
         },
         "text_cs": {
-          "grow": "Leadership kouč v Claude, ChatGPT nebo v prohlížeči pro každého manažera. Jedna platba ročně."
+          "grow": "Živý AI kouč 1:1 v kteroukoli hodinu, v Claude, ChatGPT nebo prohlížeči. Jedna platba ročně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/team-seats/#pay",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/#pay",
@@ -3777,6 +3895,16 @@
         "id": "mentoring-session",
         "name": "One mentoring session",
         "name_cs": "Jedna mentoringová lekce",
+        "title": "One hard problem solved in 60 minutes",
+        "title_cs": "Jeden těžký problém vyřešený za 60 minut",
+        "tags": [
+          "60 minutes",
+          "3,600+ sessions"
+        ],
+        "tags_cs": [
+          "60 minut",
+          "3 600+ sezení"
+        ],
         "categories": [
           "mentoring"
         ],
@@ -3801,12 +3929,12 @@
           "ai"
         ],
         "text": {
-          "leader": "One problem, one hour with Marian, one clear next step.",
-          "ai": "One problem, one hour with Marian, one clear next step."
+          "leader": "For engineering leaders. One hour of mentoring with Marian, one clear next step.",
+          "ai": "For engineering leaders. One hour of mentoring with Marian, one clear next step."
         },
         "text_cs": {
-          "leader": "Jeden problém, hodina s Marianem, jeden jasný další krok.",
-          "ai": "Jeden problém, hodina s Marianem, jeden jasný další krok."
+          "leader": "Pro engineering leadery. Hodina mentoringu s Marianem, jeden jasný další krok.",
+          "ai": "Pro engineering leadery. Hodina mentoringu s Marianem, jeden jasný další krok."
         },
         "url": "https://www.marian.coach/pricing/",
         "url_cs": "https://www.marian.coach/cs/cenik/",
@@ -3821,6 +3949,14 @@
         "id": "conference-pass",
         "name": "Conference pass",
         "name_cs": "Vstupenka na konferenci",
+        "title": "ELC Conference 2027: 22 April, Prague",
+        "title_cs": "ELC Conference 2027: 22. dubna, Praha",
+        "tags": [
+          "1 day"
+        ],
+        "tags_cs": [
+          "1 den"
+        ],
         "categories": [
           "event"
         ],
@@ -3843,11 +3979,11 @@
           "conference"
         ],
         "text": {
-          "conference-you": "22 April 2027, Prague. Money back if you rate the day below 4 out of 5.",
+          "conference-you": "400+ people came in 2026. Money back if you rate the day below 4 out of 5.",
           "conference": "22 April 2027, Prague. For a team 15% off from 4 passes in one order, 25% off from 10."
         },
         "text_cs": {
-          "conference-you": "22. dubna 2027, Praha. Peníze zpět, když den ohodnotíte pod 4 z 5.",
+          "conference-you": "V roce 2026 přišlo 400+ lidí. Peníze zpět, pokud den ohodnotíte hůř než 4 z 5.",
           "conference": "22. dubna 2027, Praha. Pro tým sleva 15 % od 4 vstupenek v jedné objednávce, 25 % od 10."
         },
         "url": "https://www.elc-conference.io/passes",
@@ -3858,6 +3994,14 @@
         "id": "job-listing",
         "name": "Job board listing",
         "name_cs": "Inzerát na job boardu",
+        "title": "Your role in front of 4,000+ members",
+        "title_cs": "Vaše pozice před 4 000+ členy",
+        "tags": [
+          "30 days"
+        ],
+        "tags_cs": [
+          "30 dní"
+        ],
         "categories": [
           "hiring"
         ],
@@ -3878,10 +4022,10 @@
           "hire"
         ],
         "text": {
-          "hire": "Your role on the ELC job board, one newsletter mention and one LinkedIn post."
+          "hire": "30 days on the ELC job board, one newsletter mention and one LinkedIn post."
         },
         "text_cs": {
-          "hire": "Vaše role na job boardu ELC, jedna zmínka v newsletteru a jeden post na LinkedInu."
+          "hire": "30 dní na job boardu ELC, jedna zmínka v newsletteru a jeden post na LinkedInu."
         },
         "url": "https://job.engineeringleaders.io",
         "url_cs": "https://job.engineeringleaders.io",
@@ -3889,8 +4033,16 @@
       },
       {
         "id": "course",
-        "name": "Academy course",
-        "name_cs": "Kurz Akademie",
+        "name": "Leadership Academy workshop",
+        "name_cs": "Workshop Leadership Academy",
+        "title": "Leadership Academy workshop",
+        "title_cs": "Workshop Leadership Academy",
+        "tags": [
+          "1 to 2 days"
+        ],
+        "tags_cs": [
+          "1 až 2 dny"
+        ],
         "categories": [
           "academy"
         ],
@@ -3916,13 +4068,13 @@
           "engineers"
         ],
         "text": {
-          "leader": "Take a seat in an open course with people from other companies. One day on one topic 12,900 CZK, two days from 27,560 CZK.",
-          "grow": "Send one or two managers to an open course with people from other companies. One day 12,900 CZK, two days from 27,560 CZK.",
+          "leader": "Leadership training for engineering managers and team leads: one skill in one or two days, with people from other companies. For example the course First-Time Engineering Manager.",
+          "grow": "Leadership training for your managers: send one or two to an open course with people from other companies. One day 12,900 CZK, two days from 27,560 CZK.",
           "engineers": "Send one or two tech leads or staff engineers to an open one-day course: outcomes over features, hard conversations, speaking on stage."
         },
         "text_cs": {
-          "leader": "Místo na otevřeném kurzu s lidmi z jiných firem. Jeden den na jedno téma 12 900 Kč, dva dny od 27 560 Kč.",
-          "grow": "Pošlete jednoho nebo dva manažery na otevřený kurz s lidmi z jiných firem. Jeden den 12 900 Kč, dva dny od 27 560 Kč.",
+          "leader": "Leadership školení pro engineering managery a team leady: jedna dovednost za jeden nebo dva dny, s lidmi z jiných firem. Například kurz First-Time Engineering Manager.",
+          "grow": "Leadership školení pro vaše manažery: pošlete jednoho nebo dva na otevřený kurz s lidmi z jiných firem. Jeden den 12 900 Kč, dva dny od 27 560 Kč.",
           "engineers": "Pošlete jednoho nebo dva tech leady či staff inženýry na otevřený jednodenní kurz: výsledky místo funkcí, těžké rozhovory, vystupování."
         },
         "url": "https://www.engineeringleaders.io/academy/",
@@ -3933,6 +4085,14 @@
         "id": "mentoring-sparring",
         "name": "Sparring partner",
         "name_cs": "Sparring partner",
+        "title": "A senior sparring partner on call",
+        "title_cs": "Zkušený sparing partner na telefonu",
+        "tags": [
+          "Monthly"
+        ],
+        "tags_cs": [
+          "Měsíčně"
+        ],
         "categories": [
           "mentoring",
           "subscription"
@@ -3954,10 +4114,10 @@
           "sparring"
         ],
         "text": {
-          "leader": "2 sessions a month with Marian, and phone or WhatsApp between them."
+          "leader": "For CTOs and heads of engineering. 2 sessions a month with Marian, and phone or WhatsApp between them."
         },
         "text_cs": {
-          "leader": "2 lekce měsíčně s Marianem a mezi nimi telefon nebo WhatsApp."
+          "leader": "Pro CTO a heads of engineering. 2 sezení měsíčně s Marianem, mezi nimi telefon nebo WhatsApp."
         },
         "url": "https://www.marian.coach/pricing/",
         "url_cs": "https://www.marian.coach/cs/cenik/",
@@ -3972,6 +4132,16 @@
         "id": "circle",
         "name": "12 Angry Men",
         "name_cs": "12 Angry Men",
+        "title": "Accelerator: from mid level to pro in 2 hours a week",
+        "title_cs": "Akcelerátor: z mid levelu mezi profíky za 2 hodiny týdně",
+        "tags": [
+          "12 weeks",
+          "Run #3"
+        ],
+        "tags_cs": [
+          "12 týdnů",
+          "3. běh"
+        ],
         "categories": [
           "circle"
         ],
@@ -3993,10 +4163,10 @@
           "new-role"
         ],
         "text": {
-          "leader": "A peer group of up to 12 people in your role, 12 weekly sessions."
+          "leader": "12 Angry Men, a peer group for CTOs, heads of engineering and engineering managers. 12 people, 12 weeks."
         },
         "text_cs": {
-          "leader": "Peer group až 12 lidí ve stejné roli, 12 týdenních setkání."
+          "leader": "12 Angry Men, peer group pro CTO, heads of engineering a engineering managery. 12 lidí, 12 týdnů."
         },
         "url": "https://www.engineeringleaders.io/peer-groups/",
         "url_cs": "https://www.engineeringleaders.io/peer-groups/",
@@ -4019,6 +4189,16 @@
         "id": "circle-talents",
         "name": "12 Angry Talents",
         "name_cs": "12 Angry Talents",
+        "title": "From mediocre to pro in 2 hours a week",
+        "title_cs": "Z průměru mezi profíky za 2 hodiny týdně",
+        "tags": [
+          "12 weeks",
+          "Run #3"
+        ],
+        "tags_cs": [
+          "12 týdnů",
+          "3. běh"
+        ],
         "categories": [
           "circle"
         ],
@@ -4039,10 +4219,10 @@
           "found"
         ],
         "text": {
-          "market-value": "Peer group for people who want a better role. 12 weekly sessions, 12 steps."
+          "market-value": "12 Angry Talents, a peer group for engineers and managers who want a better job. 12 people, 12 weeks, 12 steps."
         },
         "text_cs": {
-          "market-value": "Peer group pro lidi, kteří chtějí lepší roli. 12 týdenních setkání, 12 kroků."
+          "market-value": "12 Angry Talents, peer group pro inženýry a manažery, kteří chtějí lepší práci. 12 lidí, 12 týdnů, 12 kroků."
         },
         "url": "https://www.engineeringleaders.io/peer-groups/market-value/",
         "url_cs": "https://www.engineeringleaders.io/peer-groups/market-value/",
@@ -4057,6 +4237,16 @@
         "id": "builders",
         "name": "12 Angry Builders",
         "name_cs": "12 Angry Builders",
+        "title": "Accelerator: engineers who ship with AI",
+        "title_cs": "Akcelerátor: inženýři, kteří dodávají s AI",
+        "tags": [
+          "12 weeks",
+          "Run #3"
+        ],
+        "tags_cs": [
+          "12 týdnů",
+          "3. běh"
+        ],
         "categories": [
           "circle"
         ],
@@ -4077,10 +4267,10 @@
           "engineers"
         ],
         "text": {
-          "engineers": "Peer group for product builders who ship with AI and do not manage a team. 12 weekly sessions."
+          "engineers": "12 Angry Builders, a peer group for product builders who do not manage a team. 12 people, 12 weeks."
         },
         "text_cs": {
-          "engineers": "Peer group pro product buildery, kteří staví s AI a nevedou tým. 12 týdenních setkání."
+          "engineers": "12 Angry Builders, peer group pro product buildery, kteří nevedou tým. 12 lidí, 12 týdnů."
         },
         "url": "https://www.engineeringleaders.io/peer-groups/ai-product-builders/",
         "url_cs": "https://www.engineeringleaders.io/peer-groups/ai-product-builders/",
@@ -4095,6 +4285,16 @@
         "id": "speaker-programme",
         "name": "Speaker programme",
         "name_cs": "Speaker program",
+        "title": "Your engineer on the ELC stage",
+        "title_cs": "Váš inženýr na pódiu ELC",
+        "tags": [
+          "One talk",
+          "80 speakers so far"
+        ],
+        "tags_cs": [
+          "Jedna přednáška",
+          "Zatím 80 speakerů"
+        ],
         "categories": [
           "reach"
         ],
@@ -4117,11 +4317,11 @@
           "buyers"
         ],
         "text": {
-          "visible": "Your engineer on a meetup stage. With coaching up to €3,300.",
+          "visible": "Speaker programme: one talk at a meetup. With coaching up to €3,300.",
           "buyers": "Your engineer tells a real story on stage. No sales pitch."
         },
         "text_cs": {
-          "visible": "Váš inženýr na pódiu meetupu. S koučinkem až 3 300 €.",
+          "visible": "Speaker programme: jedna přednáška na meetupu. S koučinkem až 3 300 €.",
           "buyers": "Váš inženýr vypráví na pódiu skutečný příběh. Bez prodejní řeči."
         },
         "url": "https://www.engineeringleaders.io/reach/speaker-program/",
@@ -4132,6 +4332,14 @@
         "id": "ai-check",
         "name": "AI adoption check",
         "name_cs": "Kontrola zavedení AI",
+        "title": "Know where your AI adoption stands in one day",
+        "title_cs": "Za jeden den víte, jak jste na tom s AI",
+        "tags": [
+          "1 day"
+        ],
+        "tags_cs": [
+          "1 den"
+        ],
         "categories": [
           "fractional"
         ],
@@ -4152,10 +4360,10 @@
           "ai"
         ],
         "text": {
-          "ai": "One day on site and a written readout of where you stand."
+          "ai": "AI adoption check: one day on site and a written readout of your AI adoption level."
         },
         "text_cs": {
-          "ai": "Jeden den u vás a písemné vyhodnocení, kde jste."
+          "ai": "AI adoption check: jeden den u vás a písemné vyhodnocení úrovně vaší AI adopce."
         },
         "url": "https://www.engineeringleaders.io/ai-adoption/",
         "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/",
@@ -4165,6 +4373,16 @@
         "id": "advisory-day",
         "name": "Advisory day",
         "name_cs": "Den fractional CTO",
+        "title": "A CTO for a day",
+        "title_cs": "CTO na jeden den",
+        "tags": [
+          "1 day",
+          "35+ engagements"
+        ],
+        "tags_cs": [
+          "1 den",
+          "35+ spoluprací"
+        ],
         "categories": [
           "fractional"
         ],
@@ -4185,10 +4403,10 @@
           "ai"
         ],
         "text": {
-          "ai": "Fractional CTO on demand, booked day by day."
+          "ai": "Fractional CTO on demand, booked day by day, for one decision or one review."
         },
         "text_cs": {
-          "ai": "Fractional CTO podle potřeby, objednáte si jednotlivé dny."
+          "ai": "Fractional CTO na zavolání, den po dni, na jedno rozhodnutí nebo jednu revizi."
         },
         "url": "https://www.marian.coach/fractional-cto/",
         "url_cs": "https://www.marian.coach/cs/fractional-cto/",
@@ -4198,6 +4416,16 @@
         "id": "mentoring-quarter",
         "name": "Mentoring with Marian",
         "name_cs": "Mentoring s Marianem",
+        "title": "Reach your next level in 90 days",
+        "title_cs": "Na další úroveň za 90 dní",
+        "tags": [
+          "90 days",
+          "360+ leaders mentored"
+        ],
+        "tags_cs": [
+          "90 dní",
+          "360+ lídrů v mentoringu"
+        ],
         "categories": [
           "mentoring"
         ],
@@ -4221,11 +4449,11 @@
           "found"
         ],
         "text": {
-          "leader": "6 sessions in 90 days, AI Coach included.",
+          "leader": "Mentoring for leaders with one clear goal. 6 sessions with Marian, AI Coach included.",
           "market-value": "6 sessions with Marian on your next role and your pay."
         },
         "text_cs": {
-          "leader": "6 lekcí za 90 dní, AI Coach v ceně.",
+          "leader": "Mentoring pro lídry s jedním jasným cílem. 6 sezení s Marianem, AI Coach v ceně.",
           "market-value": "6 lekcí s Marianem o vaší další roli a vašem platu."
         },
         "url": "https://www.marian.coach/pricing/",
@@ -4241,6 +4469,14 @@
         "id": "sap-workshop",
         "name": "SAP AI workshop",
         "name_cs": "AI workshop pro SAP týmy",
+        "title": "Your ABAP team shipping with AI in one day",
+        "title_cs": "Váš ABAP tým dodává s AI za jeden den",
+        "tags": [
+          "1 day"
+        ],
+        "tags_cs": [
+          "1 den"
+        ],
         "categories": [
           "academy"
         ],
@@ -4261,10 +4497,10 @@
           "ai"
         ],
         "text": {
-          "ai": "Your ABAP team, up to 12 people, on your own code. Up to 50 people €3,900."
+          "ai": "SAP AI workshop for up to 12 people, on your own code. Up to 50 people €3,900."
         },
         "text_cs": {
-          "ai": "Váš ABAP tým, až 12 lidí, nad vlastním kódem. Až 50 lidí 3 900 €."
+          "ai": "SAP AI workshop až pro 12 lidí, nad vlastním kódem. Až 50 lidí 3 900 €."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-for-sap-teams",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-for-sap-teams",
@@ -4274,6 +4510,16 @@
         "id": "mentoring-team",
         "name": "Mentoring for 3 leaders",
         "name_cs": "Mentoring pro 3 lídry",
+        "title": "Move 3 leaders up a level in one quarter",
+        "title_cs": "Tři lídři o úroveň výš za jeden kvartál",
+        "tags": [
+          "90 days",
+          "3,600+ sessions"
+        ],
+        "tags_cs": [
+          "90 dní",
+          "3 600+ sezení"
+        ],
         "categories": [
           "mentoring"
         ],
@@ -4294,10 +4540,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Six sessions with Marian shared by three leaders, AI Coach for each. Also for 5 and 8 leaders."
+          "grow": "Six mentoring sessions with Marian shared by three leaders, with AI Coach. Also for 5 and 8 leaders."
         },
         "text_cs": {
-          "grow": "Šest lekcí s Marianem pro tři lídry dohromady, AI Coach pro každého. Také pro 5 a 8 lídrů."
+          "grow": "Šest mentoringových sezení s Marianem pro tři lídry, AI Coach k tomu. Také pro 5 a 8 lídrů."
         },
         "url": "https://www.marian.coach/for-companies/",
         "url_cs": "https://www.marian.coach/for-companies/",
@@ -4320,6 +4566,14 @@
         "id": "ai-workshops-you",
         "name": "Academy AI workshops",
         "name_cs": "AI workshopy Akademie",
+        "title": "Make AI do your real work in 6 workshops",
+        "title_cs": "Ať AI dělá vaši skutečnou práci: 6 workshopů",
+        "tags": [
+          "6 workshops"
+        ],
+        "tags_cs": [
+          "6 workshopů"
+        ],
         "categories": [
           "academy"
         ],
@@ -4340,10 +4594,10 @@
           "skill"
         ],
         "text": {
-          "leader": "6 live workshops on your own work. AI1 for engineers and managers, AI2 for executives, AI3 for AI experts."
+          "leader": "Academy AI workshops, live and on your own tasks: AI-Augmented for engineers, AI Managers for managers and executives, AI Masters for AI experts."
         },
         "text_cs": {
-          "leader": "6 živých workshopů nad vaší vlastní prací. AI1 pro inženýry a manažery, AI2 pro vedení, AI3 pro AI experty."
+          "leader": "AI workshopy a školení Akademie, naživo a na vašich úkolech: AI-Augmented pro inženýry, AI Managers pro manažery a vedení, AI Masters pro AI experty."
         },
         "url": "https://www.engineeringleaders.io/academy/",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/",
@@ -4358,6 +4612,16 @@
         "id": "circle-seats",
         "name": "12 Angry Men seats",
         "name_cs": "Místa v 12 Angry Men",
+        "title": "Accelerator seats for your managers",
+        "title_cs": "Místa v akcelerátoru pro vaše manažery",
+        "tags": [
+          "12 weeks",
+          "Run #3"
+        ],
+        "tags_cs": [
+          "12 týdnů",
+          "3. běh"
+        ],
         "categories": [
           "circle"
         ],
@@ -4378,10 +4642,10 @@
           "grow"
         ],
         "text": {
-          "grow": "A place in a peer group for each manager. 12 weekly sessions."
+          "grow": "12 Angry Men seats: a peer group for engineering managers and heads of engineering, with peers from other companies. 12 weeks, 2 hours a week."
         },
         "text_cs": {
-          "grow": "Místo v peer group pro každého manažera. 12 týdenních setkání."
+          "grow": "Místa v 12 Angry Men: peer group pro engineering managery a heads of engineering, s kolegy z jiných firem. 12 týdnů, 2 hodiny týdně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/starter/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/starter/",
@@ -4400,6 +4664,16 @@
         "id": "meetup-hosted",
         "name": "Meetup at your office",
         "name_cs": "Meetup u vás v kanceláři",
+        "title": "100+ engineers and leaders in your office",
+        "title_cs": "100+ inženýrů a lídrů u vás ve firmě",
+        "tags": [
+          "One night",
+          "40+ meetups held"
+        ],
+        "tags_cs": [
+          "Jeden večer",
+          "40+ meetupů za námi"
+        ],
         "categories": [
           "event",
           "reach"
@@ -4421,10 +4695,10 @@
           "visible"
         ],
         "text": {
-          "visible": "ELC runs the night, you host."
+          "visible": "Meetup at your office: one night. ELC runs it, you host."
         },
         "text_cs": {
-          "visible": "ELC vede večer, vy hostíte."
+          "visible": "Meetup u vás: jeden večer. ELC ho odřídí, vy hostíte."
         },
         "url": "https://www.engineeringleaders.io/reach/meetup/",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/meetup/",
@@ -4434,6 +4708,14 @@
         "id": "podcast",
         "name": "Podcast episode",
         "name_cs": "Epizoda podcastu",
+        "title": "Your leader on the ELC podcast",
+        "title_cs": "Váš lídr v podcastu ELC",
+        "tags": [
+          "One episode"
+        ],
+        "tags_cs": [
+          "Jedna epizoda"
+        ],
         "categories": [
           "reach"
         ],
@@ -4454,10 +4736,10 @@
           "visible"
         ],
         "text": {
-          "visible": "One ELC podcast episode with your leader, 3 clips and a newsletter feature."
+          "visible": "One podcast episode, 3 clips and a newsletter feature."
         },
         "text_cs": {
-          "visible": "Jedna epizoda ELC podcastu s vaším lídrem, 3 klipy a zmínka v newsletteru."
+          "visible": "Jedna epizoda podcastu, 3 klipy a místo v newsletteru."
         },
         "url": "https://www.engineeringleaders.io/reach/#podcast-episode",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#podcast-episode",
@@ -4467,6 +4749,16 @@
         "id": "launch-audit",
         "name": "Launch Audit",
         "name_cs": "Launch Audit",
+        "title": "Is your new city ready for a tech community?",
+        "title_cs": "Je vaše nové město připravené na tech komunitu?",
+        "tags": [
+          "One-off",
+          "4 cities so far"
+        ],
+        "tags_cs": [
+          "Jednorázově",
+          "Zatím 4 města"
+        ],
         "categories": [
           "event"
         ],
@@ -4487,10 +4779,10 @@
           "new-city"
         ],
         "text": {
-          "new-city": "You learn if the city is ready and get a 90-day plan."
+          "new-city": "Launch Audit: a readiness check and a 90-day plan."
         },
         "text_cs": {
-          "new-city": "Zjistíte, jestli je město připravené, a dostanete plán na 90 dní."
+          "new-city": "Launch Audit: kontrola připravenosti a plán na 90 dní."
         },
         "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
@@ -4500,6 +4792,14 @@
         "id": "ai-workshops",
         "name": "Academy AI workshops",
         "name_cs": "AI workshopy Akademie",
+        "title": "Senior engineers who make AI do the work",
+        "title_cs": "Senior inženýři, za které pracuje AI",
+        "tags": [
+          "6 workshops"
+        ],
+        "tags_cs": [
+          "6 workshopů"
+        ],
         "categories": [
           "academy"
         ],
@@ -4520,10 +4820,10 @@
           "engineers"
         ],
         "text": {
-          "engineers": "Make AI Do What You Need: 6 live workshops for senior and staff engineers. The next seats cost less."
+          "engineers": "AI-Augmented, the Academy AI workshops: 6 live workshops for senior and staff engineers. The next seats cost less."
         },
         "text_cs": {
-          "engineers": "Aby AI dělala to, co potřebujete: 6 živých workshopů pro seniorní a staff inženýry. Další místa jsou levnější."
+          "engineers": "AI-Augmented, AI školení Akademie: 6 živých workshopů pro senior a staff inženýry. Další místa stojí méně."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-augmented",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-augmented",
@@ -4533,6 +4833,14 @@
         "id": "ai-masters",
         "name": "AI Masters",
         "name_cs": "AI Masters",
+        "title": "Your AI experts among their peers",
+        "title_cs": "Vaši AI experti mezi sobě rovnými",
+        "tags": [
+          "6 sessions + 1 day"
+        ],
+        "tags_cs": [
+          "6 setkání + 1 den"
+        ],
         "categories": [
           "circle",
           "academy"
@@ -4554,10 +4862,10 @@
           "engineers"
         ],
         "text": {
-          "engineers": "Expert circle for AI staff engineers and Heads of AI. 6 online sessions and a day in Prague, by application."
+          "engineers": "AI Masters, for AI staff engineers and Heads of AI. 6 online sessions and a day in Prague, by application."
         },
         "text_cs": {
-          "engineers": "Expertní kruh pro AI staff inženýry a Heads of AI. 6 online setkání a den v Praze, na přihlášku."
+          "engineers": "AI Masters, pro AI staff inženýry a Heads of AI. 6 online setkání a den v Praze, na přihlášku."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-masters",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-masters",
@@ -4567,6 +4875,14 @@
         "id": "ai-managers",
         "name": "Academy AI Managers",
         "name_cs": "AI Managers v Akademii",
+        "title": "Managers who automate their own work",
+        "title_cs": "Manažeři, kteří si automatizují vlastní práci",
+        "tags": [
+          "6 sessions"
+        ],
+        "tags_cs": [
+          "6 setkání"
+        ],
         "categories": [
           "academy"
         ],
@@ -4587,10 +4903,10 @@
           "ai"
         ],
         "text": {
-          "ai": "6 hands-on sessions for executives and managers who automate work across the company. The next seats cost less."
+          "ai": "Academy AI Managers: 6 hands-on sessions for executives and managers. The next seats cost less."
         },
         "text_cs": {
-          "ai": "6 praktických setkání pro vedení a manažery, kteří automatizují práci v celé firmě. Další místa jsou levnější."
+          "ai": "Academy AI Managers: 6 praktických setkání pro vedení a manažery. Další místa stojí méně."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-managers",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-managers",
@@ -4600,6 +4916,14 @@
         "id": "mentor-in-residence",
         "name": "Mentor in Residence",
         "name_cs": "Mentor in Residence",
+        "title": "A mentor in your office one day a week",
+        "title_cs": "Mentor u vás ve firmě jeden den v týdnu",
+        "tags": [
+          "One day a week"
+        ],
+        "tags_cs": [
+          "Jeden den v týdnu"
+        ],
         "categories": [
           "mentoring",
           "fractional"
@@ -4621,10 +4945,10 @@
           "grow"
         ],
         "text": {
-          "grow": "A mentor in your company for your whole bench. The first 8 weeks are free."
+          "grow": "Mentor in Residence for your whole bench of leaders. The first 8 weeks are free."
         },
         "text_cs": {
-          "grow": "Mentor přímo ve vaší firmě pro celý tým lídrů. Prvních 8 týdnů zdarma."
+          "grow": "Mentor in Residence pro celý váš tým lídrů. Prvních 8 týdnů zdarma."
         },
         "url": "https://www.marian.coach/mentor-in-residence/",
         "url_cs": "https://www.marian.coach/cs/mentor-in-residence/",
@@ -4634,6 +4958,14 @@
         "id": "talent-dinner",
         "name": "Talent Dinner",
         "name_cs": "Talent Dinner",
+        "title": "Dinner with candidates for your senior roles",
+        "title_cs": "Večeře s kandidáty na vaše senior role",
+        "tags": [
+          "One evening"
+        ],
+        "tags_cs": [
+          "Jeden večer"
+        ],
         "categories": [
           "hiring",
           "event"
@@ -4655,10 +4987,10 @@
           "hire"
         ],
         "text": {
-          "hire": "One dinner with candidates for your senior roles."
+          "hire": "Talent Dinner: one evening, one table of people you want to hire."
         },
         "text_cs": {
-          "hire": "Jedna večeře s kandidáty na vaše seniorní role."
+          "hire": "Talent Dinner: jeden večer, jeden stůl lidí, které chcete najmout."
         },
         "url": "https://www.engineeringleaders.io/reach/#dinner",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#dinner",
@@ -4668,6 +5000,14 @@
         "id": "dinner",
         "name": "Decision-maker dinner",
         "name_cs": "Večeře s lidmi, kteří rozhodují",
+        "title": "10 decision-makers at your table",
+        "title_cs": "10 lidí, kteří rozhodují, u vašeho stolu",
+        "tags": [
+          "One evening"
+        ],
+        "tags_cs": [
+          "Jeden večer"
+        ],
         "categories": [
           "event",
           "reach"
@@ -4689,10 +5029,10 @@
           "buyers"
         ],
         "text": {
-          "buyers": "10 decision-makers from your category at one table."
+          "buyers": "Decision-maker dinner: one evening with buyers from your category."
         },
         "text_cs": {
-          "buyers": "10 lidí, kteří rozhodují ve vaší kategorii, u jednoho stolu."
+          "buyers": "Decision-maker dinner: jeden večer s kupujícími z vašeho oboru."
         },
         "url": "https://www.engineeringleaders.io/reach/#dinner",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#dinner",
@@ -4702,6 +5042,14 @@
         "id": "survey",
         "name": "Community survey",
         "name_cs": "Průzkum v komunitě",
+        "title": "Ask 4,000+ members your questions",
+        "title_cs": "Zeptejte se 4 000+ členů",
+        "tags": [
+          "One survey"
+        ],
+        "tags_cs": [
+          "Jeden průzkum"
+        ],
         "categories": [
           "reach"
         ],
@@ -4722,10 +5070,10 @@
           "buyers"
         ],
         "text": {
-          "buyers": "Your questions, asked across ELC members. You get the results and a short readout."
+          "buyers": "Community survey: your questions across ELC members, with the results and a short readout."
         },
         "text_cs": {
-          "buyers": "Vaše otázky položené členům ELC. Dostanete výsledky a krátké shrnutí."
+          "buyers": "Průzkum v komunitě: vaše otázky napříč členy ELC, s výsledky a krátkým shrnutím."
         },
         "url": "https://www.engineeringleaders.io/reach/#survey",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#survey",
@@ -4735,6 +5083,14 @@
         "id": "inhouse-workshop",
         "name": "In-house workshop",
         "name_cs": "In-house workshop",
+        "title": "Your managers trained together in 2 days",
+        "title_cs": "Vaši manažeři proškolení společně za 2 dny",
+        "tags": [
+          "2 days"
+        ],
+        "tags_cs": [
+          "2 dny"
+        ],
         "categories": [
           "academy"
         ],
@@ -4757,11 +5113,11 @@
           "engineers"
         ],
         "text": {
-          "grow": "We come to your office and train your team only: one group, up to 12 people. Rated below 9 of 10, you do not pay.",
+          "grow": "In-house leadership workshop at your office, your team only, up to 12 people. Rated below 9 of 10, you do not pay.",
           "engineers": "We come to your office and train your team only: up to 12 engineers, on your own codebase."
         },
         "text_cs": {
-          "grow": "Přijedeme k vám a školíme jen váš tým: jedna skupina, až 12 lidí. Pod 9 z 10 neplatíte.",
+          "grow": "In-house leadership workshop u vás, jen váš tým, do 12 lidí. Při hodnocení pod 9 z 10 neplatíte.",
           "engineers": "Přijedeme k vám a školíme jen váš tým: až 12 inženýrů, nad vaším kódem."
         },
         "url": "https://www.engineeringleaders.io/for-companies/",
@@ -4772,6 +5128,14 @@
         "id": "newsletter",
         "name": "Dedicated newsletter",
         "name_cs": "Samostatný newsletter",
+        "title": "Your message to 3,000+ readers",
+        "title_cs": "Vaše zpráva pro 3 000+ čtenářů",
+        "tags": [
+          "One send"
+        ],
+        "tags_cs": [
+          "Jedno rozeslání"
+        ],
         "categories": [
           "reach"
         ],
@@ -4794,12 +5158,12 @@
           "buyers"
         ],
         "text": {
-          "visible": "One email to the whole list, only your message.",
-          "buyers": "One email to the whole list, only your message."
+          "visible": "Dedicated newsletter: one email to the whole list, only your message. 54% open rate.",
+          "buyers": "Dedicated newsletter: one email to the whole list, only your message. 54% open rate."
         },
         "text_cs": {
-          "visible": "Jeden e-mail na celý list, jen s vaším sdělením.",
-          "buyers": "Jeden e-mail na celý list, jen s vaším sdělením."
+          "visible": "Dedikovaný newsletter: jeden e-mail na celý seznam, jen vaše zpráva. Open rate 54%.",
+          "buyers": "Dedikovaný newsletter: jeden e-mail na celý seznam, jen vaše zpráva. Open rate 54%."
         },
         "url": "https://www.engineeringleaders.io/reach/#newsletter-dedicated",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#newsletter-dedicated",
@@ -4809,6 +5173,14 @@
         "id": "conference-pioneer",
         "name": "Pioneer partner",
         "name_cs": "Pioneer partner",
+        "title": "Your logo at ELC Conference 2027",
+        "title_cs": "Vaše logo na ELC Conference 2027",
+        "tags": [
+          "22 April 2027"
+        ],
+        "tags_cs": [
+          "22. dubna 2027"
+        ],
         "categories": [
           "event",
           "reach"
@@ -4830,10 +5202,10 @@
           "conference"
         ],
         "text": {
-          "conference": "2 tickets, a newsletter spotlight, your logo."
+          "conference": "Pioneer partner: 2 tickets, a newsletter spotlight, your logo."
         },
         "text_cs": {
-          "conference": "2 vstupenky, představení v newsletteru, vaše logo."
+          "conference": "Pioneer partner: 2 vstupenky, spotlight v newsletteru, vaše logo."
         },
         "url": "https://www.elc-conference.io/partner/",
         "url_cs": "https://www.elc-conference.io/partner/",
@@ -4843,6 +5215,14 @@
         "id": "speaker-preparation",
         "name": "Main-stage speaker preparation",
         "name_cs": "Příprava řečníka na hlavní pódium",
+        "title": "Your speaker ready for the main stage",
+        "title_cs": "Váš speaker připravený na hlavní pódium",
+        "tags": [
+          "One speaker"
+        ],
+        "tags_cs": [
+          "Jeden speaker"
+        ],
         "categories": [
           "reach",
           "mentoring"
@@ -4867,7 +5247,7 @@
           "conference": "Content sessions, a public speaking coach and dry runs. A place on stage is earned, it cannot be bought."
         },
         "text_cs": {
-          "conference": "Práce na obsahu, kouč veřejného vystupování a zkoušky nanečisto. Místo na pódiu se nedá koupit."
+          "conference": "Práce na obsahu, kouč na vystupování a zkoušky nanečisto. Místo na pódiu se získává, nedá se koupit."
         },
         "url": "https://www.engineeringleaders.io/reach/#conference-main-stage",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#conference-main-stage",
@@ -4877,6 +5257,14 @@
         "id": "hiring-quarter",
         "name": "Quarterly hiring with a meetup",
         "name_cs": "Čtvrtletní nábor s meetupem",
+        "title": "Fill senior roles in one quarter",
+        "title_cs": "Obsaďte senior role za jeden kvartál",
+        "tags": [
+          "90 days"
+        ],
+        "tags_cs": [
+          "90 dní"
+        ],
         "categories": [
           "hiring",
           "event"
@@ -4898,10 +5286,10 @@
           "hire"
         ],
         "text": {
-          "hire": "A meetup and introductions to senior people for your open roles, in one quarter."
+          "hire": "A meetup at your office and introductions to senior people for your open roles."
         },
         "text_cs": {
-          "hire": "Meetup a představení seniorních lidí na vaše otevřené role, v jednom čtvrtletí."
+          "hire": "Meetup u vás a představení senior lidí na vaše otevřené role."
         },
         "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
         "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
@@ -4911,6 +5299,16 @@
         "id": "fractional-cto",
         "name": "Fractional CTO",
         "name_cs": "Fractional CTO",
+        "title": "Fractional CTO: one day a week until the number moves",
+        "title_cs": "Fractional CTO: jeden den v týdnu, dokud se číslo nepohne",
+        "tags": [
+          "Quarterly",
+          "35+ engagements"
+        ],
+        "tags_cs": [
+          "Po kvartálech",
+          "35+ spoluprací"
+        ],
         "categories": [
           "fractional"
         ],
@@ -4931,10 +5329,10 @@
           "ai"
         ],
         "text": {
-          "ai": "Marian runs the plan with your leaders until the number moves. €1,000 a day."
+          "ai": "Marian runs the plan with your leaders, a quarter at a time. €1,000 a day."
         },
         "text_cs": {
-          "ai": "Marian vede plán s vašimi lídry, dokud se číslo nepohne. 1 000 € za den."
+          "ai": "Marian vede plán s vašimi lídry, kvartál po kvartálu. 1 000 € za den."
         },
         "url": "https://www.marian.coach/fractional-cto/",
         "url_cs": "https://www.marian.coach/cs/fractional-cto/",
@@ -4944,6 +5342,14 @@
         "id": "conference-navigator",
         "name": "Navigator partner",
         "name_cs": "Navigator partner",
+        "title": "Hire at ELC Conference 2027",
+        "title_cs": "Nabírejte na ELC Conference 2027",
+        "tags": [
+          "22 April 2027"
+        ],
+        "tags_cs": [
+          "22. dubna 2027"
+        ],
         "categories": [
           "event",
           "hiring"
@@ -4965,10 +5371,10 @@
           "conference"
         ],
         "text": {
-          "conference": "The conference partnership for hiring."
+          "conference": "Navigator partner: the conference partnership for hiring."
         },
         "text_cs": {
-          "conference": "Partnerství na konferenci pro nábor."
+          "conference": "Navigator partner: konferenční partnerství pro nábor."
         },
         "url": "https://www.elc-conference.io/partner/",
         "url_cs": "https://www.elc-conference.io/partner/",
@@ -4978,6 +5384,16 @@
         "id": "talent-reach",
         "name": "Full-year Talent reach",
         "name_cs": "Full-year Talent reach",
+        "title": "A year of senior hires",
+        "title_cs": "Rok senior náborů",
+        "tags": [
+          "12 months",
+          "2.7 hires a month"
+        ],
+        "tags_cs": [
+          "12 měsíců",
+          "2,7 nástupu měsíčně"
+        ],
         "categories": [
           "hiring",
           "subscription"
@@ -4999,10 +5415,10 @@
           "hire"
         ],
         "text": {
-          "hire": "A hosted meetup, introductions each month and a newsletter for your roles."
+          "hire": "Full-year Talent reach: a hosted meetup, introductions each month and a newsletter for your roles."
         },
         "text_cs": {
-          "hire": "Meetup u vás, představení každý měsíc a newsletter pro vaše role."
+          "hire": "Celoroční Talent reach: meetup u vás, měsíční představení kandidátů a newsletter pro vaše role."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/hiring/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/hiring/",
@@ -5012,7 +5428,16 @@
         "id": "visibility",
         "name": "Visibility",
         "name_cs": "Visibility",
+        "title": "Known as an employer among engineers within a year",
+        "title_cs": "Do roka vás inženýři znají jako zaměstnavatele",
+        "tags": [
+          "12 months"
+        ],
+        "tags_cs": [
+          "12 měsíců"
+        ],
         "categories": [
+          "partnership",
           "reach",
           "subscription"
         ],
@@ -5033,10 +5458,10 @@
           "visible"
         ],
         "text": {
-          "visible": "2 meetups with your speakers, 4 conference tickets, brand pack."
+          "visible": "Visibility, the employer branding package: 2 meetups with your speakers, 4 conference tickets, brand pack."
         },
         "text_cs": {
-          "visible": "2 meetupy s vašimi řečníky, 4 vstupenky na konferenci, brand pack."
+          "visible": "Visibility, balíček pro employer branding: 2 meetupy s vašimi speakery, 4 vstupenky na konferenci, brand pack."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/visibility/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/visibility/",
@@ -5046,10 +5471,19 @@
         "id": "education",
         "name": "Education partnership",
         "name_cs": "Education partnership",
+        "title": "A full year of growth for 3 leaders",
+        "title_cs": "Celý rok růstu pro 3 lídry",
+        "tags": [
+          "12 months"
+        ],
+        "tags_cs": [
+          "12 měsíců"
+        ],
         "categories": [
-          "subscription",
+          "partnership",
           "mentoring",
-          "academy"
+          "academy",
+          "subscription"
         ],
         "tier": "high",
         "pays_eur": 15000,
@@ -5068,10 +5502,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Mentors, Academy seats and peer group seats for three leaders. One more leader €5,000."
+          "grow": "Education partnership: mentoring, Academy training seats and peer group seats in one package. One more leader €5,000."
         },
         "text_cs": {
-          "grow": "Mentoři, místa v Akademii a v peer groups pro tři lídry. Další lídr 5 000 €."
+          "grow": "Education partnership: mentoring, místa na školeních Akademie a v peer groups v jednom balíčku. Další lídr 5 000 €."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/education/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/education/",
@@ -5081,7 +5515,16 @@
         "id": "product",
         "name": "Product",
         "name_cs": "Product",
+        "title": "Your product in front of buyers for a year",
+        "title_cs": "Váš produkt rok před lidmi, kteří rozhodují",
+        "tags": [
+          "12 months"
+        ],
+        "tags_cs": [
+          "12 měsíců"
+        ],
         "categories": [
+          "partnership",
           "reach",
           "subscription"
         ],
@@ -5102,10 +5545,10 @@
           "buyers"
         ],
         "text": {
-          "buyers": "Dinner, meetup and speaker slots. Category exclusivity +€12,000."
+          "buyers": "Product: dinner, meetup and speaker slots. Category exclusivity +€12,000."
         },
         "text_cs": {
-          "buyers": "Večeře, meetup a místa pro řečníky. Exkluzivita kategorie +12 000 €."
+          "buyers": "Product: večeře, meetup a místa pro speakery. Exkluzivita kategorie +12 000 €."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/product/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/product/",
@@ -5115,6 +5558,14 @@
         "id": "conference-luminary",
         "name": "Luminary partner",
         "name_cs": "Luminary partner",
+        "title": "Partner of the day at ELC Conference 2027",
+        "title_cs": "Partner dne na ELC Conference 2027",
+        "tags": [
+          "22 April 2027"
+        ],
+        "tags_cs": [
+          "22. dubna 2027"
+        ],
         "categories": [
           "event",
           "reach"
@@ -5136,10 +5587,10 @@
           "conference"
         ],
         "text": {
-          "conference": "The partner of the day: 10 tickets, the speakers' dinner and the afterparty in your name."
+          "conference": "Luminary partner: 10 tickets, the speakers' dinner and the afterparty in your name."
         },
         "text_cs": {
-          "conference": "Partner dne: 10 vstupenek, večeře řečníků a afterparty pod vaším jménem."
+          "conference": "Luminary partner: 10 vstupenek, večeře speakerů a afterparty pod vaším jménem."
         },
         "url": "https://www.elc-conference.io/partner/",
         "url_cs": "https://www.elc-conference.io/partner/",
@@ -5149,6 +5600,14 @@
         "id": "ai-adoption",
         "name": "AI adoption engagement",
         "name_cs": "Zavedení AI s námi",
+        "title": "AI adoption moving, with a KPI for each month",
+        "title_cs": "AI adopce v pohybu, s měsíčním KPI",
+        "tags": [
+          "Quarterly"
+        ],
+        "tags_cs": [
+          "Po kvartálech"
+        ],
         "categories": [
           "fractional"
         ],
@@ -5169,10 +5628,10 @@
           "ai"
         ],
         "text": {
-          "ai": "An engineer on site with your teams, with a KPI for each month."
+          "ai": "AI adoption engagement: an engineer on site with your teams for a quarter."
         },
         "text_cs": {
-          "ai": "Inženýr přímo u vašich týmů, s KPI na každý měsíc."
+          "ai": "AI adoption engagement: inženýr u vás s vašimi týmy na jeden kvartál."
         },
         "url": "https://www.engineeringleaders.io/ai-adoption/",
         "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/",
@@ -5182,6 +5641,16 @@
         "id": "community-launch",
         "name": "Community Launch",
         "name_cs": "Community Launch",
+        "title": "Three meetups under your name in a new city",
+        "title_cs": "Tři meetupy pod vaším jménem v novém městě",
+        "tags": [
+          "One-off",
+          "4 cities so far"
+        ],
+        "tags_cs": [
+          "Jednorázově",
+          "Zatím 4 města"
+        ],
         "categories": [
           "event"
         ],
@@ -5202,10 +5671,10 @@
           "new-city"
         ],
         "text": {
-          "new-city": "The audit and three meetups under your name, then a hand-over."
+          "new-city": "Community Launch: the audit, three meetups, then a hand-over."
         },
         "text_cs": {
-          "new-city": "Audit a tři meetupy pod vaším jménem, potom předání."
+          "new-city": "Community Launch: audit, tři meetupy a předání."
         },
         "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
@@ -5215,6 +5684,16 @@
         "id": "ai-workshops-team",
         "name": "AI workshops for a team of 12",
         "name_cs": "AI workshopy pro tým 12 lidí",
+        "title": "A whole team fluent in AI in 6 workshops",
+        "title_cs": "Celý tým zběhlý v AI za 6 workshopů",
+        "tags": [
+          "6 workshops",
+          "Your team only"
+        ],
+        "tags_cs": [
+          "6 workshopů",
+          "Jen váš tým"
+        ],
         "categories": [
           "academy"
         ],
@@ -5235,10 +5714,10 @@
           "engineers"
         ],
         "text": {
-          "engineers": "The 6 Academy AI workshops with the whole cohort from your company. 64,000 CZK a person."
+          "engineers": "AI-Augmented for 12 people from your company: the 6 Academy AI workshops. 64,000 CZK a person."
         },
         "text_cs": {
-          "engineers": "6 AI workshopů Akademie, celá skupina z vaší firmy. 64 000 Kč na osobu."
+          "engineers": "AI-Augmented pro 12 lidí z vaší firmy: 6 AI workshopů Akademie. 64 000 Kč na osobu."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-augmented",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-augmented",
@@ -5248,6 +5727,14 @@
         "id": "executive-ai",
         "name": "Academy Executive AI",
         "name_cs": "Executive AI v Akademii",
+        "title": "One executive, one AI pilot, 12 weeks",
+        "title_cs": "Jeden člen vedení, jeden AI pilot, 12 týdnů",
+        "tags": [
+          "12 weeks"
+        ],
+        "tags_cs": [
+          "12 týdnů"
+        ],
         "categories": [
           "academy",
           "mentoring"
@@ -5269,10 +5756,10 @@
           "ai"
         ],
         "text": {
-          "ai": "12 weeks in person with Marian. One executive builds an AI pilot of their own."
+          "ai": "Academy Executive AI: 12 weeks in person with Marian. The executive builds the pilot."
         },
         "text_cs": {
-          "ai": "12 týdnů osobně s Marianem. Jeden člen vedení postaví vlastní AI pilot."
+          "ai": "Academy Executive AI: 12 týdnů osobně s Marianem. Pilot si postaví sám člen vedení."
         },
         "url": "https://www.engineeringleaders.io/academy/executive-ai",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/executive-ai",
@@ -5282,6 +5769,16 @@
         "id": "launch-run",
         "name": "Launch + Run",
         "name_cs": "Launch + Run",
+        "title": "A tech community in your city, run for a year",
+        "title_cs": "Tech komunita ve vašem městě, rok ji vedeme my",
+        "tags": [
+          "12 months",
+          "4 cities so far"
+        ],
+        "tags_cs": [
+          "12 měsíců",
+          "Zatím 4 města"
+        ],
         "categories": [
           "event",
           "subscription"
@@ -5303,10 +5800,10 @@
           "new-city"
         ],
         "text": {
-          "new-city": "Six meetups in one year, a quarterly report and the city kept for you."
+          "new-city": "Launch + Run: six meetups in one year, a quarterly report and the city kept for you."
         },
         "text_cs": {
-          "new-city": "Šest meetupů za rok, čtvrtletní report a město vyhrazené pro vás."
+          "new-city": "Launch + Run: šest meetupů za rok, kvartální report a město držené pro vás."
         },
         "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",

@@ -6,7 +6,7 @@
  * 3-seat offer and was told they had budget left over. Silent in both directions.
  *
  * Since 2026-10-25 both seat packages are flat: 12 Angry Men seats (id `starter`) €990 a seat from 3,
- * Member Plus (`team-seats`) €240 a person, no minimum, entry count 5. One open-ended band each, no volume break.
+ * Member Badge (`team-seats`) €240 a person, no minimum, entry count 5. One open-ended band each, no volume break.
  */
 import { describe, expect, it } from "vitest";
 import { bandFor, isSeatPriced, priceSeats, seatSpecFor } from "../src/core/seats";

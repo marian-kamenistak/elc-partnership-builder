@@ -300,7 +300,7 @@
             ]
           },
           "seats": {
-            "description": "Seat-priced packages only (Member Plus `team-seats`, 12 Angry Men seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Member Plus 5 people, no minimum; 12 Angry Men seats 3, the minimum).",
+            "description": "Seat-priced packages only (Member Badge `team-seats`, 12 Angry Men seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Member Badge 5 people, no minimum; 12 Angry Men seats 3, the minimum).",
             "anyOf": [
               {
                 "type": "number"

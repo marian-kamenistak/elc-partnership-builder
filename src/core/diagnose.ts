@@ -121,16 +121,16 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(our|my|new|first-time|junior|engineering) (engineering )?(managers?|team leads?|leads|leaders)\b/, /\b(leadership|management) (skills?|development|training|programme?)\b/, /\b(train|upskill|develop|coach|mentor)(ing)? (our|my|the|new|\d+) /, /\b\d+ (new )?(engineering )?(managers|team leads|leads)\b/, /\b(attrition|retention|turnover)\b|\bkeep leaving\b|\b(people|engineers|leaders) (are leaving|leave|quit)\b/, /\bpromoted\b.*\b(manager|lead)/, /\bl&d\b|learning budget/, /manaže(ř|r)i|rozvoj/],
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
-			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education partnership covers three leaders." },
-			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, a peer group will not work now. Start with the free membership or Member Plus." },
-			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: an Academy course, ${SITE}/academy/. Nobody to compare notes with: seats or a peer group. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
+			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from the accelerator, a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education partnership covers three leaders." },
+			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, the accelerator will not work now. Start with the free membership or Member Badge." },
+			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: a Leadership Academy workshop, ${SITE}/academy/. Nobody to compare notes with: meetup seats or the accelerator. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
 		],
 		wrong_tool: "The managers work far from Prague, Brno, Bratislava and Kraków and cannot travel: most of the value is in the room.",
 		steps: [
 			presetStep("free", "Your managers use the meetups, newsletter, Slack and talks this month, with no invoice.", "free"),
 			seatStep("team-seats", "Each person you name has a prepaid seat at the monthly meetups in their city, where approval is hard to get. One payment for the yearly budget.", "for 12 months"),
 			seatStep("starter", "Each manager works through real cases with up to 12 peers in the same role.", "for one run"),
-			presetStep("education", "Three leaders get a mentor, Academy seats and peer group seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
+			presetStep("education", "Three leaders get a mentor, Academy seats and accelerator seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
 		start: (c) => (c.people === undefined ? 0 : c.people >= 5 ? 1 : c.people >= 3 ? 2 : 0),
 	},
@@ -141,14 +141,14 @@ export const PROBLEMS: Problem[] = [
 		says: "Our engineers need to become product builders.",
 		match: [/\b(product|ai) builders?\b/, /\b(engineers|developers)\b.{0,40}\b(ship|build|work)(ing)? .{0,12}\b(ai|agents?)\b/, /\b(train|upskill|grow|develop|teach|reskill)(ing)?\b.{0,30}\b(engineers|developers|programmers)\b/, /\b(engineers|developers)\b.{0,30}\b(need|have|want|should|must) to (grow|learn|become|own|think)\b/, /\b(workshops?|training|courses?)\b.{0,20}\bfor (our |my |the |\d+ )?(senior |staff )?(engineers|developers)\b/, /(rozvíjet|školení|vyškolit|workshop).{0,30}(inženýr|vývojář)/],
 		ask: [
-			{ q: "Do these engineers manage people?", then: "No: 12 Angry Builders is for them. Yes: that is the managers' problem, use a manager peer group." },
+			{ q: "Do these engineers manage people?", then: "No: 12 Angry Builders is for them. Yes: that is the managers' problem, use the accelerator for managers." },
 			{ q: "What should they do in six months that they do not do today?", then: "Ship real work with AI: the AI workshops. Own the product decision: the masterclass Ship Outcomes, Not Features at the Academy. Compare notes with builders outside your company: 12 Angry Builders." },
 			{ q: "One or two people, or a whole team?", then: "One or two: seats. From about five: the in-house workshop costs less per person." },
 			{ q: "Do they follow a discussion in Czech?", then: "12 Angry Builders and the AI workshops run in Czech. If not, start with an in-house workshop and agree the language on a call." },
 		],
 		wrong_tool: "Your engineers have the skills and the process stops them from using them: that is AI adoption or a management problem, a course does not fix it.",
 		steps: [
-			seatStep("starter", "Each engineer gets a place in 12 Angry Builders, the peer group for product builders who ship with AI and do not manage a team.", "for one run"),
+			seatStep("starter", "Each engineer gets a place in 12 Angry Builders, the accelerator for product builders who ship with AI and do not manage a team.", "for one run"),
 			{ ...linkStep("academy-ai", "Academy AI workshops", "Six live workshops for senior and staff engineers on their own work.", "/academy/ai-augmented", 0, ""), price: "CZK 97,000 for the first seat, the next seats cost less", fits: (c) => (c.people ?? 1) <= 12 },
 			{
 				...linkStep("inhouse-workshop", "In-house workshop", "Two days at your office for up to 12 engineers, built on your codebase.", "/for-companies/#engineers", INHOUSE_WORKSHOP, "for 2 days"),
@@ -223,7 +223,7 @@ export const PROBLEMS: Problem[] = [
 			{ q: "Who owns AI in engineering by name?", then: "Nobody: the first engagement step names an owner and sets a quarterly review." },
 			{ q: "What does the CFO ask about AI?", then: "That question becomes the KPI you agree at the start." },
 		],
-		wrong_tool: `You want training for individual people: that is an Academy course, ${SITE}/academy/.`,
+		wrong_tool: `You want training for individual people: that is a Leadership Academy workshop, ${SITE}/academy/.`,
 		steps: [
 			linkStep("ai-check", "AI adoption check", "One day on site and a written readout of your level and the next move.", "/ai-adoption/", OWN_PAGE_PRICE.aiCheck, "once", "credited in full against an engagement signed within 90 days"),
 			linkStep("ai-engagement", "AI adoption engagement", "An engineer works on site with your teams, one level at a time, with a KPI for each month.", "/ai-adoption/", OWN_PAGE_PRICE.aiQuarter, "a quarter", "published price for Level 3 to 4; lower levels are priced on a call"),
@@ -274,12 +274,12 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(peers?|network(ing)?|community|meet (other|people)|like-minded)\b/, /\b(learn|advice|hear) from\b/, /\b(alone|lonely|isolated|nobody to talk to)\b/, /komunit|poznat/],
 		ask: [
 			{ q: "Can you get to Prague, Brno, Bratislava or Kraków in the evening?", then: "Yes: the meetups are the core. No: the newsletter, Slack and recorded talks still work." },
-			{ q: "Have you missed a meetup because it was full?", then: "Then a prepaid seat with Member Plus is worth it. If not, stay free." },
+			{ q: "Have you missed a meetup because it was full?", then: "Then a prepaid seat with Member Badge is worth it. If not, stay free." },
 		],
 		wrong_tool: "You need an answer to one private case this week: that is mentoring.",
 		steps: [
 			linkStep("join-free", "Free membership", "Meetups, the Leaders' Brief, Slack and talks.", "/join/", 0, "free"),
-			linkStep("member-plus", "Member Plus", "A prepaid seat at the monthly meetups in your city, plus the knowledge base, newsletters, events and learning channels.", "/members/#plus", memberPrice("member-plus"), "a month", "cancel any month; a company prepays 12 months"),
+			linkStep("member-plus", "Member Badge", "Our meetups are free and full. With a Member Badge your seat has priority and you hear about each meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and learning channels.", "/members/#plus", memberPrice("member-plus"), "a month", "cancel any month; a company prepays 12 months"),
 		],
 	},
 	{
@@ -289,13 +289,13 @@ export const PROBLEMS: Problem[] = [
 		says: "I am new in the role and need people at my level.",
 		match: [/\b(new|first[- ]time|just (became|got promoted|promoted|started)|recently promoted)\b.*\b(role|manager|lead|director|vp|cto|head)\b/, /\bfirst 90 days\b/, /\bimposter\b/, /nov(ý|á) (v roli|manažer)/],
 		ask: [
-			{ q: "What is harder now: one concrete case, or the role as a whole?", then: "One case: a mentoring session. The role as a whole: a peer group." },
+			{ q: "What is harder now: one concrete case, or the role as a whole?", then: "One case: a mentoring session. The role as a whole: the accelerator, a peer group in your role." },
 			{ q: "Can you give two hours a week for 12 weeks?", then: "If not, choose mentoring." },
 		],
 		wrong_tool: "You want a certificate: neither option gives one.",
 		together: true,
 		steps: [
-			linkStep("circle-seat", "12 Angry Men peer group", "Up to 12 people in your role, 12 weekly sessions of two hours.", "/peer-groups/", memberPrice("circle-seat"), "a run"),
+			linkStep("circle-seat", "12 Angry Men accelerator", "Up to 12 people in your role, 12 weekly sessions of two hours.", "/peer-groups/", memberPrice("circle-seat"), "a run"),
 			mentoring("A mentor who has done your job before, for the cases you cannot bring to a group."),
 		],
 	},
@@ -306,14 +306,14 @@ export const PROBLEMS: Problem[] = [
 		says: "I need one skill, soon.",
 		match: [/\b(learn|improve|get better at|skill|course|training|workshop|masterclass)\b/, /\b(feedback|delegat\w+|(difficult|hard|tough) conversations?|public speaking|negotiat\w+)\b/, /dovednost|kurz/],
 		ask: [
-			{ q: "Which skill, and when do you need it?", then: "This week: the free AI Toolkit or one mentoring session. Next month: an Academy course." },
+			{ q: "Which skill, and when do you need it?", then: "This week: the free AI Toolkit or one mentoring session. Next month: a Leadership Academy workshop." },
 			{ q: "Who pays, you or your company?", then: "Your company: the course page has what your manager needs to approve it." },
 		],
 		wrong_tool: "The skill is a programming language or a cloud certificate: ELC teaches leadership and AI in engineering.",
 		together: true,
 		steps: [
 			linkStep("toolkit", "AI Toolkit", "Free tools and benchmarks you can use today.", "/toolkit/", 0, "free"),
-			{ ...linkStep("academy", "Academy course", "One-day masterclasses and two-day courses.", "/academy/", 0, "a seat"), price: "from CZK 12,900 a seat" },
+			{ ...linkStep("academy", "Leadership Academy workshop", "One leadership skill in one or two days.", "/academy/", 0, "a seat"), price: "from CZK 12,900 a seat" },
 		],
 	},
 	{
@@ -340,14 +340,14 @@ export const PROBLEMS: Problem[] = [
 		says: "Recruiters do not find me.",
 		match: [/\b(find|looking for|need|want|get|change) (a |my )?(new |better |next )?(job|role|position)\b/, /\brecruiters?\b/, /\b(laid off|job search|job hunt|cv|resume|linkedin profile|my profile)\b/, /hledám práci|práci/],
 		ask: [
-			{ q: "Do recruiters not write, or do interviews not lead to an offer?", then: "They do not write: check the profile first. Interviews fail: the peer group or a mentor helps more." },
+			{ q: "Do recruiters not write, or do interviews not lead to an offer?", then: "They do not write: check the profile first. Interviews fail: the accelerator or a mentor helps more." },
 			{ q: "When do you need the new role?", then: "Within weeks: start with the report today and the fixes this week." },
 		],
 		wrong_tool: "You want a guaranteed job: nobody here can give you that.",
 		together: true,
 		steps: [
 			linkStep("profile-strength", "Profile Strength", "How recruiters and AI screening read your profile, with a fix list.", "/engineering-profile-strength/", OWN_PAGE_PRICE.profileReport, "a report"),
-			linkStep("candidates", "12 Angry Talents", "A peer group for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
+			linkStep("candidates", "12 Angry Talents", "The accelerator for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
 		],
 	},
 	{

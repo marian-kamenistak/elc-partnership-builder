@@ -20,7 +20,7 @@ const PARTNERS_QUEUE_SLUG = "elc_partners_queue";
 const PARTNERS_QUEUE_URL = "https://app.attio.com/elc/list/b4c5827b-95f8-4307-9921-5d28f6d8bedc";
 const BOOK_CALL = "https://www.engineeringleaders.io/partner-call";
 const TIER_FIT: Record<string, string> = {
-	"team-seats": "Member Plus",
+	"team-seats": "Member Badge",
 	starter: "12 Angry Men seats",
 	hiring: "Talent reach",
 	"hiring-meetup": "Hiring Meetup",

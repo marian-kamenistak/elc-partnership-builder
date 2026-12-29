@@ -34,10 +34,10 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 			? [
 					`Category exclusivity is first-come: one partner per category per year, 8 categories.`,
 					`ELC takes max ${meta.global_caps.partners_per_year} partners per year.`,
-					// 2026-10-25 (Marian): Member Plus replaced the vendor seat. It is for the buyer's own
+					// 2026-10-25 (Marian): Member Badge replaced the vendor seat. It is for the buyer's own
 					// staff; a vendor, recruiter or agency asking for seats is not sold them.
 					...(presetById("team-seats")
-						? [`Member Plus for a company is for its own named employees only: no vendors, recruiters or agencies. Marian AI Coach is a separate service, not part of Member Plus.`]
+						? [`Member Badge for a company is for its own named employees only: no vendors, recruiters or agencies. Marian AI Coach is a separate service, not part of Member Badge.`]
 						: []),
 				]
 			: []),
