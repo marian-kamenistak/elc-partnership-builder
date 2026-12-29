@@ -212,7 +212,7 @@ const CUSTOMIZE_PACKAGE_SHAPE = {
 	seats: z
 		.number()
 		.optional()
-		.describe("Seat-priced packages only (Member Badge `team-seats`, 12 Angry Men seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Member Badge 5 people, no minimum; 12 Angry Men seats 3, the minimum)."),
+		.describe("Seat-priced packages only (Priority Membership `team-seats`, 12 Angry Men seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Priority Membership 5 people, no minimum; 12 Angry Men seats 3, the minimum)."),
 };
 
 const BOOK_INTRO_CALL_SHAPE = {
@@ -472,7 +472,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 				// answer, and the silence let testers believe they had bought things they had not.
 				const resolvedIds = new Set([...standard, ...addons].map((i) => i.id));
 				const dropped = item_ids.filter((id) => !resolvedIds.has(id));
-				// Member Badge and 12 Angry Men seats are sold per seat, so the bundle total is only right at the minimum.
+				// Priority Membership and 12 Angry Men seats are sold per seat, so the bundle total is only right at the minimum.
 				// Quoting it to a buyer with eight leaders under-delivers by five people, and neither side
 				// finds out until kickoff (2026-08-20 persona finding). When a headcount is given, seats are
 				// the price; when it is not, say so rather than letting the bundle figure stand as a quote.

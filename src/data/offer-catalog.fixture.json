@@ -341,7 +341,7 @@
     {
       "id": "team-seats",
       "row": "start",
-      "name": "Member Badge",
+      "name": "Priority Membership",
       "question_band": "Prepay a meetup seat for each of your managers",
       "price": 1200,
       "interest": "talent",
@@ -2204,7 +2204,7 @@
         "cadence": "monthly"
       },
       "name": "A prepaid meetup seat for each person you name",
-      "value": "Prepaid for 12 months at the monthly ELC meetups in their city: Prague, Brno, Kraków or Bratislava. Getting approved is hard: 120+ people register for a meetup. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. ELC holds at most 50 seats at one meetup.",
+      "value": "Prepaid for 12 months at the monthly ELC meetups in their city: Prague, Brno, Kraków or Bratislava. Getting approved is hard: 120+ people register for a meetup. Plus the knowledge base, newsletters, events and Slack and MS Teams channels per role. ELC holds at most 50 seats at one meetup.",
       "category": "community-access",
       "interests": [
         "talent",
@@ -2944,8 +2944,8 @@
     {
       "id": "member-plus",
       "audience": "b2c",
-      "name": "Member Badge",
-      "value": "A priority, prepaid seat at the monthly ELC meetups in your city: Prague, Brno, Kraków or Bratislava. Our meetups are free, educational and full: 120+ people register for one. Badge holders hear about a meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and learning channels in Slack and MS Teams. Individuals pay by the month and cancel any month; companies prepay 12 months. ELC holds at most 50 seats at one meetup.",
+      "name": "Priority Membership",
+      "value": "A priority, prepaid seat at the monthly ELC meetups in your city: Prague, Brno, Kraków or Bratislava. Our meetups are free, educational and full: 120+ people register for one. Priority members hear about a meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and Slack and MS Teams channels per role. Individuals pay by the month and cancel any month; companies prepay 12 months. ELC holds at most 50 seats at one meetup.",
       "price": 20,
       "unit": "per_month",
       "price_12_months": 240,
@@ -3657,8 +3657,8 @@
       },
       {
         "id": "member-plus",
-        "name": "Member Badge",
-        "name_cs": "Member Badge",
+        "name": "Priority Membership",
+        "name_cs": "Priority Membership",
         "title": "Secure your seat at the full ELC meetups",
         "title_cs": "Zajistěte si místo na plných meetupech ELC",
         "tags": [
@@ -3689,10 +3689,10 @@
           "peers"
         ],
         "text": {
-          "leader": "Member Badge. Our meetups are free, educational and full: 120+ people register for each one. With the badge your seat has priority, and you hear about a meetup in the first wave, before registration opens to the public."
+          "leader": "Priority Membership. Our meetups are free, educational and full: 120+ people register for each one. You get a priority seat and the first wave of invitations, plus the knowledge base, newsletters and Slack channels for your role."
         },
         "text_cs": {
-          "leader": "Member Badge. Naše meetupy jsou zdarma, kvalitní a plné: na jeden se registruje 120+ lidí. S odznakem máte místo přednostně a o meetupu se dozvíte v první vlně, než se registrace otevře veřejně."
+          "leader": "Priority Membership. Naše meetupy jsou zdarma, kvalitní a plné: na jeden se registruje 120+ lidí. Máte přednostní místo a první vlnu pozvánek, k tomu knowledge base, newslettery a kanály ve Slacku pro vaši roli."
         },
         "url": "https://www.engineeringleaders.io/members/#plus",
         "url_cs": "https://www.engineeringleaders.io/cs/members/#plus",
@@ -3796,8 +3796,8 @@
       },
       {
         "id": "member-plus-company",
-        "name": "Member Badge",
-        "name_cs": "Member Badge",
+        "name": "Priority Membership",
+        "name_cs": "Priority Membership",
         "title": "Secure seats for your people at the full ELC meetups",
         "title_cs": "Zajistěte svým lidem místa na plných meetupech ELC",
         "tags": [
@@ -3828,10 +3828,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Member Badge for each person you name: a priority seat and the first wave of invitations. 120+ people register for one meetup. One payment a year."
+          "grow": "Priority Membership for each person you name: a priority seat, the first wave of invitations, the knowledge base and Slack channels per role. One payment a year."
         },
         "text_cs": {
-          "grow": "Member Badge pro lidi, které jmenujete: přednostní místo a první vlna pozvánek. Na jeden meetup se registruje 120+ lidí. Jedna platba ročně."
+          "grow": "Priority Membership pro lidi, které jmenujete: přednostní místo, první vlna pozvánek, knowledge base a kanály ve Slacku podle role. Jedna platba ročně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/team-seats/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/",

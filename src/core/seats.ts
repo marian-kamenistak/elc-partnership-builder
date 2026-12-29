@@ -12,7 +12,7 @@
  *
  * The band table was never the missing piece — `meta.per_seat.<preset>` has carried it all along.
  * Nothing read it. This module is the reader. Since 2026-10-25 both seat-priced packages are flat,
- * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Member Badge
+ * one open-ended band each: 12 Angry Men seats (id `starter`) €990 a seat, minimum 3; Priority Membership
  * (`team-seats`) €240 a person, no minimum, quotes start at `default_seats` (5). The band logic stays, so a volume break can come back
  * through the catalog alone.
  *

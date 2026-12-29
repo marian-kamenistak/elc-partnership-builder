@@ -122,7 +122,7 @@ export const PROBLEMS: Problem[] = [
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
 			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from the accelerator, a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education partnership covers three leaders." },
-			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, the accelerator will not work now. Start with the free membership or Member Badge." },
+			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, the accelerator will not work now. Start with the free membership or Priority Membership." },
 			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: a Leadership Academy workshop, ${SITE}/academy/. Nobody to compare notes with: meetup seats or the accelerator. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
 		],
 		wrong_tool: "The managers work far from Prague, Brno, Bratislava and Kraków and cannot travel: most of the value is in the room.",
@@ -274,12 +274,12 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(peers?|network(ing)?|community|meet (other|people)|like-minded)\b/, /\b(learn|advice|hear) from\b/, /\b(alone|lonely|isolated|nobody to talk to)\b/, /komunit|poznat/],
 		ask: [
 			{ q: "Can you get to Prague, Brno, Bratislava or Kraków in the evening?", then: "Yes: the meetups are the core. No: the newsletter, Slack and recorded talks still work." },
-			{ q: "Have you missed a meetup because it was full?", then: "Then a prepaid seat with Member Badge is worth it. If not, stay free." },
+			{ q: "Have you missed a meetup because it was full?", then: "Then a prepaid seat with Priority Membership is worth it. If not, stay free." },
 		],
 		wrong_tool: "You need an answer to one private case this week: that is mentoring.",
 		steps: [
 			linkStep("join-free", "Free membership", "Meetups, the Leaders' Brief, Slack and talks.", "/join/", 0, "free"),
-			linkStep("member-plus", "Member Badge", "Our meetups are free and full. With a Member Badge your seat has priority and you hear about each meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and learning channels.", "/members/#plus", memberPrice("member-plus"), "a month", "cancel any month; a company prepays 12 months"),
+			linkStep("member-plus", "Priority Membership", "Our meetups are free and full. With Priority Membership you have a priority seat and you hear about each meetup in the first wave, before registration opens to the public. Plus the knowledge base, newsletters, events and Slack and MS Teams channels per role.", "/members/#plus", memberPrice("member-plus"), "a month", "cancel any month; a company prepays 12 months"),
 		],
 	},
 	{
