@@ -212,7 +212,7 @@ const CUSTOMIZE_PACKAGE_SHAPE = {
 	seats: z
 		.number()
 		.optional()
-		.describe("Seat-priced packages only (Priority Membership `team-seats`, 12 Angry Men seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Priority Membership 5 people, no minimum; 12 Angry Men seats 3, the minimum)."),
+		.describe("Seat-priced packages only (Priority Membership `team-seats`, ELC Accelerator seats `starter`): how many people they are enrolling. Both are priced per seat, so ALWAYS ask for a headcount before quoting — the bundle price is only an entry count (Priority Membership 5 people, no minimum; ELC Accelerator seats 3, the minimum)."),
 };
 
 const BOOK_INTRO_CALL_SHAPE = {

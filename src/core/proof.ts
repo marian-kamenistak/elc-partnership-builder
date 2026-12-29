@@ -112,7 +112,7 @@ export function safeguards(topic?: Topic): { topics: readonly Topic[]; line: str
 		{ topics: ["hiring"], line: `Hiring: the fee is one flat ${eur(hireFee())} per hire, and you pay it when the person starts.` },
 		{ topics: ["growing_managers", "individual"], line: "Mentoring: a session you rate below 9 out of 10 is free." },
 		{ topics: ["growing_managers", "individual"], line: "Academy courses: if the group scores the course under 9 out of 10, everyone in it gets the full amount back." },
-		{ topics: ["individual"], line: "12 Angry Men peer groups: the first 2 sessions are free of charge. If you stop before session 3, you pay nothing." },
+		{ topics: ["individual"], line: "ELC Accelerator peer groups: the first 2 sessions are free of charge. If you stop before session 3, you pay nothing." },
 		{ topics: ["ai_adoption"], line: "AI adoption engagement: you agree a KPI for each month, and a month that misses its KPI is not invoiced. The check is credited in full against an engagement signed within 90 days." },
 		{ topics: ["visibility", "reaching_buyers", "new_city"], line: `One-off items and the Community Launch steps: the price is credited in full against a company membership signed within ${meta.oneoff?.credit_days ?? 90} days.` },
 	];

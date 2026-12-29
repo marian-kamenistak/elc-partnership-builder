@@ -295,7 +295,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "You want a certificate: neither option gives one.",
 		together: true,
 		steps: [
-			linkStep("circle-seat", "12 Angry Men accelerator", "Up to 12 people in your role, 12 weekly sessions of two hours.", "/peer-groups/", memberPrice("circle-seat"), "a run"),
+			linkStep("circle-seat", "ELC Accelerator", "Up to 12 people in your role, 12 weekly sessions of two hours.", "/peer-groups/", memberPrice("circle-seat"), "a run"),
 			mentoring("A mentor who has done your job before, for the cases you cannot bring to a group."),
 		],
 	},

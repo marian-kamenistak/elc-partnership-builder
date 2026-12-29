@@ -327,8 +327,8 @@
     {
       "id": "starter",
       "row": "start",
-      "name": "12 Angry Men seats",
-      "question_band": "Put your managers and engineers in 12 Angry Men peer groups",
+      "name": "ELC Accelerator seats",
+      "question_band": "Put your managers and engineers in ELC Accelerator",
       "price": 2970,
       "interest": "talent",
       "items": [
@@ -1427,7 +1427,7 @@
     {
       "id": "edu-extra-leader",
       "name": "One more leader, full set",
-      "value": "The full set for one more leader: a senior mentor for 3 months, an Academy seat, a seat in one 12 Angry Men run and a priority conference seat.",
+      "value": "The full set for one more leader: a senior mentor for 3 months, an Academy seat, a seat in one ELC Accelerator run and a priority conference seat.",
       "category": "addon-development",
       "interests": [
         "talent"
@@ -2164,8 +2164,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "3 peer group seats",
-      "value": "Three of your managers each take a seat in one run of 12 Angry Men: 12 weekly sessions in a facilitated peer group of up to 12.",
+      "name": "3 ELC Accelerator seats",
+      "value": "Three of your managers each take a seat in one run of ELC Accelerator: 12 weekly sessions in a facilitated peer group of up to 12.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2355,8 +2355,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "A peer group seat for each person you enrol",
-      "value": "For managers and for engineers. Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry Managers, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
+      "name": "An ELC Accelerator seat for each person you enrol",
+      "value": "For managers and for engineers. Each seat is one place in one run of ELC Accelerator, in the programme that fits the person: 12 Angry Heads, 12 Angry Managers, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2970,8 +2970,8 @@
     {
       "id": "circle-seat",
       "audience": "b2c",
-      "name": "12 Angry Men",
-      "value": "A seat in one run of a peer group for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run. The first 2 sessions are free of charge.",
+      "name": "ELC Accelerator",
+      "value": "A seat in one run of ELC Accelerator, a peer group programme for people in tech: 12 weekly sessions of 2 hours with up to 12 peers, plus a seat at the ELC meetups in Prague during the run. The first 2 sessions are free of charge.",
       "price": 990,
       "unit": "per_run",
       "status": "live",
@@ -4132,8 +4132,8 @@
       },
       {
         "id": "circle",
-        "name": "12 Angry Men",
-        "name_cs": "12 Angry Men",
+        "name": "ELC Accelerator",
+        "name_cs": "ELC Accelerator",
         "title": "Go to pro leader in 2h a week",
         "title_cs": "Staňte se profi lídrem za 2 h týdně",
         "tags": [
@@ -4165,10 +4165,10 @@
           "new-role"
         ],
         "text": {
-          "leader": "12 Angry Men, a peer group for CTOs, heads of engineering and engineering managers. 12 people, 12 weeks."
+          "leader": "ELC Accelerator, a peer group for CTOs, heads of engineering and engineering managers. 12 people, 12 weeks."
         },
         "text_cs": {
-          "leader": "12 Angry Men, peer group pro CTO, heads of engineering a engineering managery. 12 lidí, 12 týdnů."
+          "leader": "ELC Accelerator, peer group pro CTO, heads of engineering a engineering managery. 12 lidí, 12 týdnů."
         },
         "url": "https://www.engineeringleaders.io/peer-groups/",
         "url_cs": "https://www.engineeringleaders.io/peer-groups/",
@@ -4614,8 +4614,8 @@
       },
       {
         "id": "circle-seats",
-        "name": "12 Angry Men seats",
-        "name_cs": "Místa v 12 Angry Men",
+        "name": "ELC Accelerator seats",
+        "name_cs": "Místa v ELC Accelerator",
         "title": "Accelerator seats for your managers",
         "title_cs": "Místa v akcelerátoru pro vaše manažery",
         "tags": [
@@ -4646,10 +4646,10 @@
           "grow"
         ],
         "text": {
-          "grow": "12 Angry Men seats: a peer group for engineering managers and heads of engineering, with peers from other companies. 12 weeks, 2 hours a week."
+          "grow": "ELC Accelerator seats: a peer group for engineering managers and heads of engineering, with peers from other companies. 12 weeks, 2 hours a week."
         },
         "text_cs": {
-          "grow": "Místa v 12 Angry Men: peer group pro engineering managery a heads of engineering, s kolegy z jiných firem. 12 týdnů, 2 hodiny týdně."
+          "grow": "Místa v ELC Accelerator: peer group pro engineering managery a heads of engineering, s kolegy z jiných firem. 12 týdnů, 2 hodiny týdně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/starter/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/starter/",
@@ -5514,10 +5514,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Education partnership: mentoring, Academy training seats and peer group seats in one package. One more leader €5,000."
+          "grow": "Education partnership: mentoring, Academy training seats and ELC Accelerator seats in one package. One more leader €5,000."
         },
         "text_cs": {
-          "grow": "Education partnership: mentoring, místa na školeních Akademie a v peer groups v jednom balíčku. Další lídr 5 000 €."
+          "grow": "Education partnership: mentoring, místa na školeních Akademie a v ELC Accelerator v jednom balíčku. Další lídr 5 000 €."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/education/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/education/",
