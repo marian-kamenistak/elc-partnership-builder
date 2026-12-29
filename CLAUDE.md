@@ -32,7 +32,7 @@ no AI-channel percentage. Registered on the MCP Registry and LobeHub (Smithery s
 |---|---|---|
 | Offer catalog (prices, presets) | `business/elc/partnerships/offers/catalog.yaml` → `npm run offers:sync` in `web/elc-web` | generates `src/data/offer-catalog.json` (not in repo) |
 | Problems and first steps | elc-web home wizard `src/components/sections/ProblemPicker.astro` and `src/core/diagnose.ts` | change both together |
-| Track record figures | ELC Data Points registry | `test/proof.test.ts` compares them with elc-web's synced copy |
+| Track record figures | ELC Data Points registry | `test/proof.test.ts` compares them with elc-web's synced copy in the main checkout: when a figure moves, ship elc-web and fast-forward that checkout first |
 | Public catalog | engineeringleaders.io | `/partner/offer-catalog.json` |
 | Inquiries | Attio | Partners pipeline |
 | Secrets (1Password → Worker) | `.op-secrets` | `ANTHROPIC_API_KEY`, `ATTIO_TOKEN`, `RESEND_API_KEY`, `SLACK_BOT_TOKEN_ELC`, `SLACK_WEBHOOK_URL` |
