@@ -24,9 +24,9 @@ const ALL = TOPICS;
 export const PROOF: Proof[] = [
 	{
 		topics: ALL,
-		claim: "ELC started in 2019 and has 4,000+ members who work at 1,100+ companies.",
+		claim: "ELC started in 2019 and has 4,000+ members who work at 1,250+ companies.",
 		check_at: STATS,
-		facts: { "elc_community.founded": "2019", "elc_community.members": "4,000+", "elc_community.member_companies": "1,100+" },
+		facts: { "elc_community.founded": "2019", "elc_community.members": "4,000+", "elc_community.member_companies": "1,250+" },
 	},
 	{
 		topics: ["visibility", "hiring", "new_city", "individual"],
