@@ -2356,7 +2356,7 @@
         "cadence": "monthly"
       },
       "name": "A peer group seat for each person you enrol",
-      "value": "For managers and for engineers. Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry EMs, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
+      "value": "For managers and for engineers. Each seat is one place in one run of 12 Angry Men, in the programme that fits the person: 12 Angry Heads, 12 Angry Managers, 12 Angry Builders or 12 Angry Talents. One run is 12 weekly sessions of 2 hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
