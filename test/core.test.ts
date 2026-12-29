@@ -179,7 +179,7 @@ describe("guardrails + options", () => {
 		expect(o.question_1.options.map((x) => x.id).sort()).toEqual(["hiring", "newsite", "product", "talent"]);
 		expect(o.question_2.options.map((x) => x.id)).toEqual(["free", "start", "solid", "exclusivity"]);
 		expect(o.not_for).toContain("/mentor/");
-		expect(o.community.members).toBe("4,000+");
+		expect(o.community.members).toBe("3,979");
 	});
 });
 

@@ -1326,7 +1326,7 @@
     {
       "id": "community-survey",
       "name": "Custom community survey",
-      "value": "Your questions in front of 4,000+ engineering leaders in CEE. Results plus a short readout.",
+      "value": "Your questions in front of 3,979 engineering leaders in CEE. Results plus a short readout.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -1355,7 +1355,7 @@
     {
       "id": "research-report",
       "name": "Co-branded research report",
-      "value": "For example State of CEE Product and Engineering Leadership: a survey across 4,000+ leaders plus named interviews, shared across all ELC channels.",
+      "value": "For example State of CEE Product and Engineering Leadership: a survey across 3,979 leaders plus named interviews, shared across all ELC channels.",
       "category": "addon-research",
       "interests": [
         "product",
@@ -2089,7 +2089,7 @@
         "cadence": "monthly"
       },
       "name": "ELC community Slack",
-      "value": "Ask the room before you decide. 4,000+ leaders on the other end, answers usually land in hours.",
+      "value": "Ask the room before you decide. 3,979 leaders on the other end, answers usually land in hours.",
       "category": "leadership-development",
       "interests": [
         "talent"
@@ -2901,7 +2901,7 @@
         "Which platforms teams plan to leave"
       ],
       "outcomes": [
-        "4,000+ members in the pool, 61% Manager+ · 39% tech leads and ICs"
+        "3,979 members in the pool, 61% Manager+ · 39% tech leads and ICs"
       ],
       "price": 4000,
       "lead_time": "1 month",
@@ -3246,8 +3246,8 @@
         "id": "membership",
         "name": "Free membership",
         "name_cs": "Členství zdarma",
-        "title": "Join 4,000+ peers in engineering leadership",
-        "title_cs": "Přidejte se k 4 000+ kolegům z engineering leadershipu",
+        "title": "Join 3,979 peers in engineering leadership",
+        "title_cs": "Přidejte se k 3 979 kolegům z engineering leadershipu",
         "tags": [
           "40+ meetups held"
         ],
@@ -3994,8 +3994,8 @@
         "id": "job-listing",
         "name": "Job board listing",
         "name_cs": "Inzerát na job boardu",
-        "title": "Your role in front of 4,000+ members",
-        "title_cs": "Vaše pozice před 4 000+ členy",
+        "title": "Your role in front of 3,979 members",
+        "title_cs": "Vaše pozice před 3 979 členy",
         "tags": [
           "30 days"
         ],
@@ -5042,8 +5042,8 @@
         "id": "survey",
         "name": "Community survey",
         "name_cs": "Průzkum v komunitě",
-        "title": "Ask 4,000+ members your questions",
-        "title_cs": "Zeptejte se 4 000+ členů",
+        "title": "Ask 3,979 members your questions",
+        "title_cs": "Zeptejte se 3 979 členů",
         "tags": [
           "One survey"
         ],

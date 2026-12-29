@@ -716,7 +716,7 @@ const TOOL_DOCS: ToolDoc[] = [
 		name: "get_partnership_options",
 		question: "Should my company partner with ELC, and how does membership work?",
 		description:
-			"How company membership works, real reach figures (4,000+ leaders, 12 meetups/yr, 400+ at the 2026 conference), and the two qualifying questions that start the wizard",
+			"How company membership works, real reach figures (3,979 leaders, 12 meetups/yr, 400+ at the 2026 conference), and the two qualifying questions that start the wizard",
 	},
 	{
 		name: "get_reach_options",

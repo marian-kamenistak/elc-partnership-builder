@@ -6,7 +6,7 @@
 
 "We cannot find senior engineers. What should we do about it?"
 
-This MCP server starts from the problem. Say what hurts, for your company or for yourself, and it returns the questions that find the cause, the steps that solve it from free to full, and one package across up to three problems with nothing bought twice. It says when ELC is the wrong tool. [Engineering Leaders Community](https://www.engineeringleaders.io/partner/?ref=github) has 4,000+ members across Prague, Brno, Bratislava and Kraków.
+This MCP server starts from the problem. Say what hurts, for your company or for yourself, and it returns the questions that find the cause, the steps that solve it from free to full, and one package across up to three problems with nothing bought twice. It says when ELC is the wrong tool. [Engineering Leaders Community](https://www.engineeringleaders.io/partner/?ref=github) has 3,979 members across Prague, Brno, Bratislava and Kraków.
 
 Prices are list prices. The track record has a public page to check each fact.
 

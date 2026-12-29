@@ -13,9 +13,9 @@ export function andJoin(items: readonly string[]): string {
 }
 
 export const ELC_FACTS = {
-	// Data Points key `elc_community.members` (Notion registry, read 2026-12-28): display "4,000+".
-	members: 4000,
-	membersLabel: "4,000+",
+	// Data Points key `elc_community.members` (Notion registry, read 2026-12-29): display "3,979".
+	members: 3979,
+	membersLabel: "3,979",
 	meetupsPerYear: 12,
 	meetupsHeld: "40+",
 	meetupAttendance: 120,
