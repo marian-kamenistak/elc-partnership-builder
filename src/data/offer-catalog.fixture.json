@@ -4038,10 +4038,12 @@
         "title": "Leadership Academy workshop",
         "title_cs": "Workshop Leadership Academy",
         "tags": [
-          "1 to 2 days"
+          "1 to 2 days",
+          "7 Academy runs so far"
         ],
         "tags_cs": [
-          "1 až 2 dny"
+          "1 až 2 dny",
+          "Zatím 7 běhů Akademie"
         ],
         "categories": [
           "academy"
@@ -4132,8 +4134,8 @@
         "id": "circle",
         "name": "12 Angry Men",
         "name_cs": "12 Angry Men",
-        "title": "Accelerator: from mid level to pro in 2 hours a week",
-        "title_cs": "Akcelerátor: z mid levelu mezi profíky za 2 hodiny týdně",
+        "title": "Go to pro leader in 2h a week",
+        "title_cs": "Staňte se profi lídrem za 2 h týdně",
         "tags": [
           "12 weeks",
           "Run #3"
@@ -4189,8 +4191,8 @@
         "id": "circle-talents",
         "name": "12 Angry Talents",
         "name_cs": "12 Angry Talents",
-        "title": "From mediocre to pro in 2 hours a week",
-        "title_cs": "Z průměru mezi profíky za 2 hodiny týdně",
+        "title": "Go to pro leader in 2h a week",
+        "title_cs": "Staňte se profi lídrem za 2 h týdně",
         "tags": [
           "12 weeks",
           "Run #3"
@@ -4569,10 +4571,12 @@
         "title": "Make AI do your real work in 6 workshops",
         "title_cs": "Ať AI dělá vaši skutečnou práci: 6 workshopů",
         "tags": [
-          "6 workshops"
+          "6 workshops",
+          "7 Academy runs so far"
         ],
         "tags_cs": [
-          "6 workshopů"
+          "6 workshopů",
+          "Zatím 7 běhů Akademie"
         ],
         "categories": [
           "academy"
@@ -4795,10 +4799,12 @@
         "title": "Senior engineers who make AI do the work",
         "title_cs": "Senior inženýři, za které pracuje AI",
         "tags": [
-          "6 workshops"
+          "6 workshops",
+          "7 Academy runs so far"
         ],
         "tags_cs": [
-          "6 workshopů"
+          "6 workshopů",
+          "Zatím 7 běhů Akademie"
         ],
         "categories": [
           "academy"
@@ -4878,10 +4884,12 @@
         "title": "Managers who automate their own work",
         "title_cs": "Manažeři, kteří si automatizují vlastní práci",
         "tags": [
-          "6 sessions"
+          "6 sessions",
+          "7 Academy runs so far"
         ],
         "tags_cs": [
-          "6 setkání"
+          "6 setkání",
+          "Zatím 7 běhů Akademie"
         ],
         "categories": [
           "academy"
@@ -4961,10 +4969,12 @@
         "title": "Dinner with candidates for your senior roles",
         "title_cs": "Večeře s kandidáty na vaše senior role",
         "tags": [
-          "One evening"
+          "One evening",
+          "2 dinners so far"
         ],
         "tags_cs": [
-          "Jeden večer"
+          "Jeden večer",
+          "Zatím 2 večeře"
         ],
         "categories": [
           "hiring",
@@ -5003,10 +5013,12 @@
         "title": "10 decision-makers at your table",
         "title_cs": "10 lidí, kteří rozhodují, u vašeho stolu",
         "tags": [
-          "One evening"
+          "One evening",
+          "2 dinners so far"
         ],
         "tags_cs": [
-          "Jeden večer"
+          "Jeden večer",
+          "Zatím 2 večeře"
         ],
         "categories": [
           "event",
