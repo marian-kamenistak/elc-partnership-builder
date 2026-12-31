@@ -3351,6 +3351,7 @@
           "course",
           "builders",
           "mentoring-team",
+          "ai-workshops",
           "ai-masters",
           "mentor-in-residence",
           "ai-workshops-team"
@@ -3434,7 +3435,7 @@
         "situations": [
           "ai"
         ],
-        "pick": "ai-workshops",
+        "pick": "ai-managers",
         "cards": [
           {
             "id": "ai-levels"
@@ -3443,7 +3444,7 @@
             "id": "ai-check"
           },
           {
-            "id": "ai-workshops"
+            "id": "ai-managers"
           },
           {
             "id": "ai-adoption"
@@ -3453,7 +3454,6 @@
           "mentoring-session",
           "fractional-cto",
           "sap-workshop",
-          "ai-managers",
           "executive-ai"
         ]
       }
@@ -5237,11 +5237,11 @@
         "pays_eur": 4000,
         "price": {
           "amount": "€4,000",
-          "unit": "for one evening"
+          "unit": "for one evening, plus €12,000 per hire"
         },
         "price_cs": {
           "amount": "4 000 €",
-          "unit": "za jeden večer"
+          "unit": "za jeden večer, plus 12 000 € za nástup"
         },
         "goals": [
           "hire"
@@ -5538,11 +5538,11 @@
         "pays_eur": 8000,
         "price": {
           "amount": "€8,000",
-          "unit": "a quarter"
+          "unit": "a quarter, plus €12,000 per hire"
         },
         "price_cs": {
           "amount": "8 000 €",
-          "unit": "za čtvrtletí"
+          "unit": "za čtvrtletí, plus 12 000 € za nástup"
         },
         "goals": [
           "hire"
