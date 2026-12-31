@@ -153,7 +153,6 @@
         "food_drinks": "at_cost"
       },
       "excluded_from_combo": [
-        "job-listing",
         "speaker-development"
       ],
       "example_combos": [
@@ -960,8 +959,8 @@
       "journey": {
         "cadence": "monthly"
       },
-      "name": "2 featured roles on the ELC job board",
-      "value": "On the job board and in the newsletter to 3,000+ engineering leaders, linking to your careers page.",
+      "name": "2 featured roles in the ELC newsletter",
+      "value": "In the newsletter to 3,000+ engineering leaders, linking to your careers page.",
       "category": "hiring-funnel",
       "interests": [
         "hiring"
@@ -1695,40 +1694,6 @@
       }
     },
     {
-      "id": "job-standard",
-      "name": "Job board Standard listing, 30 days",
-      "value": "job.engineeringleaders.io listing plus 1 newsletter mention and 1 LinkedIn post.",
-      "category": "job-board",
-      "interests": [
-        "hiring"
-      ],
-      "scope": "reference",
-      "tiers": {
-        "standalone": {
-          "role": "standard",
-          "price": 500
-        }
-      },
-      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
-    },
-    {
-      "id": "job-premium",
-      "name": "Job board Premium listing, 30 days",
-      "value": "Standard plus top placement and 2 LinkedIn posts.",
-      "category": "job-board",
-      "interests": [
-        "hiring"
-      ],
-      "scope": "reference",
-      "tiers": {
-        "standalone": {
-          "role": "standard",
-          "price": 900
-        }
-      },
-      "notes": "[redacted for the public repo — internal pricing rationale, not published]"
-    },
-    {
       "id": "ref-media-partnership",
       "name": "Media partnership",
       "value": "Zero-cash mutual: joint meetup, 12 newsletter sections, 12 LinkedIn posts, 3 co-created videos, exclusive speaker access, warm intros. Optional EUR 10K per year exclusivity addon.",
@@ -2277,7 +2242,7 @@
     {
       "id": "cand-partner-report",
       "name": "Quarterly partner report, one page",
-      "value": "Attendance at your sponsored events, job-listing views, newsletter opens on your features, intros made. Sent quarterly without asking.",
+      "value": "Attendance at your sponsored events, newsletter opens on your features, intros made. Sent quarterly without asking.",
       "category": "addon-content",
       "interests": [
         "hiring",
@@ -2911,24 +2876,6 @@
         "education",
         "product"
       ]
-    },
-    {
-      "id": "job-listing",
-      "item": "job-standard",
-      "name": "A job board listing",
-      "value": "30 days on job.engineeringleaders.io, plus one newsletter mention and one LinkedIn post. Premium adds top placement and two posts.",
-      "examples": [
-        "One senior role you need filled this quarter",
-        "A Head of Engineering search you would rather not give a recruiter"
-      ],
-      "outcomes": [
-        "Read by engineering leaders, not by the whole job market"
-      ],
-      "price": 500,
-      "premium_price": 900,
-      "lead_time": "Live in 2 days",
-      "cta_url": "https://job.engineeringleaders.io",
-      "included_in": []
     }
   ],
   "member_offers": [
@@ -4366,51 +4313,6 @@
         },
         "url": "https://www.elc-conference.io/passes",
         "url_cs": "https://www.elc-conference.io/passes",
-        "stripe": []
-      },
-      {
-        "id": "job-listing",
-        "name": "Job board listing",
-        "name_cs": "Inzerát na job boardu",
-        "title": "Your role in front of 3,979 members",
-        "title_cs": "Vaše pozice před 3 979 členy",
-        "tags": [
-          "30 days"
-        ],
-        "tags_cs": [
-          "30 dní"
-        ],
-        "categories": [
-          "hiring"
-        ],
-        "tier": "lof",
-        "pays_eur": 500,
-        "charge": {
-          "amount": 500,
-          "currency": "EUR"
-        },
-        "price": {
-          "amount": "€500",
-          "unit": "for 30 days"
-        },
-        "price_cs": {
-          "amount": "500 €",
-          "unit": "na 30 dní"
-        },
-        "goals": [
-          "hire"
-        ],
-        "situations": [
-          "hire"
-        ],
-        "text": {
-          "hire": "30 days on the ELC job board, one newsletter mention and one LinkedIn post."
-        },
-        "text_cs": {
-          "hire": "30 dní na job boardu ELC, jedna zmínka v newsletteru a jeden post na LinkedInu."
-        },
-        "url": "https://job.engineeringleaders.io",
-        "url_cs": "https://job.engineeringleaders.io",
         "stripe": []
       },
       {

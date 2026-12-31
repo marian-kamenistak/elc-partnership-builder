@@ -311,8 +311,8 @@ export type OneOffQuote = {
 };
 
 /**
- * Price a one-off basket. The combo discount is by COUNT of qualifying items (job board listings
- * keep their own rate card and never count), applied to the qualifying items' total only. Server
+ * Price a one-off basket. The combo discount is by COUNT of qualifying items (the speaker
+ * programme is already a bundle and never counts), applied to the qualifying items' total only. Server
  * side is authoritative: the model never does this arithmetic. Never stacks with the AI-channel
  * percentage — a one-off basket is not a package, so discountFor is simply never called on it.
  */

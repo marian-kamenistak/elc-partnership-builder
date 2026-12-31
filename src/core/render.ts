@@ -36,7 +36,7 @@ export function termsBrief(scope: GuardrailScope, presetId?: string): string {
 		const o = meta.oneoff;
 		if (o) {
 			parts.push(
-				`Combo discount by count of qualifying items: ${o.combo_discounts.map((c) => `${c.min_items}+ ${c.pct}% off`).join(", ")}; job board listings never count and are never discounted. The AI-channel percentage does not apply to one-offs. Every one-off is 100% credited against a company membership signed within ${o.credit_days} days.`,
+				`Combo discount by count of qualifying items: ${o.combo_discounts.map((c) => `${c.min_items}+ ${c.pct}% off`).join(", ")}; the speaker programme never counts and is never discounted. The AI-channel percentage does not apply to one-offs. Every one-off is 100% credited against a company membership signed within ${o.credit_days} days.`,
 			);
 		}
 	} else {
@@ -199,8 +199,8 @@ export function renderQuote(q: OneOffQuote): string {
 	const lowest = Math.min(...(meta.oneoff?.combo_discounts ?? [{ min_items: 2 }]).map((c) => c.min_items));
 	out.push(
 		q.combo
-			? `Discount basis: ${q.combo.pct}% applies to the ${q.combo.qualifying_items} qualifying item(s) only, ${eur(q.combo.saved)} off. Items marked as not counting (job board listings and the like) never count toward the threshold and are never discounted, so the total will not reconcile against the list total.`
-			: `Discount basis: ${qualifying} qualifying item(s), and the lowest threshold is ${lowest}. Items marked as not counting (job board listings and the like) never count toward it and are never discounted.`,
+			? `Discount basis: ${q.combo.pct}% applies to the ${q.combo.qualifying_items} qualifying item(s) only, ${eur(q.combo.saved)} off. Items marked as not counting (the speaker programme) never count toward the threshold and are never discounted, so the total will not reconcile against the list total.`
+			: `Discount basis: ${qualifying} qualifying item(s), and the lowest threshold is ${lowest}. Items marked as not counting (the speaker programme) never count toward it and are never discounted.`,
 	);
 	const heads: string[] = [];
 	if (q.duplicate_ids.length) heads.push(`Sent more than once and counted once: ${q.duplicate_ids.join(", ")}. Each one-off is a single placement sold once; to run the same placement repeatedly, say so and it is quoted as separate dated placements.`);

@@ -378,7 +378,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 				title: "One-offs: single items a company buys once, with prices",
 				annotations: { ...READ_ONLY },
 				description:
-					"For a company that already knows it wants ONE thing once, not a year-long membership: a dedicated send of the Leaders' Brief newsletter, a meetup hosted in their office, a speaker slot or the coached speaker programme, a conference main-stage talk, a podcast episode, a decision-maker dinner, a community survey, a job board listing. Returns every one-off with its price, lead time, examples and real reach figures, the combo discount rule, the 90-day credit against a membership, and what is not for sale. Two or more things across a year is a membership conversation: hand over to get_partnership_options. Next: quote_reach_combo once items are picked.",
+					"For a company that already knows it wants ONE thing once, not a year-long membership: a dedicated send of the Leaders' Brief newsletter, a meetup hosted in their office, a speaker slot or the coached speaker programme, a conference main-stage talk, a podcast episode, a decision-maker dinner, a community survey. Returns every one-off with its price, lead time, examples and real reach figures, the combo discount rule, the 90-day credit against a membership, and what is not for sale. Two or more things across a year is a membership conversation: hand over to get_partnership_options. Next: quote_reach_combo once items are picked.",
 				// See get_started above: a bare `{}` lets @posthog/mcp inject a REQUIRED `context`,
 				// which is exactly what made the no-argument call this menu exists for fail.
 				inputSchema: permissiveShape({}),
@@ -392,7 +392,7 @@ export class ElcPartnershipBuilder extends McpAgent<Env, unknown, McpGeo> {
 				title: "Price a one-off basket (authoritative total with the combo discount)",
 				annotations: { ...READ_ONLY },
 				description:
-					"Pass the one-off ids the visitor picked; returns each item's price, the list total, the combo discount by item count (job board listings never count), and the final total. For the speaker programme pass speaker_rungs to price a subset of the ladder (Stage always included); omit it for the full programme at the bundle price. This is the only arithmetic that counts — never add prices yourself. The AI-channel percentage does not apply to one-offs. Next: book_intro_call to lock the date, or get_partnership_options if the basket is starting to look like a year.",
+					"Pass the one-off ids the visitor picked; returns each item's price, the list total, the combo discount by item count (the speaker programme never counts), and the final total. For the speaker programme pass speaker_rungs to price a subset of the ladder (Stage always included); omit it for the full programme at the bundle price. This is the only arithmetic that counts — never add prices yourself. The AI-channel percentage does not apply to one-offs. Next: book_intro_call to lock the date, or get_partnership_options if the basket is starting to look like a year.",
 				inputSchema: permissiveShape(QUOTE_REACH_SHAPE),
 			},
 			async (raw) => {

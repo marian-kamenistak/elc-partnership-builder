@@ -159,12 +159,12 @@ describe("guardrails + options", () => {
 		// than on a wording this copy is free to keep changing.
 		// 2026-10-05: no AI-channel discount exists, so the one-off terms no longer mention it at all.
 		expect(oneoff).not.toContain("AI-channel discount");
-		// 2026-09-05: the rule used to read "2+ items 10% off" with no mention that job board
-		// listings never count — so a CFO bought two items, one a listing, got nothing, and had
+		// 2026-09-05: the rule used to read "2+ items 10% off" with no mention that some
+		// items never count — so a CFO bought two items, one of them excluded, got nothing, and had
 		// been handed that rule marked "carry verbatim". The exclusion and the base must travel
 		// with the rule or the terms contradict the arithmetic.
-		expect(oneoff, "the combo rule must state the job-listing exclusion").toContain(
-			"never count toward the threshold",
+		expect(oneoff, "the combo rule must state which item never counts").toContain(
+			"never counts toward the threshold",
 		);
 		expect(oneoff, "the combo rule must state what the percentage applies to").toContain(
 			"qualifying items' subtotal",
@@ -299,8 +299,8 @@ import { ONEOFF_IDS, oneoffMeta, oneoffs, quoteOneoffs } from "../src/core/catal
 import { reachOptions } from "../src/core/reach";
 
 describe("one-offs", () => {
-	it("ship eight items with resolved outcomes and no placeholders or notes", () => {
-		expect(oneoffs.length).toBeGreaterThanOrEqual(8);
+	it("ship seven items with resolved outcomes and no placeholders or notes", () => {
+		expect(oneoffs.length).toBeGreaterThanOrEqual(7);
 		for (const o of oneoffs) {
 			expect(o.price).toBeGreaterThan(0);
 			expect(o.examples.length).toBeGreaterThanOrEqual(2);
@@ -343,7 +343,7 @@ describe("one-offs", () => {
 		});
 	});
 
-	it("combo discount: 1 item none, 2 items 10%, 3+ items 15%, the job listing never counts", () => {
+	it("combo discount: 1 item none, 2 items 10%, 3+ items 15%, the speaker programme never counts", () => {
 		expect(oneoffMeta?.combo_discounts).toEqual([
 			{ min_items: 2, pct: 10 },
 			{ min_items: 3, pct: 15 },
@@ -362,11 +362,14 @@ describe("one-offs", () => {
 		expect(three.combo?.pct).toBe(15);
 		expect(three.total).toBe(10200);
 
-		// A job listing rides at list price and does not lift the basket into a discount tier.
-		const withJob = quoteOneoffs(["podcast-episode", "job-listing"]);
-		expect(withJob.combo).toBeNull();
-		expect(withJob.total).toBe(3500);
-		expect(withJob.items.find((i) => i.id === "job-listing")?.counts_toward_combo).toBe(false);
+		// The speaker programme rides at its bundle price and does not lift the basket into a discount tier.
+		const withProgramme = quoteOneoffs(["podcast-episode", "speaker-development"]);
+		expect(withProgramme.combo).toBeNull();
+		expect(withProgramme.total).toBe(6300);
+		expect(withProgramme.items.find((i) => i.id === "speaker-development")?.counts_toward_combo).toBe(false);
+
+		// Retired 2026-12-31: there is no job board to list on.
+		expect(quoteOneoffs(["job-listing"]).unknown_ids).toEqual(["job-listing"]);
 	});
 
 	it("drops unknown ids by name and de-duplicates", () => {

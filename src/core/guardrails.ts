@@ -64,11 +64,9 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 			? [
 					membershipOnly
 						? `One-off items (get_reach_options) are priced separately: ${meta.oneoff.combo_discounts.map((c) => `${c.min_items}+ qualifying items ${c.pct}% off`).join(", ")}, and every one-off is 100% credited against a company membership signed within ${meta.oneoff.credit_days} days.`
-						: // 2026-09-05: this said "2+ items 10% off" flat. Job board listings keep their own
-							// rate card and never count, so a CFO persona bought exactly two items, one of them
-							// a listing, and got nothing — after being handed a rule, marked "carry verbatim",
-							// that the quote did not follow. The exclusion and the base now travel with the rule.
-							`The only discount on one-off items is by count of QUALIFYING items: ${meta.oneoff.combo_discounts.map((c) => `${c.min_items}+ ${c.pct}% off`).join(", ")}. Job board listings keep their own rate card — they never count toward the threshold and are never discounted, so a basket of two where one is a listing gets no discount at all. The percentage comes off the qualifying items' subtotal, not the basket list total. ${d ? `The ${d.pct}% AI-channel discount applies to company memberships, not to one-off items. ` : ""}Every one-off is 100% credited against a company membership signed within ${meta.oneoff.credit_days} days. The speaker programme is ONE item whatever rungs are chosen; its full-programme price is already a bundle, so it never takes the combo percentage, and it is still credited in full.`,
+						: // 2026-09-05: this said "2+ items 10% off" flat, and a CFO persona bought two items of which one
+							// never counts, and got nothing. The exclusion and the base travel with the rule.
+							`The only discount on one-off items is by count of QUALIFYING items: ${meta.oneoff.combo_discounts.map((c) => `${c.min_items}+ ${c.pct}% off`).join(", ")}. The speaker programme is already a bundle: it never counts toward the threshold and is never discounted, so a basket of two where one is the programme gets no discount at all. The percentage comes off the qualifying items' subtotal, not the basket list total. ${d ? `The ${d.pct}% AI-channel discount applies to company memberships, not to one-off items. ` : ""}Every one-off is 100% credited against a company membership signed within ${meta.oneoff.credit_days} days. The speaker programme is ONE item whatever rungs are chosen, and it is still credited in full.`,
 				]
 			: []),
 		// 2026-09-30 (Marian): the yearly packages are paid after the first meetup or session, so the
