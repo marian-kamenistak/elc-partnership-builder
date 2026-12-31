@@ -3405,10 +3405,10 @@
           },
           {
             "id": "visibility",
-            "title": "Known by engineers, or by your buyers, for a year",
+            "title": "A year in front of engineers or buyers",
             "title_cs": "Rok na očích inženýrů nebo zákazníků",
-            "text": "A yearly partnership. Visibility makes engineers want to work for you. Product, €20,000, puts your product in front of engineering leaders.",
-            "text_cs": "Roční partnerství. Díky Visibility budou inženýři chtít pracovat u vás. Product za 20 000 € ukáže váš produkt engineering leaderům.",
+            "text": "Visibility makes engineers want to work for you. Product, €20,000, shows your product to engineering leaders.",
+            "text_cs": "Díky Visibility budou inženýři chtít pracovat u vás. Product za 20 000 € ukáže váš produkt engineering leaderům.",
             "url": "https://www.engineeringleaders.io/partner/",
             "url_cs": "https://www.engineeringleaders.io/cs/partner/",
             "from": true
