@@ -3027,52 +3027,62 @@
       {
         "id": "academy",
         "en": "Academy",
-        "cs": "Akademie"
+        "cs": "Akademie",
+        "rgb": "108 140 255"
       },
       {
         "id": "circle",
         "en": "Accelerator",
-        "cs": "Akcelerátor"
+        "cs": "Akcelerátor",
+        "rgb": "245 120 222"
       },
       {
         "id": "mentoring",
         "en": "Mentoring",
-        "cs": "Mentoring"
+        "cs": "Mentoring",
+        "rgb": "242 178 52"
       },
       {
         "id": "fractional",
         "en": "On site",
-        "cs": "U vás ve firmě"
+        "cs": "U vás ve firmě",
+        "rgb": "255 138 61"
       },
       {
         "id": "subscription",
         "en": "Membership",
-        "cs": "Členství"
+        "cs": "Členství",
+        "rgb": "45 212 191"
       },
       {
         "id": "partnership",
         "en": "Partnership",
-        "cs": "Partnerství"
+        "cs": "Partnerství",
+        "rgb": "242 178 52"
       },
       {
         "id": "hiring",
         "en": "Hiring",
-        "cs": "Nábor"
+        "cs": "Nábor",
+        "rgb": "196 232 92"
       },
       {
         "id": "event",
         "en": "Event",
-        "cs": "Akce"
+        "cs": "Akce",
+        "rgb": "167 139 250"
       },
       {
         "id": "reach",
         "en": "Reach",
-        "cs": "Viditelnost"
+        "cs": "Viditelnost",
+        "rgb": "167 139 250"
       },
       {
         "id": "tool",
         "en": "AI tool",
-        "cs": "AI nástroj"
+        "cs": "AI nástroj",
+        "rgb": "239 221 201"
       }
     ],
     "goals": [
