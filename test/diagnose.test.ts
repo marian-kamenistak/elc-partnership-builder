@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildPlans, diagnose, findProblems, PROBLEMS, renderDiagnosis } from "../src/core/diagnose";
-import { offeringSituations, presetById } from "../src/core/catalog";
+import { homeGoals, offerById, offeringSituations, presetById } from "../src/core/catalog";
 import { serverInstructions } from "../src/core/render";
 
 const first = (text: string) => {
@@ -110,11 +110,39 @@ describe("composing the package", () => {
 		expect(buildPlans(["hire"], { open_senior_roles: 1 }).start.lines[0].step.key).toBe("intro-sprint");
 		expect(buildPlans(["hire"], { open_senior_roles: 4 }).start.lines[0].step.key).toBe("hiring");
 	});
+	it("starts with the hiring quarter for two roles", () => {
+		expect(buildPlans(["hire"], { open_senior_roles: 2 }).start.lines[0].step.key).toBe("hiring-meetup");
+	});
+	it("does not put a course without a date in a package", () => {
+		const lines = buildPlans(["engineers"], { people: 1, budget: 4000 }).full.lines.map((l) => l.step.key);
+		expect(lines).not.toContain("ai-workshops");
+		expect(renderDiagnosis(diagnose({ problem_ids: ["engineers"] }))).toContain("no date yet");
+	});
 	it("states the hire fee, which no total contains", () => {
 		const text = renderDiagnosis(diagnose({ problem_ids: ["hire"], open_senior_roles: 3 }));
 		expect(text).toContain("€12,000");
 		expect(text).toContain("€36,000");
 	});
+});
+
+describe("the same advice as the home page", () => {
+	const page = (url: string) => url.replace(/#.*$/, "");
+	for (const g of homeGoals) {
+		it(`"${g.en}": names every card, its price and the recommended one`, () => {
+			for (const id of g.situations) {
+				const text = renderDiagnosis(diagnose({ problem_ids: [id] }));
+				for (const card of g.cards) {
+					const o = offerById(card.id);
+					expect(text, `${id}: ${card.id}`).toContain(`${o.name}, ${`${o.price.amount} ${o.price.unit}`.trim()}${card.id === g.pick ? " (recommended)" : ""}, ${o.url}`);
+				}
+			}
+		});
+		it(`"${g.en}": the recommended offer is one of the steps`, () => {
+			const pick = offerById(g.pick);
+			const steps = PROBLEMS.filter((p) => g.situations.includes(p.id)).flatMap((p) => p.steps);
+			expect(steps.some((s) => page(s.url) === page(pick.url)), pick.url).toBe(true);
+		});
+	}
 });
 
 describe("server instructions", () => {

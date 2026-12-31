@@ -8,7 +8,7 @@
  * talks. Text that matches no problem returns the list, never a guess.
  */
 import { SITE } from "../content";
-import { conferencePrice, defaultBasket, eur, hireFee, liveItems, liveMemberOffers, oneoffById, presetById, resolveBasket } from "./catalog";
+import { conferencePrice, defaultBasket, eur, hireFee, homeGoals, liveItems, liveMemberOffers, offerById, oneoffById, presetById, resolveBasket } from "./catalog";
 import { PROOF, safeguards, TOPICS, type Topic } from "./proof";
 import { isSeatPriced, priceSeats, seatSpecFor } from "./seats";
 
@@ -22,8 +22,6 @@ export type Step = {
 	url: string;
 	amount: (c: Context) => number;
 	unit: string;
-	/** Published in CZK, so it is shown as text and stays out of the EUR total. */
-	price?: string;
 	/** The amount is the entry price. */
 	from?: boolean;
 	/** Set when the package tools can price and send it. */
@@ -51,11 +49,6 @@ type Problem = {
 	/** Index of the step to start with; the first one unless the facts say otherwise. */
 	start?: (c: Context) => number;
 };
-
-// EUR, published on /mentor/, /engineering-profile-strength/ and
-// /ai-adoption/. The Academy's lowest
-// seat price is on /academy/ in CZK. The home page wizard shows the same figures: change them together.
-const OWN_PAGE_PRICE = { mentoringSession: 395, profileReport: 10, aiCheck: 1200, aiQuarter: 25000 };
 
 const presetStep = (id: string, why: string, unit = "for 12 months", extra: Partial<Step> = {}): Step => {
 	const p = presetById(id);
@@ -101,6 +94,27 @@ const linkStep = (key: string, name: string, why: string, url: string, amount: n
 	unit,
 	note: note ? () => note : undefined,
 });
+/** A step that is one offer of the website: name, price and page come from the same row the website reads. */
+const offerStep = (id: string, why: string, extra: Partial<Step> = {}): Step => {
+	const o = offerById(id);
+	const undated = o.availability === "PreOrder";
+	const charged = o.charge && o.charge.currency !== "EUR" ? `charged as ${o.charge.amount.toLocaleString("en-US")} ${o.charge.currency}` : "";
+	const facts = [charged, undated ? "the next run has no date yet, so ask to be told first" : ""].filter(Boolean).join("; ");
+	return {
+		key: id,
+		name: o.name,
+		why,
+		url: o.url,
+		// The page rounds up to 10 euros, so the total uses the same figure.
+		amount: () => Number(o.price.amount.replace(/[^\d.]/g, "")),
+		unit: o.pays_eur === 0 ? "free" : o.price.unit.replace(/\s*\([^)]*\)/, ""),
+		from: o.price.amount.startsWith("from "),
+		// Nobody can book an undated run, so it is named as an option and stays out of the package.
+		fits: undated ? () => false : undefined,
+		note: facts ? () => facts : undefined,
+		...extra,
+	};
+};
 const memberPrice = (id: string): number => {
 	const o = liveMemberOffers().find((m) => m.id === id);
 	if (!o) throw new Error(`diagnose: unknown member offer ${id}`);
@@ -109,7 +123,9 @@ const memberPrice = (id: string): number => {
 // In the catalog as an Education add-on; also sold on its own on /for-companies/#engineers.
 const INHOUSE_WORKSHOP = liveItems.find((i) => i.id === "edu-inhouse-workshop")!.tiers.education.price;
 const coachYear = liveMemberOffers().find((m) => m.id === "ai-coach")!.price_12_months!;
-const mentoring = (why: string) => linkStep("mentoring", "1:1 mentoring", why, "/mentor/", OWN_PAGE_PRICE.mentoringSession, "a session", "6 sessions in a quarter cost less per session");
+// Sparring is sold inside the mentoring offer (merged 2026-12-31), so its price is in that offer's text.
+const SPARRING_MONTH = /€[\d,]+(?= a month)/.exec(offerById("mentoring-quarter").text.leader)![0];
+const mentoring = (why: string) => linkStep("mentoring", "1:1 mentoring", why, "/mentor/", offerById("mentoring-session").pays_eur, "a session", `${offerById("mentoring-quarter").price.amount} for 6 sessions in a quarter; a sparring partner on call is 2 sessions a month, ${SPARRING_MONTH} a month`);
 
 export const PROBLEMS: Problem[] = [
 	// ── a company ───────────────────────────────────────────────────────────────────────────────
@@ -121,7 +137,7 @@ export const PROBLEMS: Problem[] = [
 		match: [/\b(our|my|new|first-time|junior|engineering) (engineering )?(managers?|team leads?|leads|leaders)\b/, /\b(leadership|management) (skills?|development|training|programme?)\b/, /\b(train|upskill|develop|coach|mentor)(ing)? (our|my|the|new|\d+) /, /\b\d+ (new )?(engineering )?(managers|team leads|leads)\b/, /\b(attrition|retention|turnover)\b|\bkeep leaving\b|\b(people|engineers|leaders) (are leaving|leave|quit)\b/, /\bpromoted\b.*\b(manager|lead)/, /\bl&d\b|learning budget/, /manaže(ř|r)i|rozvoj/],
 		ask: [
 			{ q: "Are people leaving, and what reason do they give?", then: "Their manager, or no way to grow: this is the right problem. Pay: ELC cannot fix that." },
-			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from the accelerator, a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Education partnership covers three leaders." },
+			{ q: "How many managers, and how many of them are new in the role?", then: "New managers gain most from the accelerator, a peer group in the same role. For the whole bench, prepaid meetup seats cost least per person. Three leaders: a quarter of mentoring, or the Education partnership for the year." },
 			{ q: "Can each of them give two hours a week for 12 weeks?", then: "If not, the accelerator will not work now. Start with the free membership or Priority Membership." },
 			{ q: "Is the gap one skill, or having nobody to compare notes with?", then: `One skill: a Leadership Academy workshop, ${SITE}/academy/. Nobody to compare notes with: meetup seats or the accelerator. Small daily questions: Marian AI Coach, a separate service at ${eur(coachYear)} a person for 12 months.` },
 		],
@@ -130,6 +146,7 @@ export const PROBLEMS: Problem[] = [
 			presetStep("free", "Your managers use the meetups, newsletter, Slack and talks this month, with no invoice.", "free"),
 			seatStep("team-seats", "Each person you name has a prepaid seat at the monthly meetups in their city, where approval is hard to get. One payment for the yearly budget.", "for 12 months"),
 			seatStep("starter", "Each manager works through real cases with up to 12 peers in the same role.", "for one run"),
+			offerStep("mentoring-team", "Three leaders share six sessions with Marian, one goal for the quarter.", { fits: (c) => (c.people ?? 3) <= 3 }),
 			presetStep("education", "Three leaders get a mentor, Academy seats and accelerator seats for a year.", "for 12 months", { fits: (c) => (c.people ?? 3) <= 3 }),
 		],
 		start: (c) => (c.people === undefined ? 0 : c.people >= 5 ? 1 : c.people >= 3 ? 2 : 0),
@@ -149,7 +166,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "Your engineers have the skills and the process stops them from using them: that is AI adoption or a management problem, a course does not fix it.",
 		steps: [
 			seatStep("starter", "Each engineer gets a place in 12 Angry Builders, the accelerator for product builders who ship with AI and do not manage a team.", "for one run"),
-			{ ...linkStep("academy-ai", "Academy AI workshops", "Six live workshops for senior and staff engineers on their own work.", "/academy/ai-augmented", 0, ""), price: "CZK 97,000 for the first seat, the next seats cost less", fits: (c) => (c.people ?? 1) <= 12 },
+			offerStep("ai-workshops", "Six live workshops for senior and staff engineers on their own work."),
 			{
 				...linkStep("inhouse-workshop", "In-house workshop", "Two days at your office for up to 12 engineers, built on your codebase.", "/for-companies/#engineers", INHOUSE_WORKSHOP, "for 2 days"),
 				amount: (c) => INHOUSE_WORKSHOP * Math.ceil((c.people ?? 1) / 12),
@@ -165,16 +182,17 @@ export const PROBLEMS: Problem[] = [
 		says: "We need to hire top talent.",
 		match: [/\bhir(e|es|ing)\b/, /\b(open|senior|unfilled)\b.{0,30}\b(roles?|positions?|vacanc)/, /\bvacanc(y|ies)\b/, /\bcandidates?\b/, /\brecruit(ing|ment|er|ers)?\b/, /\btalent (acquisition|pipeline|pool)\b|\battract\b.{0,20}\btalent\b/, /\b(recruitment |hiring )?agenc(y|ies)\b/, /\b(find|attract|fill)\b.*\b(engineers?|developers?|roles?|cto|vp|manager)\b/, /nábor|najmout|kandidát|seniorní/],
 		ask: [
-			{ q: "How many senior roles in the next 12 months?", then: "One or two: Coffee Direct, where you pay only when someone starts. Three or more: Full-year Talent reach, because people see you all year." },
+			{ q: "How many senior roles in the next 12 months?", then: "One: Coffee Direct, where you pay only when someone starts. Two, or roles to fill this quarter: the hiring quarter with a meetup. Three or more: Full-year Talent reach, because people see you all year." },
 			{ q: "Where do you lose people: they do not reply, or they drop out after the first talk?", then: "No reply means they do not know you, so solve visibility too. Drop-out after the first talk points to the process or the pay, and ELC cannot fix that." },
 			{ q: "Are the roles in Central Europe, or open to people who live there?", then: "If not, ELC is the wrong tool. Say so." },
 		],
 		wrong_tool: "The roles are junior, or closed to people who live in Central Europe.",
 		steps: [
 			presetStep("intro-sprint", "Marian introduces people for one role, after each of them says yes.", "upfront", { url: `${SITE}/hire-engineers-czech-republic/` }),
+			presetStep("hiring-meetup", "A meetup at your office and introductions to senior people for your open roles.", "a quarter", { url: offerById("hiring-quarter").url, covers: ["visible"] }),
 			presetStep("hiring", "A meetup with your speaker, introductions through the year and a newsletter for your roles.", "for 12 months", { covers: ["visible"] }),
 		],
-		start: (c) => ((c.open_senior_roles ?? 1) >= 3 ? 1 : 0),
+		start: (c) => Math.min(c.open_senior_roles || 1, 3) - 1,
 	},
 	{
 		id: "visible",
@@ -219,14 +237,17 @@ export const PROBLEMS: Problem[] = [
 		says: "AI adoption is stuck in our teams.",
 		match: [/\bai (adoption|transformation|strategy|rollout|tools?|agents?|pilots?|enablement)\b/, /\b(copilot|cursor|claude code|chatgpt|agents?)\b/, /\badopt(ing|ion)?\b.*\bai\b/, /\b(use|using|prove|roi)\b.*\bai\b|\bai\b.*\b(roi|stuck|slow|value|prove)\b/, /zavádění ai|adopce ai/],
 		ask: [
-			{ q: "Can you show one AI workflow in production and the number it moved?", then: "No: start with the AI adoption check. Yes: the engagement can start from there." },
+			{ q: "Can you show one AI workflow in production and the number it moved?", then: "Not sure: the free 5 Levels say where you are. No: the AI adoption check. Yes: the engagement can start from there." },
 			{ q: "Who owns AI in engineering by name?", then: "Nobody: the first engagement step names an owner and sets a quarterly review." },
+			{ q: "Do your managers use AI for their own work?", then: "No: AI Managers first, because teams copy what their manager does." },
 			{ q: "What does the CFO ask about AI?", then: "That question becomes the KPI you agree at the start." },
 		],
-		wrong_tool: `You want training for individual people: that is a Leadership Academy workshop, ${SITE}/academy/.`,
+		wrong_tool: "Your teams already ship with AI and you can show the number it moved.",
 		steps: [
-			linkStep("ai-check", "AI adoption check", "One day on site and a written readout of your level and the next move.", "/ai-adoption/", OWN_PAGE_PRICE.aiCheck, "once", "credited in full against an engagement signed within 90 days"),
-			linkStep("ai-engagement", "AI adoption engagement", "An engineer works on site with your teams, one level at a time, with a KPI for each month.", "/ai-adoption/", OWN_PAGE_PRICE.aiQuarter, "a quarter", "published price for Level 3 to 4; lower levels are priced on a call"),
+			offerStep("ai-levels", "Read the five levels and find yours, with the next move for each."),
+			offerStep("ai-check", "One day on site and a written readout of your level and the next move.", { note: () => "credited in full against an engagement signed within 90 days" }),
+			offerStep("ai-managers", "Six hands-on sessions where executives and managers automate their own work."),
+			offerStep("ai-adoption", "An engineer works on site with your teams, one level at a time, with a KPI for each month.", { note: () => "published price for Level 3 to 4; lower levels are priced on a call" }),
 		],
 	},
 	{
@@ -313,7 +334,7 @@ export const PROBLEMS: Problem[] = [
 		together: true,
 		steps: [
 			linkStep("toolkit", "AI Toolkit", "Free tools and benchmarks you can use today.", "/toolkit/", 0, "free"),
-			{ ...linkStep("academy", "Leadership Academy workshop", "One leadership skill in one or two days.", "/academy/", 0, "a seat"), price: "from CZK 12,900 a seat" },
+			offerStep("course", "One leadership skill in one or two days."),
 		],
 	},
 	{
@@ -346,7 +367,7 @@ export const PROBLEMS: Problem[] = [
 		wrong_tool: "You want a guaranteed job: nobody here can give you that.",
 		together: true,
 		steps: [
-			linkStep("profile-strength", "Profile Strength", "How recruiters and AI screening read your profile, with a fix list.", "/engineering-profile-strength/", OWN_PAGE_PRICE.profileReport, "a report"),
+			linkStep("profile-strength", "Profile Strength", "How recruiters and AI screening read your profile, with a fix list.", "/engineering-profile-strength/", offerById("profile-strength").pays_eur, "a report"),
 			linkStep("candidates", "12 Angry Talents", "The accelerator for people who want a better role.", "/peer-groups/market-value/", memberPrice("circle-seat"), "a run"),
 		],
 	},
@@ -464,6 +485,7 @@ export function diagnose(input: DiagnoseInput) {
 		unknown_problem_ids: unknown,
 		context: c,
 		problems: problems.map((p) => ({ id: p.id, speaking_for: p.audience, says: p.says, ask: p.ask, wrong_tool: p.wrong_tool, steps: p.steps.map((s) => describe(s, c)) })),
+		website_choice: websiteChoice(ids),
 		start: planView(plans.start, c),
 		full: planView(plans.full, c),
 		over_budget: plans.over_budget,
@@ -475,15 +497,26 @@ export function diagnose(input: DiagnoseInput) {
 
 function describe(s: Step, c: Context) {
 	const amount = s.amount(c);
-	const price = s.price ?? (s.unit === "free" ? "€0" : `${s.from ? "from " : ""}${eur(amount)} ${s.unit}`);
+	const price = s.unit === "free" ? "€0" : `${s.from ? "from " : ""}${eur(amount)} ${s.unit}`;
 	return { key: s.key, name: s.name, why: s.why, price, note: s.note?.(c), url: s.url, preset_id: s.preset, oneoff_id: s.oneoff };
 }
 
+/** The home page's own answer for these problems: free first, one recommended. Read from the catalog, so the
+ *  advice here and the cards on the website cannot drift apart. */
+function websiteChoice(ids: string[]) {
+	const show = (id: string, title?: string) => {
+		const o = offerById(id);
+		return { id, title: title ?? o.title, name: o.name, price: `${o.price.amount} ${o.price.unit}`.trim(), url: o.url };
+	};
+	return homeGoals
+		.filter((g) => g.situations.some((s) => ids.includes(s)))
+		.map((g) => ({ goal: g.en, recommended: g.pick, cards: g.cards.map((c) => show(c.id, c.title)) }));
+}
+
 function planView(p: Plan, c: Context) {
-	const czk = p.lines.filter((l) => l.step.price).map((l) => l.step.name);
 	return {
 		total: p.total,
-		total_display: `${eur(p.total)}${czk.length ? `, plus ${czk.join(" and ")} in CZK` : ""}`,
+		total_display: eur(p.total),
 		lines: p.lines.map((l) => ({
 			...describe(l.step, c),
 			amount: l.amount,
@@ -538,7 +571,13 @@ export function renderDiagnosis(d: ReturnType<typeof diagnose>): string {
 		out.push(`Start here, ${d.start.total_display}:\n${planLines(d.start, names, d.full.lines.map((l) => l.key))}`);
 		out.push(`Full package${d.context.budget !== undefined ? ` inside ${eur(d.context.budget)}` : ""}, ${d.full.total_display}:\n${planLines(d.full, names)}`);
 	}
-	out.push(`All steps, smallest first:\n${d.problems.map((p) => `- ${names[p.id]}: ${p.steps.map((s) => `${s.name} (${s.price}, ${s.url})`).join(" → ")}`).join("\n")}`);
+	out.push(`All steps, smallest first:\n${d.problems.map((p) => `- ${names[p.id]}: ${p.steps.map((s) => `${s.name} (${[s.price, s.note, s.url].filter(Boolean).join(", ")})`).join(" → ")}`).join("\n")}`);
+	if (d.website_choice.length)
+		out.push(
+			`What the website shows for the same goal, free first:\n${d.website_choice
+				.map((w) => `- "${w.goal}": ${w.cards.map((c) => `${c.name}, ${c.price}${c.id === w.recommended ? " (recommended)" : ""}, ${c.url}`).join("; ")}`)
+				.join("\n")}\nRecommend the same one, unless their answers or numbers point to another step.`,
+		);
 	const company = d.problems.some((p) => p.speaking_for === "company");
 	const heads = [
 		company ? "Prices are list prices in EUR, excl. VAT." : "Prices are the ones published on each page; the page says if VAT is included.",

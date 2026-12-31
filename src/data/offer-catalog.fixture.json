@@ -3340,30 +3340,30 @@
           "grow",
           "engineers"
         ],
-        "pick": "inhouse-workshop",
+        "pick": "circle-seats",
         "cards": [
           {
             "id": "membership-company"
           },
           {
+            "id": "member-plus-company"
+          },
+          {
             "id": "circle-seats"
           },
           {
-            "id": "inhouse-workshop"
-          },
-          {
-            "id": "education"
+            "id": "mentoring-team"
           }
         ],
         "more": [
-          "member-plus-company",
           "ai-coach-company",
           "course",
           "builders",
-          "mentoring-team",
           "ai-workshops",
           "ai-masters",
           "mentor-in-residence",
+          "inhouse-workshop",
+          "education",
           "ai-workshops-team"
         ]
       },
@@ -3388,7 +3388,6 @@
           }
         ],
         "more": [
-          "job-listing",
           "talent-dinner"
         ]
       },
@@ -3402,7 +3401,7 @@
           "buyers",
           "conference"
         ],
-        "pick": "conference-pioneer",
+        "pick": "meetup-hosted",
         "cards": [
           {
             "id": "conference-speak"
@@ -3411,16 +3410,13 @@
             "id": "meetup-hosted"
           },
           {
-            "id": "conference-pioneer"
-          },
-          {
             "id": "visibility",
             "title": "A year in front of engineers or buyers",
             "title_cs": "Rok na očích inženýrů nebo zákazníků",
             "text": "Visibility makes engineers want to work for you. Product, €20,000, shows your product to engineering leaders.",
             "text_cs": "Díky Visibility budou inženýři chtít pracovat u vás. Product za 20 000 € ukáže váš produkt engineering leaderům.",
-            "url": "https://www.engineeringleaders.io/partner/",
-            "url_cs": "https://www.engineeringleaders.io/cs/partner/",
+            "url": "https://www.engineeringleaders.io/partner/#packages",
+            "url_cs": "https://www.engineeringleaders.io/cs/partner/#packages",
             "from": true
           }
         ],
@@ -3431,6 +3427,7 @@
           "dinner",
           "survey",
           "newsletter",
+          "conference-pioneer",
           "speaker-preparation",
           "conference-navigator",
           "product",
@@ -3487,6 +3484,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3525,6 +3526,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3566,6 +3571,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3607,6 +3616,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": "to apply"
@@ -3653,6 +3666,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": "by agreement"
@@ -3695,6 +3712,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3738,6 +3759,10 @@
         ],
         "tier": "lof",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": "upfront, €12,000 per hire"
@@ -3758,8 +3783,8 @@
         "text_cs": {
           "hire": "Coffee Direct: představení kandidátů na jednu roli. Zbytek platíte, až váš nový člověk nastoupí."
         },
-        "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
-        "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
+        "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/#coffee-direct",
+        "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/#coffee-direct",
         "stripe": []
       },
       {
@@ -3775,6 +3800,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3814,6 +3843,10 @@
         ],
         "tier": "free",
         "pays_eur": 0,
+        "charge": {
+          "amount": 0,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
@@ -3852,6 +3885,10 @@
         ],
         "tier": "a2a",
         "pays_eur": 0.09,
+        "charge": {
+          "amount": 0.09,
+          "currency": "USD"
+        },
         "price": {
           "amount": "$0.09",
           "unit": "a call"
@@ -3890,6 +3927,10 @@
         ],
         "tier": "a2a",
         "pays_eur": 0.4,
+        "charge": {
+          "amount": 0.4,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€0.40",
           "unit": "an answer"
@@ -3936,6 +3977,10 @@
         ],
         "tier": "lof",
         "pays_eur": 10,
+        "charge": {
+          "amount": 10,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€10",
           "unit": "once"
@@ -3979,6 +4024,10 @@
         ],
         "tier": "lof",
         "pays_eur": 20,
+        "charge": {
+          "amount": 20,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€20",
           "unit": "a month"
@@ -4028,6 +4077,10 @@
         ],
         "tier": "lof",
         "pays_eur": 32,
+        "charge": {
+          "amount": 32,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€32",
           "unit": "a month"
@@ -4075,6 +4128,10 @@
         ],
         "tier": "lof",
         "pays_eur": 39,
+        "charge": {
+          "amount": 39,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€39",
           "unit": "once"
@@ -4118,6 +4175,10 @@
         ],
         "tier": "lof",
         "pays_eur": 240,
+        "charge": {
+          "amount": 240,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€240",
           "unit": "a person for 12 months"
@@ -4167,6 +4228,10 @@
         ],
         "tier": "lof",
         "pays_eur": 384,
+        "charge": {
+          "amount": 384,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€384",
           "unit": "a person for 12 months"
@@ -4215,6 +4280,10 @@
         ],
         "tier": "lof",
         "pays_eur": 395,
+        "charge": {
+          "amount": 395,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€395",
           "unit": "for 60 minutes"
@@ -4241,8 +4310,8 @@
           "leader": "Pro engineering leadery. Hodina mentoringu s Marianem, jeden jasný další krok.",
           "ai": "Pro engineering leadery. Hodina mentoringu s Marianem, jeden jasný další krok."
         },
-        "url": "https://www.marian.coach/pricing/",
-        "url_cs": "https://www.marian.coach/cs/cenik/",
+        "url": "https://www.marian.coach/pricing/#pricing",
+        "url_cs": "https://www.marian.coach/cs/cenik/#pricing",
         "stripe": [
           {
             "id": "mc-single-session",
@@ -4267,6 +4336,10 @@
         ],
         "tier": "lof",
         "pays_eur": 395,
+        "charge": {
+          "amount": 395,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€395",
           "unit": "a pass"
@@ -4312,6 +4385,10 @@
         ],
         "tier": "lof",
         "pays_eur": 500,
+        "charge": {
+          "amount": 500,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€500",
           "unit": "for 30 days"
@@ -4355,9 +4432,13 @@
         ],
         "tier": "lof",
         "pays_eur": 527.93,
+        "charge": {
+          "amount": 12900,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "from 12,900 CZK",
-          "unit": "a seat"
+          "amount": "from €530",
+          "unit": "a seat (12,900 CZK)"
         },
         "price_cs": {
           "amount": "od 12 900 Kč",
@@ -4384,8 +4465,8 @@
           "grow": "Leadership školení pro vaše manažery: pošlete jednoho nebo dva na otevřený kurz s lidmi z jiných firem. Jeden den 12 900 Kč, dva dny od 27 560 Kč.",
           "engineers": "Pošlete jednoho nebo dva tech leady či staff inženýry na otevřený jednodenní kurz: výsledky místo funkcí, těžké rozhovory, vystupování."
         },
-        "url": "https://www.engineeringleaders.io/academy/",
-        "url_cs": "https://www.engineeringleaders.io/academy/cs/",
+        "url": "https://www.engineeringleaders.io/academy/#courses",
+        "url_cs": "https://www.engineeringleaders.io/academy/cs/#courses",
         "stripe": []
       },
       {
@@ -4407,6 +4488,10 @@
         ],
         "tier": "lof",
         "pays_eur": 990,
+        "charge": {
+          "amount": 990,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€990",
           "unit": "a run"
@@ -4428,8 +4513,8 @@
         "text_cs": {
           "leader": "ELC Accelerator, peer group pro CTO, heads of engineering a engineering managery. 12 lidí, 12 týdnů."
         },
-        "url": "https://www.engineeringleaders.io/peer-groups/",
-        "url_cs": "https://www.engineeringleaders.io/peer-groups/",
+        "url": "https://www.engineeringleaders.io/peer-groups/#pick",
+        "url_cs": "https://www.engineeringleaders.io/peer-groups/#pick",
         "stripe": [
           {
             "id": "peer-moms",
@@ -4464,6 +4549,10 @@
         ],
         "tier": "lof",
         "pays_eur": 990,
+        "charge": {
+          "amount": 990,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€990",
           "unit": "a run"
@@ -4512,6 +4601,10 @@
         ],
         "tier": "lof",
         "pays_eur": 990,
+        "charge": {
+          "amount": 990,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€990",
           "unit": "a seat"
@@ -4560,6 +4653,10 @@
         ],
         "tier": "lof",
         "pays_eur": 1000,
+        "charge": {
+          "amount": 1000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "from €1,000",
           "unit": "for one talk"
@@ -4605,6 +4702,10 @@
         ],
         "tier": "mid",
         "pays_eur": 1200,
+        "charge": {
+          "amount": 1200,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€1,200",
           "unit": "for one day"
@@ -4625,8 +4726,8 @@
         "text_cs": {
           "ai": "AI adoption check: jeden den u vás a písemné vyhodnocení úrovně vaší AI adopce."
         },
-        "url": "https://www.engineeringleaders.io/ai-adoption/",
-        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/",
+        "url": "https://www.engineeringleaders.io/ai-adoption/#assessment",
+        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/#assessment",
         "stripe": []
       },
       {
@@ -4648,6 +4749,10 @@
         ],
         "tier": "mid",
         "pays_eur": 1200,
+        "charge": {
+          "amount": 1200,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "from €1,200",
           "unit": "a day"
@@ -4668,8 +4773,8 @@
         "text_cs": {
           "ai": "Fractional CTO: Marian na jeden den a jedno rozhodnutí, nebo jeden den v týdnu po celé čtvrtletí za 12 000 €, aby vedl plán s vašimi lídry."
         },
-        "url": "https://www.marian.coach/fractional-cto/",
-        "url_cs": "https://www.marian.coach/cs/fractional-cto/",
+        "url": "https://www.marian.coach/fractional-cto/#pricing",
+        "url_cs": "https://www.marian.coach/cs/fractional-cto/#pricing",
         "stripe": []
       },
       {
@@ -4692,6 +4797,10 @@
         ],
         "tier": "mid",
         "pays_eur": 1975,
+        "charge": {
+          "amount": 1975,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€1,975",
           "unit": "a quarter"
@@ -4717,8 +4826,8 @@
           "leader": "Mentoring s Marianem pro jeden jasný cíl: 6 sezení, AI Coach v ceně. Nebo sparing partner na telefonu: 2 sezení za 790 € měsíčně.",
           "market-value": "6 lekcí s Marianem o vaší další roli a vašem platu."
         },
-        "url": "https://www.marian.coach/pricing/",
-        "url_cs": "https://www.marian.coach/cs/cenik/",
+        "url": "https://www.marian.coach/pricing/#pricing",
+        "url_cs": "https://www.marian.coach/cs/cenik/#pricing",
         "stripe": [
           {
             "id": "mc-first-quarter",
@@ -4747,6 +4856,10 @@
         ],
         "tier": "mid",
         "pays_eur": 2400,
+        "charge": {
+          "amount": 2400,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€2,400",
           "unit": "for one day"
@@ -4790,6 +4903,10 @@
         ],
         "tier": "mid",
         "pays_eur": 2544,
+        "charge": {
+          "amount": 2544,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€2,544",
           "unit": "a quarter"
@@ -4810,8 +4927,8 @@
         "text_cs": {
           "grow": "Šest mentoringových sezení s Marianem pro tři lídry, AI Coach k tomu. Také pro 5 a 8 lídrů."
         },
-        "url": "https://www.marian.coach/for-companies/",
-        "url_cs": "https://www.marian.coach/for-companies/",
+        "url": "https://www.marian.coach/for-companies/#team-mentoring",
+        "url_cs": "https://www.marian.coach/for-companies/#team-mentoring",
         "stripe": [
           {
             "id": "mc-team-3",
@@ -4846,9 +4963,13 @@
         ],
         "tier": "mid",
         "pays_eur": 2619.19,
+        "charge": {
+          "amount": 64000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "64,000 CZK",
-          "unit": "a seat, you pay"
+          "amount": "€2,620",
+          "unit": "a seat, you pay (64,000 CZK)"
         },
         "price_cs": {
           "amount": "64 000 Kč",
@@ -4866,8 +4987,8 @@
         "text_cs": {
           "leader": "AI workshopy a školení Akademie, naživo a na vašich úkolech: AI-Augmented pro inženýry, AI Managers pro manažery a vedení, AI Masters pro AI experty."
         },
-        "url": "https://www.engineeringleaders.io/academy/",
-        "url_cs": "https://www.engineeringleaders.io/academy/cs/",
+        "url": "https://www.engineeringleaders.io/academy/#ai-program",
+        "url_cs": "https://www.engineeringleaders.io/academy/cs/#ai-program",
         "stripe": [
           {
             "id": "academy-ai-managers",
@@ -4894,6 +5015,10 @@
         ],
         "tier": "mid",
         "pays_eur": 2970,
+        "charge": {
+          "amount": 990,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€990",
           "unit": "a seat, €2,970 for 3 seats"
@@ -4947,6 +5072,10 @@
         ],
         "tier": "mid",
         "pays_eur": 3000,
+        "charge": {
+          "amount": 3000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "from €3,000",
           "unit": "for one night"
@@ -4988,6 +5117,10 @@
         ],
         "tier": "mid",
         "pays_eur": 3000,
+        "charge": {
+          "amount": 3000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€3,000",
           "unit": "for one episode"
@@ -5031,6 +5164,10 @@
         ],
         "tier": "mid",
         "pays_eur": 3900,
+        "charge": {
+          "amount": 3900,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€3,900",
           "unit": "once"
@@ -5074,9 +5211,14 @@
         ],
         "tier": "mid",
         "pays_eur": 3969.72,
+        "charge": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
+        "availability": "PreOrder",
         "price": {
-          "amount": "97,000 CZK",
-          "unit": "for the first seat"
+          "amount": "€3,970",
+          "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
           "amount": "97 000 Kč",
@@ -5116,9 +5258,14 @@
         ],
         "tier": "mid",
         "pays_eur": 3969.72,
+        "charge": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
+        "availability": "PreOrder",
         "price": {
-          "amount": "97,000 CZK",
-          "unit": "for the first seat"
+          "amount": "€3,970",
+          "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
           "amount": "97 000 Kč",
@@ -5159,9 +5306,13 @@
         ],
         "tier": "mid",
         "pays_eur": 3969.72,
+        "charge": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "97,000 CZK",
-          "unit": "for the first seat"
+          "amount": "€3,970",
+          "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
           "amount": "97 000 Kč",
@@ -5201,6 +5352,10 @@
         ],
         "tier": "mid",
         "pays_eur": 4000,
+        "charge": {
+          "amount": 4000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "a month, one day a week"
@@ -5245,6 +5400,10 @@
         ],
         "tier": "mid",
         "pays_eur": 4000,
+        "charge": {
+          "amount": 4000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one evening, plus €12,000 per hire"
@@ -5289,6 +5448,10 @@
         ],
         "tier": "mid",
         "pays_eur": 4000,
+        "charge": {
+          "amount": 4000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one table"
@@ -5330,6 +5493,10 @@
         ],
         "tier": "mid",
         "pays_eur": 4000,
+        "charge": {
+          "amount": 4000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one survey"
@@ -5371,6 +5538,10 @@
         ],
         "tier": "mid",
         "pays_eur": 4096,
+        "charge": {
+          "amount": 4096,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,096",
           "unit": "for 2 days"
@@ -5395,8 +5566,8 @@
           "grow": "In-house leadership workshop u vás, jen váš tým, do 12 lidí. Při hodnocení pod 9 z 10 neplatíte.",
           "engineers": "Přijedeme k vám a školíme jen váš tým: až 12 inženýrů, nad vaším kódem."
         },
-        "url": "https://www.engineeringleaders.io/for-companies/",
-        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/",
+        "url": "https://www.engineeringleaders.io/for-companies/#inhouse-workshop",
+        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/#inhouse-workshop",
         "stripe": []
       },
       {
@@ -5416,6 +5587,10 @@
         ],
         "tier": "mid",
         "pays_eur": 5000,
+        "charge": {
+          "amount": 5000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€5,000",
           "unit": "for one send"
@@ -5462,6 +5637,10 @@
         ],
         "tier": "mid",
         "pays_eur": 5000,
+        "charge": {
+          "amount": 5000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€5,000",
           "unit": "for one conference"
@@ -5482,8 +5661,8 @@
         "text_cs": {
           "conference": "Pioneer partner: 2 vstupenky, spotlight v newsletteru, vaše logo."
         },
-        "url": "https://www.elc-conference.io/partner/",
-        "url_cs": "https://www.elc-conference.io/partner/",
+        "url": "https://www.elc-conference.io/partner/#build",
+        "url_cs": "https://www.elc-conference.io/partner/#build",
         "stripe": []
       },
       {
@@ -5504,6 +5683,10 @@
         ],
         "tier": "mid",
         "pays_eur": 6500,
+        "charge": {
+          "amount": 6500,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€6,500",
           "unit": "for one speaker"
@@ -5546,6 +5729,10 @@
         ],
         "tier": "mid",
         "pays_eur": 8000,
+        "charge": {
+          "amount": 8000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€8,000",
           "unit": "a quarter, plus €12,000 per hire"
@@ -5566,8 +5753,8 @@
         "text_cs": {
           "hire": "Meetup u vás a představení senior lidí na vaše otevřené role."
         },
-        "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
-        "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
+        "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/#hiring-meetup",
+        "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/#hiring-meetup",
         "stripe": []
       },
       {
@@ -5588,6 +5775,10 @@
         ],
         "tier": "high",
         "pays_eur": 12000,
+        "charge": {
+          "amount": 12000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€12,000",
           "unit": "for one conference"
@@ -5608,8 +5799,8 @@
         "text_cs": {
           "conference": "Navigator partner: konferenční partnerství pro nábor."
         },
-        "url": "https://www.elc-conference.io/partner/",
-        "url_cs": "https://www.elc-conference.io/partner/",
+        "url": "https://www.elc-conference.io/partner/#build",
+        "url_cs": "https://www.elc-conference.io/partner/#build",
         "stripe": []
       },
       {
@@ -5632,6 +5823,10 @@
         ],
         "tier": "high",
         "pays_eur": 14000,
+        "charge": {
+          "amount": 14000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€14,000",
           "unit": "for 12 months, €12,000 per hire"
@@ -5675,6 +5870,10 @@
         ],
         "tier": "high",
         "pays_eur": 14000,
+        "charge": {
+          "amount": 14000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€14,000",
           "unit": "for 12 months"
@@ -5719,6 +5918,10 @@
         ],
         "tier": "high",
         "pays_eur": 15000,
+        "charge": {
+          "amount": 15000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€15,000",
           "unit": "for 12 months"
@@ -5762,6 +5965,10 @@
         ],
         "tier": "high",
         "pays_eur": 20000,
+        "charge": {
+          "amount": 20000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€20,000",
           "unit": "for 12 months"
@@ -5804,6 +6011,10 @@
         ],
         "tier": "high",
         "pays_eur": 20000,
+        "charge": {
+          "amount": 20000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€20,000",
           "unit": "for one conference"
@@ -5824,8 +6035,8 @@
         "text_cs": {
           "conference": "Luminary partner: 10 vstupenek, večeře speakerů a afterparty pod vaším jménem."
         },
-        "url": "https://www.elc-conference.io/partner/",
-        "url_cs": "https://www.elc-conference.io/partner/",
+        "url": "https://www.elc-conference.io/partner/#build",
+        "url_cs": "https://www.elc-conference.io/partner/#build",
         "stripe": []
       },
       {
@@ -5845,6 +6056,10 @@
         ],
         "tier": "high",
         "pays_eur": 25000,
+        "charge": {
+          "amount": 25000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€25,000",
           "unit": "a quarter"
@@ -5865,8 +6080,8 @@
         "text_cs": {
           "ai": "AI adoption engagement: inženýr u vás s vašimi týmy na jeden kvartál."
         },
-        "url": "https://www.engineeringleaders.io/ai-adoption/",
-        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/",
+        "url": "https://www.engineeringleaders.io/ai-adoption/#level-4",
+        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/#level-4",
         "stripe": []
       },
       {
@@ -5888,6 +6103,10 @@
         ],
         "tier": "high",
         "pays_eur": 25900,
+        "charge": {
+          "amount": 25900,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€25,900",
           "unit": "once"
@@ -5931,9 +6150,14 @@
         ],
         "tier": "high",
         "pays_eur": 31430.33,
+        "charge": {
+          "amount": 768000,
+          "currency": "CZK"
+        },
+        "availability": "PreOrder",
         "price": {
-          "amount": "768,000 CZK",
-          "unit": "for 12 seats"
+          "amount": "€31,440",
+          "unit": "for 12 seats (768,000 CZK)"
         },
         "price_cs": {
           "amount": "768 000 Kč",
@@ -5973,9 +6197,13 @@
         ],
         "tier": "high",
         "pays_eur": 46654.39,
+        "charge": {
+          "amount": 1140000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "1,140,000 CZK",
-          "unit": "a quarter"
+          "amount": "€46,660",
+          "unit": "a quarter (1,140,000 CZK)"
         },
         "price_cs": {
           "amount": "1 140 000 Kč",
@@ -6017,6 +6245,10 @@
         ],
         "tier": "high",
         "pays_eur": 46900,
+        "charge": {
+          "amount": 46900,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€46,900",
           "unit": "for 12 months"

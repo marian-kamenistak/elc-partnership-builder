@@ -151,8 +151,29 @@ export const conferencePrice = (id: string): number => {
 	if (price === undefined) throw new Error(`catalog has no conference price for ${id}`);
 	return price;
 };
-/** The situations of catalog.yaml `offering`, for the check that diagnose.ts asks about the same ones. */
-export const offeringSituations = (raw as unknown as { offering: { situations: { id: string; goal: string; en: string }[] } }).offering.situations;
+/** catalog.yaml `offering`: what the website and its home page wizard show. */
+export type Offer = {
+	id: string;
+	name: string;
+	title: string;
+	pays_eur: number;
+	/** What the buyer is charged, in the currency of the payment page. */
+	charge?: { amount: number; currency: string };
+	/** PreOrder: the next run has no date yet. */
+	availability?: string;
+	price: { amount: string; unit: string };
+	text: Record<string, string>;
+	url: string;
+};
+export type HomeGoal = { id: string; en: string; situations: string[]; pick: string; cards: { id: string; title?: string }[]; more: string[] };
+const offering = (raw as unknown as { offering: { situations: { id: string; goal: string; en: string }[]; home: HomeGoal[]; offers: Offer[] } }).offering;
+export const offeringSituations = offering.situations;
+export const homeGoals = offering.home;
+export const offerById = (id: string): Offer => {
+	const o = offering.offers.find((x) => x.id === id);
+	if (!o) throw new Error(`catalog has no offer ${id}`);
+	return o;
+};
 
 export const presets: Preset[] = catalog.presets.filter((p) => PRESET_IDS.includes(p.id));
 export const routing = catalog.routing;
