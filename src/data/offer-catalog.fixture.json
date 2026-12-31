@@ -2940,6 +2940,7 @@
     }
   ],
   "offering": {
+    "czk_per_eur": 25,
     "tiers": [
       {
         "id": "free",
@@ -3361,7 +3362,7 @@
             "title": "A year in front of engineers or buyers",
             "title_cs": "Rok na očích inženýrů nebo zákazníků",
             "text": "Visibility makes engineers want to work for you. Product, €20,000, shows your product to engineering leaders.",
-            "text_cs": "Díky Visibility budou inženýři chtít pracovat u vás. Product za 20 000 € ukáže váš produkt engineering leaderům.",
+            "text_cs": "Díky Visibility budou inženýři chtít pracovat u vás. Product za 500 000 Kč ukáže váš produkt engineering leaderům.",
             "url": "https://www.engineeringleaders.io/partner/#packages",
             "url_cs": "https://www.engineeringleaders.io/cs/partner/#packages",
             "from": true
@@ -3435,12 +3436,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3477,12 +3482,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3522,12 +3531,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3567,12 +3580,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": "to apply"
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": "za přihlášku"
         },
         "goals": [
@@ -3617,12 +3634,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": "by agreement"
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": "po domluvě"
         },
         "goals": [
@@ -3663,12 +3684,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3710,13 +3735,17 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": "upfront, €12,000 per hire"
         },
         "price_cs": {
-          "amount": "0 €",
-          "unit": "předem, 12 000 € za nástup"
+          "amount": "0 Kč",
+          "unit": "předem, 300 000 Kč za nástup"
         },
         "goals": [
           "hire"
@@ -3751,12 +3780,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3794,12 +3827,16 @@
           "amount": 0,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 0,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0",
           "unit": ""
         },
         "price_cs": {
-          "amount": "0 €",
+          "amount": "0 Kč",
           "unit": ""
         },
         "goals": [
@@ -3833,6 +3870,10 @@
         "tier": "a2a",
         "pays_eur": 0.09,
         "charge": {
+          "amount": 0.09,
+          "currency": "USD"
+        },
+        "charge_cs": {
           "amount": 0.09,
           "currency": "USD"
         },
@@ -3878,12 +3919,16 @@
           "amount": 0.4,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 10,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€0.40",
           "unit": "an answer"
         },
         "price_cs": {
-          "amount": "0,40 €",
+          "amount": "10 Kč",
           "unit": "za odpověď"
         },
         "goals": [
@@ -3896,7 +3941,7 @@
           "agents": "AI Coach answers over A2A with a prepaid key, €20 for 50 answers."
         },
         "text_cs": {
-          "agents": "Odpovědi AI Coach přes A2A s předplaceným klíčem, 20 € za 50 odpovědí."
+          "agents": "Odpovědi AI Coach přes A2A s předplaceným klíčem, 500 Kč za 50 odpovědí."
         },
         "url": "https://www.marian.coach/ai-coach/",
         "url_cs": "https://www.marian.coach/cs/ai-coach/",
@@ -3928,13 +3973,17 @@
           "amount": 10,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 10,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€10",
           "unit": "once"
         },
         "price_cs": {
-          "amount": "10 €",
-          "unit": "jednou"
+          "amount": "250 Kč",
+          "unit": "jednou (10 €)"
         },
         "goals": [
           "market-value"
@@ -3975,12 +4024,16 @@
           "amount": 20,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 500,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€20",
           "unit": "a month"
         },
         "price_cs": {
-          "amount": "20 €",
+          "amount": "500 Kč",
           "unit": "měsíčně"
         },
         "goals": [
@@ -4028,12 +4081,16 @@
           "amount": 32,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 800,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€32",
           "unit": "a month"
         },
         "price_cs": {
-          "amount": "32 €",
+          "amount": "800 Kč",
           "unit": "měsíčně"
         },
         "goals": [
@@ -4079,13 +4136,17 @@
           "amount": 39,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 39,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€39",
           "unit": "once"
         },
         "price_cs": {
-          "amount": "39 €",
-          "unit": "jednou"
+          "amount": "975 Kč",
+          "unit": "jednou (39 €)"
         },
         "goals": [
           "market-value"
@@ -4126,12 +4187,16 @@
           "amount": 240,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 6000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€240",
           "unit": "a person for 12 months"
         },
         "price_cs": {
-          "amount": "240 €",
+          "amount": "6 000 Kč",
           "unit": "za osobu na 12 měsíců"
         },
         "goals": [
@@ -4179,12 +4244,16 @@
           "amount": 384,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 9600,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€384",
           "unit": "a person for 12 months"
         },
         "price_cs": {
-          "amount": "384 €",
+          "amount": "9 600 Kč",
           "unit": "za osobu na 12 měsíců"
         },
         "goals": [
@@ -4231,13 +4300,17 @@
           "amount": 395,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 395,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€395",
           "unit": "for 60 minutes"
         },
         "price_cs": {
-          "amount": "395 €",
-          "unit": "za 60 minut"
+          "amount": "9 875 Kč",
+          "unit": "za 60 minut (395 €)"
         },
         "goals": [
           "leader",
@@ -4287,12 +4360,16 @@
           "amount": 395,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 9875,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€395",
           "unit": "a pass"
         },
         "price_cs": {
-          "amount": "395 €",
+          "amount": "9 875 Kč",
           "unit": "za vstupenku"
         },
         "goals": [
@@ -4333,13 +4410,17 @@
           "academy"
         ],
         "tier": "lof",
-        "pays_eur": 527.93,
+        "pays_eur": 516,
         "charge": {
           "amount": 12900,
           "currency": "CZK"
         },
+        "charge_cs": {
+          "amount": 12900,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "from €530",
+          "amount": "from €520",
           "unit": "a seat (12,900 CZK)"
         },
         "price_cs": {
@@ -4394,12 +4475,16 @@
           "amount": 990,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 24750,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€990",
           "unit": "a run"
         },
         "price_cs": {
-          "amount": "990 €",
+          "amount": "24 750 Kč",
           "unit": "za běh"
         },
         "goals": [
@@ -4455,12 +4540,16 @@
           "amount": 990,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 24750,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€990",
           "unit": "a run"
         },
         "price_cs": {
-          "amount": "990 €",
+          "amount": "24 750 Kč",
           "unit": "za běh"
         },
         "goals": [
@@ -4507,12 +4596,16 @@
           "amount": 990,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 24750,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€990",
           "unit": "a seat"
         },
         "price_cs": {
-          "amount": "990 €",
+          "amount": "24 750 Kč",
           "unit": "za místo"
         },
         "goals": [
@@ -4559,12 +4652,16 @@
           "amount": 1000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 25000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "from €1,000",
           "unit": "for one talk"
         },
         "price_cs": {
-          "amount": "od 1 000 €",
+          "amount": "od 25 000 Kč",
           "unit": "za jednu přednášku"
         },
         "goals": [
@@ -4580,7 +4677,7 @@
           "buyers": "Your engineer tells a real story on stage. No sales pitch."
         },
         "text_cs": {
-          "visible": "Speaker programme: jedna přednáška na meetupu. S koučinkem až 3 300 €.",
+          "visible": "Speaker programme: jedna přednáška na meetupu. S koučinkem až 82 500 Kč.",
           "buyers": "Váš inženýr vypráví na pódiu skutečný příběh. Bez prodejní řeči."
         },
         "url": "https://www.engineeringleaders.io/reach/speaker-program/",
@@ -4608,12 +4705,16 @@
           "amount": 1200,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 30000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€1,200",
           "unit": "for one day"
         },
         "price_cs": {
-          "amount": "1 200 €",
+          "amount": "30 000 Kč",
           "unit": "za jeden den"
         },
         "goals": [
@@ -4655,13 +4756,17 @@
           "amount": 1200,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 1200,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "from €1,200",
           "unit": "a day"
         },
         "price_cs": {
-          "amount": "od 1 200 €",
-          "unit": "za den"
+          "amount": "od 30 000 Kč",
+          "unit": "za den (1 200 €)"
         },
         "goals": [
           "ai"
@@ -4673,7 +4778,7 @@
           "ai": "Fractional CTO: Marian for one day and one decision, or one day a week for a quarter, €12,000, to run the plan with your leaders."
         },
         "text_cs": {
-          "ai": "Fractional CTO: Marian na jeden den a jedno rozhodnutí, nebo jeden den v týdnu po celé čtvrtletí za 12 000 €, aby vedl plán s vašimi lídry."
+          "ai": "Fractional CTO: Marian na jeden den a jedno rozhodnutí, nebo jeden den v týdnu po celé čtvrtletí za 300 000 Kč, aby vedl plán s vašimi lídry."
         },
         "url": "https://www.marian.coach/fractional-cto/#pricing",
         "url_cs": "https://www.marian.coach/cs/fractional-cto/#pricing",
@@ -4703,13 +4808,17 @@
           "amount": 1975,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 1975,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€1,975",
           "unit": "a quarter"
         },
         "price_cs": {
-          "amount": "1 975 €",
-          "unit": "za čtvrtletí"
+          "amount": "49 375 Kč",
+          "unit": "za čtvrtletí (1 975 €)"
         },
         "goals": [
           "leader",
@@ -4725,7 +4834,7 @@
           "market-value": "6 sessions with Marian on your next role and your pay."
         },
         "text_cs": {
-          "leader": "Mentoring s Marianem pro jeden jasný cíl: 6 sezení, AI Coach v ceně. Nebo sparing partner na telefonu: 2 sezení za 790 € měsíčně.",
+          "leader": "Mentoring s Marianem pro jeden jasný cíl: 6 sezení, AI Coach v ceně. Nebo sparing partner na telefonu: 2 sezení za 19 750 Kč (790 €) měsíčně.",
           "market-value": "6 lekcí s Marianem o vaší další roli a vašem platu."
         },
         "url": "https://www.marian.coach/pricing/#pricing",
@@ -4762,12 +4871,16 @@
           "amount": 2400,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 60000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€2,400",
           "unit": "for one day"
         },
         "price_cs": {
-          "amount": "2 400 €",
+          "amount": "60 000 Kč",
           "unit": "za jeden den"
         },
         "goals": [
@@ -4780,7 +4893,7 @@
           "ai": "SAP AI workshop for up to 12 people, on your own code. Up to 50 people €3,900."
         },
         "text_cs": {
-          "ai": "SAP AI workshop až pro 12 lidí, nad vlastním kódem. Až 50 lidí 3 900 €."
+          "ai": "SAP AI workshop až pro 12 lidí, nad vlastním kódem. Až 50 lidí 97 500 Kč."
         },
         "url": "https://www.engineeringleaders.io/academy/ai-for-sap-teams",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-for-sap-teams",
@@ -4809,13 +4922,17 @@
           "amount": 2544,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 2544,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€2,544",
           "unit": "a quarter"
         },
         "price_cs": {
-          "amount": "2 544 €",
-          "unit": "za čtvrtletí"
+          "amount": "63 600 Kč",
+          "unit": "za čtvrtletí (2 544 €)"
         },
         "goals": [
           "grow"
@@ -4864,13 +4981,17 @@
           "academy"
         ],
         "tier": "mid",
-        "pays_eur": 2619.19,
+        "pays_eur": 2560,
         "charge": {
           "amount": 64000,
           "currency": "CZK"
         },
+        "charge_cs": {
+          "amount": 64000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "€2,620",
+          "amount": "€2,560",
           "unit": "a seat, you pay (64,000 CZK)"
         },
         "price_cs": {
@@ -4921,13 +5042,17 @@
           "amount": 990,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 24750,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€990",
           "unit": "a seat, €2,970 for 3 seats"
         },
         "price_cs": {
-          "amount": "990 €",
-          "unit": "za místo, 2 970 € za 3 místa"
+          "amount": "24 750 Kč",
+          "unit": "za místo, 74 250 Kč za 3 místa"
         },
         "goals": [
           "grow"
@@ -4978,12 +5103,16 @@
           "amount": 3000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 75000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "from €3,000",
           "unit": "for one night"
         },
         "price_cs": {
-          "amount": "od 3 000 €",
+          "amount": "od 75 000 Kč",
           "unit": "za jeden večer"
         },
         "goals": [
@@ -5023,12 +5152,16 @@
           "amount": 3000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 75000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€3,000",
           "unit": "for one episode"
         },
         "price_cs": {
-          "amount": "3 000 €",
+          "amount": "75 000 Kč",
           "unit": "za jednu epizodu"
         },
         "goals": [
@@ -5045,53 +5178,6 @@
         },
         "url": "https://www.engineeringleaders.io/reach/#podcast-episode",
         "url_cs": "https://www.engineeringleaders.io/cs/reach/#podcast-episode",
-        "stripe": []
-      },
-      {
-        "id": "launch-audit",
-        "name": "Launch Audit",
-        "name_cs": "Launch Audit",
-        "title": "Is your new city ready for a tech community?",
-        "title_cs": "Je vaše nové město připravené na tech komunitu?",
-        "tags": [
-          "One-off",
-          "4 cities so far"
-        ],
-        "tags_cs": [
-          "Jednorázově",
-          "Zatím 4 města"
-        ],
-        "categories": [
-          "event"
-        ],
-        "tier": "mid",
-        "pays_eur": 3900,
-        "charge": {
-          "amount": 3900,
-          "currency": "EUR"
-        },
-        "price": {
-          "amount": "€3,900",
-          "unit": "once"
-        },
-        "price_cs": {
-          "amount": "3 900 €",
-          "unit": "jednou"
-        },
-        "goals": [
-          "new-city"
-        ],
-        "situations": [
-          "new-city"
-        ],
-        "text": {
-          "new-city": "Launch Audit: a readiness check and a 90-day plan."
-        },
-        "text_cs": {
-          "new-city": "Launch Audit: kontrola připravenosti a plán na 90 dní."
-        },
-        "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
-        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
         "stripe": []
       },
       {
@@ -5112,14 +5198,18 @@
           "academy"
         ],
         "tier": "mid",
-        "pays_eur": 3969.72,
+        "pays_eur": 3880,
         "charge": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
+        "charge_cs": {
           "amount": 97000,
           "currency": "CZK"
         },
         "availability": "PreOrder",
         "price": {
-          "amount": "€3,970",
+          "amount": "€3,880",
           "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
@@ -5159,14 +5249,18 @@
           "academy"
         ],
         "tier": "mid",
-        "pays_eur": 3969.72,
+        "pays_eur": 3880,
         "charge": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
+        "charge_cs": {
           "amount": 97000,
           "currency": "CZK"
         },
         "availability": "PreOrder",
         "price": {
-          "amount": "€3,970",
+          "amount": "€3,880",
           "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
@@ -5207,13 +5301,17 @@
           "academy"
         ],
         "tier": "mid",
-        "pays_eur": 3969.72,
+        "pays_eur": 3880,
         "charge": {
           "amount": 97000,
           "currency": "CZK"
         },
+        "charge_cs": {
+          "amount": 97000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "€3,970",
+          "amount": "€3,880",
           "unit": "for the first seat (97,000 CZK)"
         },
         "price_cs": {
@@ -5234,6 +5332,57 @@
         },
         "url": "https://www.engineeringleaders.io/academy/ai-managers",
         "url_cs": "https://www.engineeringleaders.io/academy/cs/ai-managers",
+        "stripe": []
+      },
+      {
+        "id": "launch-audit",
+        "name": "Launch Audit",
+        "name_cs": "Launch Audit",
+        "title": "Is your new city ready for a tech community?",
+        "title_cs": "Je vaše nové město připravené na tech komunitu?",
+        "tags": [
+          "One-off",
+          "4 cities so far"
+        ],
+        "tags_cs": [
+          "Jednorázově",
+          "Zatím 4 města"
+        ],
+        "categories": [
+          "event"
+        ],
+        "tier": "mid",
+        "pays_eur": 3900,
+        "charge": {
+          "amount": 3900,
+          "currency": "EUR"
+        },
+        "charge_cs": {
+          "amount": 97500,
+          "currency": "CZK"
+        },
+        "price": {
+          "amount": "€3,900",
+          "unit": "once"
+        },
+        "price_cs": {
+          "amount": "97 500 Kč",
+          "unit": "jednou"
+        },
+        "goals": [
+          "new-city"
+        ],
+        "situations": [
+          "new-city"
+        ],
+        "text": {
+          "new-city": "Launch Audit: a readiness check and a 90-day plan."
+        },
+        "text_cs": {
+          "new-city": "Launch Audit: kontrola připravenosti a plán na 90 dní."
+        },
+        "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
+        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
         "stripe": []
       },
       {
@@ -5258,13 +5407,17 @@
           "amount": 4000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 4000,
+          "currency": "EUR"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "a month, one day a week"
         },
         "price_cs": {
-          "amount": "4 000 €",
-          "unit": "měsíčně, jeden den v týdnu"
+          "amount": "100 000 Kč",
+          "unit": "měsíčně, jeden den v týdnu (4 000 €)"
         },
         "goals": [
           "grow"
@@ -5306,13 +5459,17 @@
           "amount": 4000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 100000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one evening, plus €12,000 per hire"
         },
         "price_cs": {
-          "amount": "4 000 €",
-          "unit": "za jeden večer, plus 12 000 € za nástup"
+          "amount": "100 000 Kč",
+          "unit": "za jeden večer, plus 300 000 Kč za nástup"
         },
         "goals": [
           "hire"
@@ -5354,12 +5511,16 @@
           "amount": 4000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 100000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one table"
         },
         "price_cs": {
-          "amount": "4 000 €",
+          "amount": "100 000 Kč",
           "unit": "za jeden stůl"
         },
         "goals": [
@@ -5399,12 +5560,16 @@
           "amount": 4000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 100000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€4,000",
           "unit": "for one survey"
         },
         "price_cs": {
-          "amount": "4 000 €",
+          "amount": "100 000 Kč",
           "unit": "za jeden průzkum"
         },
         "goals": [
@@ -5444,12 +5609,16 @@
           "amount": 4096,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 102400,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€4,096",
           "unit": "for 2 days"
         },
         "price_cs": {
-          "amount": "4 096 €",
+          "amount": "102 400 Kč",
           "unit": "za 2 dny"
         },
         "goals": [
@@ -5493,12 +5662,16 @@
           "amount": 5000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 125000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€5,000",
           "unit": "for one send"
         },
         "price_cs": {
-          "amount": "5 000 €",
+          "amount": "125 000 Kč",
           "unit": "za jedno odeslání"
         },
         "goals": [
@@ -5543,12 +5716,16 @@
           "amount": 5000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 125000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€5,000",
           "unit": "for one conference"
         },
         "price_cs": {
-          "amount": "5 000 €",
+          "amount": "125 000 Kč",
           "unit": "za jednu konferenci"
         },
         "goals": [
@@ -5589,12 +5766,16 @@
           "amount": 6500,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 162500,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€6,500",
           "unit": "for one speaker"
         },
         "price_cs": {
-          "amount": "6 500 €",
+          "amount": "162 500 Kč",
           "unit": "za jednoho řečníka"
         },
         "goals": [
@@ -5635,13 +5816,17 @@
           "amount": 8000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 200000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€8,000",
           "unit": "a quarter, plus €12,000 per hire"
         },
         "price_cs": {
-          "amount": "8 000 €",
-          "unit": "za čtvrtletí, plus 12 000 € za nástup"
+          "amount": "200 000 Kč",
+          "unit": "za čtvrtletí, plus 300 000 Kč za nástup"
         },
         "goals": [
           "hire"
@@ -5681,12 +5866,16 @@
           "amount": 12000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 300000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€12,000",
           "unit": "for one conference"
         },
         "price_cs": {
-          "amount": "12 000 €",
+          "amount": "300 000 Kč",
           "unit": "za jednu konferenci"
         },
         "goals": [
@@ -5729,13 +5918,17 @@
           "amount": 14000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 350000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€14,000",
           "unit": "for 12 months, €12,000 per hire"
         },
         "price_cs": {
-          "amount": "14 000 €",
-          "unit": "na 12 měsíců, 12 000 € za nástup"
+          "amount": "350 000 Kč",
+          "unit": "na 12 měsíců, 300 000 Kč za nástup"
         },
         "goals": [
           "hire"
@@ -5776,12 +5969,16 @@
           "amount": 14000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 350000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€14,000",
           "unit": "for 12 months"
         },
         "price_cs": {
-          "amount": "14 000 €",
+          "amount": "350 000 Kč",
           "unit": "na 12 měsíců"
         },
         "goals": [
@@ -5824,12 +6021,16 @@
           "amount": 15000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 375000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€15,000",
           "unit": "for 12 months"
         },
         "price_cs": {
-          "amount": "15 000 €",
+          "amount": "375 000 Kč",
           "unit": "na 12 měsíců"
         },
         "goals": [
@@ -5842,7 +6043,7 @@
           "grow": "Education partnership: mentoring, Academy training seats and ELC Accelerator seats in one package. One more leader €5,000."
         },
         "text_cs": {
-          "grow": "Education partnership: mentoring, místa na školeních Akademie a v ELC Accelerator v jednom balíčku. Další lídr 5 000 €."
+          "grow": "Education partnership: mentoring, místa na školeních Akademie a v ELC Accelerator v jednom balíčku. Další lídr 125 000 Kč."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/education/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/education/",
@@ -5871,12 +6072,16 @@
           "amount": 20000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 500000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€20,000",
           "unit": "for 12 months"
         },
         "price_cs": {
-          "amount": "20 000 €",
+          "amount": "500 000 Kč",
           "unit": "na 12 měsíců"
         },
         "goals": [
@@ -5889,7 +6094,7 @@
           "buyers": "Product: dinner, meetup and speaker slots. Category exclusivity +€12,000."
         },
         "text_cs": {
-          "buyers": "Product: večeře, meetup a místa pro speakery. Exkluzivita kategorie +12 000 €."
+          "buyers": "Product: večeře, meetup a místa pro speakery. Exkluzivita kategorie +300 000 Kč."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/product/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/product/",
@@ -5917,12 +6122,16 @@
           "amount": 20000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 500000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€20,000",
           "unit": "for one conference"
         },
         "price_cs": {
-          "amount": "20 000 €",
+          "amount": "500 000 Kč",
           "unit": "za jednu konferenci"
         },
         "goals": [
@@ -5962,12 +6171,16 @@
           "amount": 25000,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 625000,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€25,000",
           "unit": "a quarter"
         },
         "price_cs": {
-          "amount": "25 000 €",
+          "amount": "625 000 Kč",
           "unit": "za čtvrtletí"
         },
         "goals": [
@@ -6009,12 +6222,16 @@
           "amount": 25900,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 647500,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€25,900",
           "unit": "once"
         },
         "price_cs": {
-          "amount": "25 900 €",
+          "amount": "647 500 Kč",
           "unit": "jednou"
         },
         "goals": [
@@ -6051,14 +6268,18 @@
           "academy"
         ],
         "tier": "high",
-        "pays_eur": 31430.33,
+        "pays_eur": 30720,
         "charge": {
+          "amount": 768000,
+          "currency": "CZK"
+        },
+        "charge_cs": {
           "amount": 768000,
           "currency": "CZK"
         },
         "availability": "PreOrder",
         "price": {
-          "amount": "€31,440",
+          "amount": "€30,720",
           "unit": "for 12 seats (768,000 CZK)"
         },
         "price_cs": {
@@ -6098,13 +6319,17 @@
           "mentoring"
         ],
         "tier": "high",
-        "pays_eur": 46654.39,
+        "pays_eur": 45600,
         "charge": {
           "amount": 1140000,
           "currency": "CZK"
         },
+        "charge_cs": {
+          "amount": 1140000,
+          "currency": "CZK"
+        },
         "price": {
-          "amount": "€46,660",
+          "amount": "€45,600",
           "unit": "a quarter (1,140,000 CZK)"
         },
         "price_cs": {
@@ -6151,12 +6376,16 @@
           "amount": 46900,
           "currency": "EUR"
         },
+        "charge_cs": {
+          "amount": 1172500,
+          "currency": "CZK"
+        },
         "price": {
           "amount": "€46,900",
           "unit": "for 12 months"
         },
         "price_cs": {
-          "amount": "46 900 €",
+          "amount": "1 172 500 Kč",
           "unit": "na 12 měsíců"
         },
         "goals": [

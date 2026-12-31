@@ -8,7 +8,7 @@
  * talks. Text that matches no problem returns the list, never a guess.
  */
 import { SITE } from "../content";
-import { conferencePrice, defaultBasket, eur, hireFee, homeGoals, liveItems, liveMemberOffers, offerById, oneoffById, presetById, resolveBasket } from "./catalog";
+import { conferencePrice, CROWNS_RULE, defaultBasket, eur, hireFee, homeGoals, liveItems, liveMemberOffers, offerById, oneoffById, presetById, resolveBasket } from "./catalog";
 import { PROOF, safeguards, TOPICS, type Topic } from "./proof";
 import { isSeatPriced, priceSeats, seatSpecFor } from "./seats";
 
@@ -580,7 +580,7 @@ export function renderDiagnosis(d: ReturnType<typeof diagnose>): string {
 		);
 	const company = d.problems.some((p) => p.speaking_for === "company");
 	const heads = [
-		company ? "Prices are list prices in EUR, excl. VAT." : "Prices are the ones published on each page; the page says if VAT is included.",
+		company ? `Prices are list prices in EUR, excl. VAT. ${CROWNS_RULE}` : "Prices are the ones published on each page; the page says if VAT is included.",
 		"The totals add different periods (a year, a quarter, once): say which is which.",
 		...(d.hire_fee ? [`Hiring adds ${eur(d.hire_fee.per_hire)} for each person who starts${d.hire_fee.if_all_roles_fill ? `, so ${eur(d.hire_fee.if_all_roles_fill)} if all the open roles fill` : ""}. It is not in the totals.`] : []),
 	];

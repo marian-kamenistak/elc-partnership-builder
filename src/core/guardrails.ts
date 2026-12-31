@@ -8,7 +8,7 @@
  * Figures: partners-per-year and the discount come from the catalog/data-points registry —
  * never restate a number here that those files do not carry.
  */
-import { aiDiscount, creditPresetIds, meta, presetById } from "./catalog";
+import { aiDiscount, creditPresetIds, CROWNS_RULE, meta, presetById } from "./catalog";
 
 /**
  * Which cart the terms are riding on.
@@ -29,7 +29,7 @@ export function guardrailLines(scope: GuardrailScope = "membership"): string[] {
 	const d = aiDiscount();
 	const membershipOnly = scope === "membership";
 	return [
-		`All prices are fixed, in EUR, VAT excluded.`,
+		`All prices are fixed, in EUR, VAT excluded. ${CROWNS_RULE}`,
 		...(membershipOnly
 			? [
 					`Category exclusivity is first-come: one partner per category per year, 8 categories.`,

@@ -13,7 +13,7 @@
  */
 import { ELC_FACTS, SITE, andJoin } from "../content";
 import type { buildBusinessCase } from "./businesscase";
-import { aiDiscount, customizeNextTool, eur, isCreditPreset, meta, presetById, type OneOffQuote } from "./catalog";
+import { aiDiscount, CROWNS_RULE, customizeNextTool, eur, isCreditPreset, meta, presetById, type OneOffQuote } from "./catalog";
 import type { fitToBudget } from "./fit";
 import { guardrailLines, type GuardrailScope } from "./guardrails";
 import type { JourneyResult } from "./journey";
@@ -31,7 +31,7 @@ import type { SeatPrice } from "./seats";
  */
 export function termsBrief(scope: GuardrailScope, presetId?: string): string {
 	const d = aiDiscount();
-	const parts: string[] = ["Prices are fixed, in EUR, excl. VAT."];
+	const parts: string[] = ["Prices are fixed, in EUR, excl. VAT.", CROWNS_RULE];
 	if (scope === "oneoff") {
 		const o = meta.oneoff;
 		if (o) {

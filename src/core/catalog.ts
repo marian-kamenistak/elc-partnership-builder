@@ -166,8 +166,11 @@ export type Offer = {
 	url: string;
 };
 export type HomeGoal = { id: string; en: string; situations: string[]; pick: string; cards: { id: string; title?: string }[]; more: string[] };
-const offering = (raw as unknown as { offering: { situations: { id: string; goal: string; en: string }[]; home: HomeGoal[]; offers: Offer[] } }).offering;
+const offering = (raw as unknown as { offering: { czk_per_eur: number; situations: { id: string; goal: string; en: string }[]; home: HomeGoal[]; offers: Offer[] } }).offering;
 export const offeringSituations = offering.situations;
+/** The one fixed rate of ELC (catalog.yaml offering.rates.CZK): a buyer in Czechia is quoted, invoiced and charged in crowns at it. */
+export const CZK_PER_EUR = offering.czk_per_eur;
+export const CROWNS_RULE = `For a buyer in Czechia, or when you answer in Czech, give each price in CZK at the fixed rate of ${offering.czk_per_eur} CZK for 1 EUR (EUR 990 is 24 750 Kč): the invoice and the card payment are in CZK at that rate.`;
 export const homeGoals = offering.home;
 export const offerById = (id: string): Offer => {
 	const o = offering.offers.find((x) => x.id === id);
