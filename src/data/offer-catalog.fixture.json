@@ -3241,6 +3241,225 @@
         "cs": "Ať to můj AI agent vyřídí sám."
       }
     ],
+    "home": [
+      {
+        "id": "meet",
+        "audience": "individual",
+        "en": "Meet people like me",
+        "cs": "Potkat lidi, jako jsem já",
+        "situations": [
+          "peers",
+          "conference-you"
+        ],
+        "pick": "member-plus",
+        "cards": [
+          {
+            "id": "membership"
+          },
+          {
+            "id": "member-plus"
+          },
+          {
+            "id": "conference-pass"
+          }
+        ],
+        "more": [
+          "conference-speak",
+          "ambassador"
+        ]
+      },
+      {
+        "id": "solve",
+        "audience": "individual",
+        "en": "Solve a problem now",
+        "cs": "Vyřešit problém hned",
+        "situations": [
+          "skill",
+          "sparring"
+        ],
+        "pick": "ai-coach",
+        "cards": [
+          {
+            "id": "toolkit"
+          },
+          {
+            "id": "ai-coach"
+          },
+          {
+            "id": "mentoring-session"
+          }
+        ],
+        "more": [
+          "mentoring-sparring",
+          "ai-workshops-you"
+        ]
+      },
+      {
+        "id": "step-up",
+        "audience": "individual",
+        "en": "Step up in my role",
+        "cs": "Posunout se v roli",
+        "situations": [
+          "new-role",
+          "found"
+        ],
+        "pick": "circle",
+        "cards": [
+          {
+            "id": "career-path"
+          },
+          {
+            "id": "course"
+          },
+          {
+            "id": "circle"
+          },
+          {
+            "id": "mentoring-quarter"
+          }
+        ],
+        "more": [
+          "circle-talents"
+        ]
+      },
+      {
+        "id": "grow",
+        "audience": "company",
+        "en": "Grow our people",
+        "cs": "Rozvíjet naše lidi",
+        "situations": [
+          "grow",
+          "engineers"
+        ],
+        "pick": "inhouse-workshop",
+        "cards": [
+          {
+            "id": "membership-company"
+          },
+          {
+            "id": "circle-seats"
+          },
+          {
+            "id": "inhouse-workshop"
+          },
+          {
+            "id": "education"
+          }
+        ],
+        "more": [
+          "member-plus-company",
+          "ai-coach-company",
+          "course",
+          "builders",
+          "mentoring-team",
+          "ai-masters",
+          "mentor-in-residence",
+          "ai-workshops-team"
+        ]
+      },
+      {
+        "id": "hire",
+        "audience": "company",
+        "en": "Hire top talent",
+        "cs": "Najmout špičkové lidi",
+        "situations": [
+          "hire"
+        ],
+        "pick": "hiring-quarter",
+        "cards": [
+          {
+            "id": "coffee-direct"
+          },
+          {
+            "id": "hiring-quarter"
+          },
+          {
+            "id": "talent-reach"
+          }
+        ],
+        "more": [
+          "job-listing",
+          "talent-dinner"
+        ]
+      },
+      {
+        "id": "known",
+        "audience": "company",
+        "en": "Get known",
+        "cs": "Dostat se do povědomí",
+        "situations": [
+          "visible",
+          "buyers",
+          "conference"
+        ],
+        "pick": "conference-pioneer",
+        "cards": [
+          {
+            "id": "conference-speak"
+          },
+          {
+            "id": "meetup-hosted"
+          },
+          {
+            "id": "conference-pioneer"
+          },
+          {
+            "id": "visibility",
+            "title": "Known by engineers, or by your buyers, for a year",
+            "title_cs": "Rok na očích inženýrů nebo zákazníků",
+            "text": "A yearly partnership. Visibility makes engineers want to work for you. Product, €20,000, puts your product in front of engineering leaders.",
+            "text_cs": "Roční partnerství. Díky Visibility budou inženýři chtít pracovat u vás. Product za 20 000 € ukáže váš produkt engineering leaderům.",
+            "url": "https://www.engineeringleaders.io/partner/",
+            "url_cs": "https://www.engineeringleaders.io/cs/partner/",
+            "from": true
+          }
+        ],
+        "more": [
+          "conference-pass",
+          "speaker-programme",
+          "podcast",
+          "dinner",
+          "survey",
+          "newsletter",
+          "speaker-preparation",
+          "conference-navigator",
+          "product",
+          "conference-luminary"
+        ]
+      },
+      {
+        "id": "ai",
+        "audience": "company",
+        "en": "Get AI adopted",
+        "cs": "Rozjet AI v týmech",
+        "situations": [
+          "ai"
+        ],
+        "pick": "ai-workshops",
+        "cards": [
+          {
+            "id": "ai-levels"
+          },
+          {
+            "id": "ai-check"
+          },
+          {
+            "id": "ai-workshops"
+          },
+          {
+            "id": "ai-adoption"
+          }
+        ],
+        "more": [
+          "mentoring-session",
+          "advisory-day",
+          "sap-workshop",
+          "ai-managers",
+          "fractional-cto",
+          "executive-ai"
+        ]
+      }
+    ],
     "offers": [
       {
         "id": "membership",
@@ -3320,6 +3539,47 @@
         },
         "url": "https://www.engineeringleaders.io/toolkit/",
         "url_cs": "https://www.engineeringleaders.io/toolkit/",
+        "stripe": []
+      },
+      {
+        "id": "career-path",
+        "name": "Career Path",
+        "name_cs": "Career Path",
+        "title": "Your next 6 months as a manager, planned",
+        "title_cs": "Váš plán na příštích 6 měsíců v roli manažera",
+        "tags": [
+          "10 minutes"
+        ],
+        "tags_cs": [
+          "10 minut"
+        ],
+        "categories": [
+          "tool"
+        ],
+        "tier": "free",
+        "pays_eur": 0,
+        "price": {
+          "amount": "€0",
+          "unit": ""
+        },
+        "price_cs": {
+          "amount": "0 €",
+          "unit": ""
+        },
+        "goals": [
+          "leader"
+        ],
+        "situations": [
+          "new-role"
+        ],
+        "text": {
+          "leader": "Career Path, a free tool for engineering managers. Answer 7 questions, get your path and a 6-month plan with one proof a month."
+        },
+        "text_cs": {
+          "leader": "Career Path, nástroj zdarma pro engineering managery. Odpovíte na 7 otázek a dostanete svou cestu a plán na 6 měsíců, s jedním důkazem za měsíc. V angličtině."
+        },
+        "url": "https://www.engineeringleaders.io/toolkit/career-path/",
+        "url_cs": "https://www.engineeringleaders.io/toolkit/career-path/",
         "stripe": []
       },
       {
@@ -3492,6 +3752,43 @@
         },
         "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
         "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
+        "stripe": []
+      },
+      {
+        "id": "ai-levels",
+        "name": "5 Levels of AI Adoption",
+        "name_cs": "5 úrovní adopce AI",
+        "title": "See which level of AI adoption your teams are on",
+        "title_cs": "Zjistěte, na jaké úrovni adopce AI jsou vaše týmy",
+        "tags": [],
+        "tags_cs": [],
+        "categories": [
+          "tool"
+        ],
+        "tier": "free",
+        "pays_eur": 0,
+        "price": {
+          "amount": "€0",
+          "unit": ""
+        },
+        "price_cs": {
+          "amount": "0 €",
+          "unit": ""
+        },
+        "goals": [
+          "ai"
+        ],
+        "situations": [
+          "ai"
+        ],
+        "text": {
+          "ai": "The 5 Levels of AI Adoption, free to read: what each level requires and the KPIs that prove you are there."
+        },
+        "text_cs": {
+          "ai": "5 úrovní adopce AI, zdarma k přečtení: co která úroveň vyžaduje a jaká KPI dokazují, že na ní jste."
+        },
+        "url": "https://www.engineeringleaders.io/ai-adoption/levels/",
+        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/levels/",
         "stripe": []
       },
       {
@@ -4633,11 +4930,11 @@
         "pays_eur": 2970,
         "price": {
           "amount": "€990",
-          "unit": "a seat, from 3 seats"
+          "unit": "a seat, €2,970 for 3 seats"
         },
         "price_cs": {
           "amount": "990 €",
-          "unit": "za místo, od 3 míst"
+          "unit": "za místo, 2 970 € za 3 místa"
         },
         "goals": [
           "grow"

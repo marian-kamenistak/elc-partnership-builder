@@ -3,8 +3,8 @@
  * it, and one composed package across all their problems (2026-12-28, Marian: "situate it the way
  * it finds the problems, and offers solutions, and builds the full package").
  *
- * The situations of catalog.yaml `offering`, which the home-page wizard (elc-web ProblemPicker.astro)
- * and the offering map show: change both together, test/diagnose.test.ts fails when they differ. Everything is deterministic; the connecting model only
+ * The situations of catalog.yaml `offering`, which the offering map shows and the home-page wizard groups
+ * into 7 goals (`offering.home`): change both together, test/diagnose.test.ts fails when they differ. Everything is deterministic; the connecting model only
  * talks. Text that matches no problem returns the list, never a guess.
  */
 import { SITE } from "../content";

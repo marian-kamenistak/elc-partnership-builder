@@ -151,7 +151,7 @@ export const conferencePrice = (id: string): number => {
 	if (price === undefined) throw new Error(`catalog has no conference price for ${id}`);
 	return price;
 };
-/** The wizard's situations (catalog.yaml `offering`), for the check that diagnose.ts asks about the same ones. */
+/** The situations of catalog.yaml `offering`, for the check that diagnose.ts asks about the same ones. */
 export const offeringSituations = (raw as unknown as { offering: { situations: { id: string; goal: string; en: string }[] } }).offering.situations;
 
 export const presets: Preset[] = catalog.presets.filter((p) => PRESET_IDS.includes(p.id));

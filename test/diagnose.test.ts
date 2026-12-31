@@ -37,7 +37,7 @@ describe("finding the problem", () => {
 	];
 	for (const [text, id] of cases) it(`"${text}" → ${id}`, () => expect(first(text)[0]).toBe(id));
 
-	it("asks about the same situations as the home-page wizard and the offering map", () => {
+	it("asks about the same situations as the offering map", () => {
 		const wizard = offeringSituations.filter((s) => s.goal !== "agents").map((s) => `${s.id}: ${s.en}`);
 		expect(PROBLEMS.map((p) => `${p.id}: ${p.says}`).sort()).toEqual(wizard.sort());
 	});
