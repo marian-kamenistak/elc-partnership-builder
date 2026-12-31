@@ -3290,7 +3290,6 @@
           }
         ],
         "more": [
-          "mentoring-sparring",
           "ai-workshops-you"
         ]
       },
@@ -3452,10 +3451,9 @@
         ],
         "more": [
           "mentoring-session",
-          "advisory-day",
+          "fractional-cto",
           "sap-workshop",
           "ai-managers",
-          "fractional-cto",
           "executive-ai"
         ]
       }
@@ -4381,53 +4379,6 @@
         "stripe": []
       },
       {
-        "id": "mentoring-sparring",
-        "name": "Sparring partner",
-        "name_cs": "Sparring partner",
-        "title": "A senior sparring partner on call",
-        "title_cs": "Zkušený sparing partner na telefonu",
-        "tags": [
-          "Monthly"
-        ],
-        "tags_cs": [
-          "Měsíčně"
-        ],
-        "categories": [
-          "mentoring",
-          "subscription"
-        ],
-        "tier": "lof",
-        "pays_eur": 790,
-        "price": {
-          "amount": "€790",
-          "unit": "a month"
-        },
-        "price_cs": {
-          "amount": "790 €",
-          "unit": "měsíčně"
-        },
-        "goals": [
-          "leader"
-        ],
-        "situations": [
-          "sparring"
-        ],
-        "text": {
-          "leader": "For CTOs and heads of engineering. 2 sessions a month with Marian, and phone or WhatsApp between them."
-        },
-        "text_cs": {
-          "leader": "Pro CTO a heads of engineering. 2 sezení měsíčně s Marianem, mezi nimi telefon nebo WhatsApp."
-        },
-        "url": "https://www.marian.coach/pricing/",
-        "url_cs": "https://www.marian.coach/cs/cenik/",
-        "stripe": [
-          {
-            "id": "mc-sparring",
-            "url": "https://buy.stripe.com/aFa6oH3vlaxz3fMe3td3i05"
-          }
-        ]
-      },
-      {
         "id": "circle",
         "name": "ELC Accelerator",
         "name_cs": "ELC Accelerator",
@@ -4669,17 +4620,17 @@
         "stripe": []
       },
       {
-        "id": "advisory-day",
-        "name": "Advisory day",
-        "name_cs": "Den fractional CTO",
-        "title": "A CTO for a day",
-        "title_cs": "CTO na jeden den",
+        "id": "fractional-cto",
+        "name": "Fractional CTO",
+        "name_cs": "Fractional CTO",
+        "title": "A CTO for a day, or one day a week",
+        "title_cs": "CTO na jeden den, nebo jeden den v týdnu",
         "tags": [
-          "1 day",
+          "1 day or a quarter",
           "35+ engagements"
         ],
         "tags_cs": [
-          "1 den",
+          "1 den nebo čtvrtletí",
           "35+ spoluprací"
         ],
         "categories": [
@@ -4688,11 +4639,11 @@
         "tier": "mid",
         "pays_eur": 1200,
         "price": {
-          "amount": "€1,200",
+          "amount": "from €1,200",
           "unit": "a day"
         },
         "price_cs": {
-          "amount": "1 200 €",
+          "amount": "od 1 200 €",
           "unit": "za den"
         },
         "goals": [
@@ -4702,10 +4653,10 @@
           "ai"
         ],
         "text": {
-          "ai": "Fractional CTO on demand, booked day by day, for one decision or one review."
+          "ai": "Fractional CTO: Marian for one day and one decision, or one day a week for a quarter, €12,000, to run the plan with your leaders."
         },
         "text_cs": {
-          "ai": "Fractional CTO na zavolání, den po dni, na jedno rozhodnutí nebo jednu revizi."
+          "ai": "Fractional CTO: Marian na jeden den a jedno rozhodnutí, nebo jeden den v týdnu po celé čtvrtletí za 12 000 €, aby vedl plán s vašimi lídry."
         },
         "url": "https://www.marian.coach/fractional-cto/",
         "url_cs": "https://www.marian.coach/cs/fractional-cto/",
@@ -4726,7 +4677,8 @@
           "360+ lídrů v mentoringu"
         ],
         "categories": [
-          "mentoring"
+          "mentoring",
+          "subscription"
         ],
         "tier": "mid",
         "pays_eur": 1975,
@@ -4748,11 +4700,11 @@
           "found"
         ],
         "text": {
-          "leader": "Mentoring for leaders with one clear goal. 6 sessions with Marian, AI Coach included.",
+          "leader": "Mentoring with Marian for one clear goal: 6 sessions, AI Coach included. Or a sparring partner on call: 2 sessions for €790 a month.",
           "market-value": "6 sessions with Marian on your next role and your pay."
         },
         "text_cs": {
-          "leader": "Mentoring pro lídry s jedním jasným cílem. 6 sezení s Marianem, AI Coach v ceně.",
+          "leader": "Mentoring s Marianem pro jeden jasný cíl: 6 sezení, AI Coach v ceně. Nebo sparing partner na telefonu: 2 sezení za 790 € měsíčně.",
           "market-value": "6 lekcí s Marianem o vaší další roli a vašem platu."
         },
         "url": "https://www.marian.coach/pricing/",
@@ -4761,6 +4713,10 @@
           {
             "id": "mc-first-quarter",
             "url": "https://buy.stripe.com/fZufZhe9Z357g2y5wXd3i03"
+          },
+          {
+            "id": "mc-sparring",
+            "url": "https://buy.stripe.com/aFa6oH3vlaxz3fMe3td3i05"
           }
         ]
       },
@@ -5602,49 +5558,6 @@
         },
         "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/",
         "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/",
-        "stripe": []
-      },
-      {
-        "id": "fractional-cto",
-        "name": "Fractional CTO",
-        "name_cs": "Fractional CTO",
-        "title": "Fractional CTO: one day a week until the number moves",
-        "title_cs": "Fractional CTO: jeden den v týdnu, dokud se číslo nepohne",
-        "tags": [
-          "Quarterly",
-          "35+ engagements"
-        ],
-        "tags_cs": [
-          "Po kvartálech",
-          "35+ spoluprací"
-        ],
-        "categories": [
-          "fractional"
-        ],
-        "tier": "high",
-        "pays_eur": 12000,
-        "price": {
-          "amount": "€12,000",
-          "unit": "a quarter, one day a week"
-        },
-        "price_cs": {
-          "amount": "12 000 €",
-          "unit": "za čtvrtletí, jeden den v týdnu"
-        },
-        "goals": [
-          "ai"
-        ],
-        "situations": [
-          "ai"
-        ],
-        "text": {
-          "ai": "Marian runs the plan with your leaders, a quarter at a time. €1,000 a day."
-        },
-        "text_cs": {
-          "ai": "Marian vede plán s vašimi lídry, kvartál po kvartálu. 1 000 € za den."
-        },
-        "url": "https://www.marian.coach/fractional-cto/",
-        "url_cs": "https://www.marian.coach/cs/fractional-cto/",
         "stripe": []
       },
       {
