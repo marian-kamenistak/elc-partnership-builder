@@ -4268,8 +4268,8 @@
         "text_cs": {
           "grow": "Živý AI kouč 1:1 v kteroukoli hodinu, v Claude, ChatGPT nebo prohlížeči. Jedna platba ročně."
         },
-        "url": "https://www.engineeringleaders.io/partner/membership/team-seats/#pay",
-        "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/#pay",
+        "url": "https://www.engineeringleaders.io/partner/membership/team-seats/#pay-ai-coach",
+        "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/#pay-ai-coach",
         "stripe": [
           {
             "id": "ai-coach-12m",
@@ -4469,6 +4469,7 @@
         "categories": [
           "circle"
         ],
+        "rgb": "239 221 201",
         "tier": "lof",
         "pays_eur": 990,
         "charge": {
@@ -4500,8 +4501,8 @@
         "text_cs": {
           "leader": "ELC Accelerator, peer group pro CTO, heads of engineering a engineering managery. 12 lidí, 12 týdnů."
         },
-        "url": "https://www.engineeringleaders.io/peer-groups/#pick",
-        "url_cs": "https://www.engineeringleaders.io/peer-groups/#pick",
+        "url": "https://www.engineeringleaders.io/peer-groups/",
+        "url_cs": "https://www.engineeringleaders.io/cs/peer-groups/",
         "stripe": [
           {
             "id": "peer-moms",
@@ -4534,6 +4535,7 @@
         "categories": [
           "circle"
         ],
+        "rgb": "242 178 52",
         "tier": "lof",
         "pays_eur": 990,
         "charge": {
@@ -4590,6 +4592,7 @@
         "categories": [
           "circle"
         ],
+        "rgb": "108 140 255",
         "tier": "lof",
         "pays_eur": 990,
         "charge": {
@@ -5381,8 +5384,8 @@
         "text_cs": {
           "new-city": "Launch Audit: kontrola připravenosti a plán na 90 dní."
         },
-        "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
-        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
+        "url": "https://www.engineeringleaders.io/for-companies/community-launch/#launch-audit",
+        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/#launch-audit",
         "stripe": []
       },
       {
@@ -5483,8 +5486,8 @@
         "text_cs": {
           "hire": "Talent Dinner: jeden večer, jeden stůl lidí, které chcete najmout."
         },
-        "url": "https://www.engineeringleaders.io/reach/#dinner",
-        "url_cs": "https://www.engineeringleaders.io/cs/reach/#dinner",
+        "url": "https://www.engineeringleaders.io/hire-engineers-czech-republic/#dinner",
+        "url_cs": "https://www.engineeringleaders.io/cs/hire-engineers-czech-republic/#dinner",
         "stripe": []
       },
       {
@@ -6195,8 +6198,8 @@
         "text_cs": {
           "ai": "AI adoption engagement: inženýr u vás s vašimi týmy na jeden kvartál."
         },
-        "url": "https://www.engineeringleaders.io/ai-adoption/#level-4",
-        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/#level-4",
+        "url": "https://www.engineeringleaders.io/ai-adoption/",
+        "url_cs": "https://www.engineeringleaders.io/cs/ai-adoption/",
         "stripe": []
       },
       {
@@ -6400,8 +6403,8 @@
         "text_cs": {
           "new-city": "Launch + Run: šest meetupů za rok, kvartální report a město držené pro vás."
         },
-        "url": "https://www.engineeringleaders.io/for-companies/community-launch/",
-        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/",
+        "url": "https://www.engineeringleaders.io/for-companies/community-launch/#launch-run",
+        "url_cs": "https://www.engineeringleaders.io/cs/for-companies/community-launch/#launch-run",
         "stripe": []
       }
     ]
