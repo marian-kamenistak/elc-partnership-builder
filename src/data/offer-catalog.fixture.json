@@ -3419,8 +3419,8 @@
         "id": "membership",
         "name": "Free membership",
         "name_cs": "Členství zdarma",
-        "title": "Join 3,979 peers in engineering leadership",
-        "title_cs": "Přidejte se k 3 979 kolegům z engineering leadershipu",
+        "title": "Attend ELC Meetups",
+        "title_cs": "Přijďte na ELC meetupy",
         "tags": [
           "40+ meetups held"
         ],
@@ -3456,10 +3456,10 @@
           "peers"
         ],
         "text": {
-          "leader": "Free, for CTOs, engineering managers and tech leads. Learn from peers at monthly meetups, in the Leaders' Brief, on Slack and in talk recordings."
+          "leader": "Free, for CTOs, engineering managers and tech leads."
         },
         "text_cs": {
-          "leader": "Zdarma, pro CTO, engineering managery a tech leady. Učte se od kolegů na měsíčních meetupech, v newsletteru Leaders' Brief, na Slacku a ze záznamů přednášek."
+          "leader": "Zdarma, pro CTO, engineering managery a tech leady."
         },
         "url": "https://www.engineeringleaders.io/join/",
         "url_cs": "https://www.engineeringleaders.io/cs/join/",
@@ -4006,8 +4006,8 @@
         "id": "member-plus",
         "name": "Priority Membership",
         "name_cs": "Priority Membership",
-        "title": "Secure your seat at the full ELC meetups",
-        "title_cs": "Zajistěte si místo na plných meetupech ELC",
+        "title": "Priority Membership",
+        "title_cs": "Priority Membership",
         "tags": [
           "Monthly",
           "40+ meetups held"
@@ -4044,10 +4044,10 @@
           "peers"
         ],
         "text": {
-          "leader": "Priority Membership. Our meetups are free, educational and full: 120+ people register for each one. You get a priority seat and the first wave of invitations, plus the knowledge base, newsletters and Slack channels for your role."
+          "leader": "Our monthly meetups are super-educational and full. Secure your seat: 120+ people register for each one. You get a priority seat, plus access to the ELC knowledge base, newsletters and Slack channels tailored for your role."
         },
         "text_cs": {
-          "leader": "Priority Membership. Naše meetupy jsou zdarma, kvalitní a plné: na jeden se registruje 120+ lidí. Máte přednostní místo a první vlnu pozvánek, k tomu knowledge base, newslettery a kanály ve Slacku pro vaši roli."
+          "leader": "Na našich měsíčních meetupech se hodně naučíte a bývá plno. Zajistěte si místo: na jeden se registruje 120+ lidí. Máte přednostní místo, k tomu přístup do ELC knowledge base, newslettery a kanály ve Slacku na míru vaší roli."
         },
         "url": "https://www.engineeringleaders.io/members/#plus",
         "url_cs": "https://www.engineeringleaders.io/cs/members/#plus",
@@ -4169,8 +4169,8 @@
         "id": "member-plus-company",
         "name": "Priority Membership",
         "name_cs": "Priority Membership",
-        "title": "Secure seats for your people at the full ELC meetups",
-        "title_cs": "Zajistěte svým lidem místa na plných meetupech ELC",
+        "title": "Priority Membership for your team",
+        "title_cs": "Priority Membership pro váš tým",
         "tags": [
           "12 months",
           "40+ meetups held"
@@ -4207,10 +4207,10 @@
           "grow"
         ],
         "text": {
-          "grow": "Priority Membership for each person you name: a priority seat, the first wave of invitations, the knowledge base and Slack channels per role. One payment a year."
+          "grow": "Our monthly meetups are super-educational and full. Secure seats for your people: 120+ people register for each one. Each person you name gets a priority seat, plus access to the ELC knowledge base, newsletters and Slack channels tailored for their role. One payment a year."
         },
         "text_cs": {
-          "grow": "Priority Membership pro lidi, které jmenujete: přednostní místo, první vlna pozvánek, knowledge base a kanály ve Slacku podle role. Jedna platba ročně."
+          "grow": "Na našich měsíčních meetupech se hodně naučíte a bývá plno. Zajistěte svým lidem místo: na jeden se registruje 120+ lidí. Kdo je na vašem seznamu, má přednostní místo, k tomu přístup do ELC knowledge base, newslettery a kanály ve Slacku na míru své roli. Jedna platba ročně."
         },
         "url": "https://www.engineeringleaders.io/partner/membership/team-seats/",
         "url_cs": "https://www.engineeringleaders.io/cs/partner/membership/team-seats/",
