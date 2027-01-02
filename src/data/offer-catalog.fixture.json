@@ -797,7 +797,7 @@
       "notes": "[redacted for the public repo — internal pricing rationale, not published]",
       "name_by_tier": {
         "visibility": "2 ELC meetups with your speakers",
-        "pilot-meetup": "Turn your office into a magnet for senior engineering leaders: {elc_community.meetup_attendees} attendees, your speaker on stage. You host and cater, ELC runs the night"
+        "pilot-meetup": "Turn your office into a magnet for senior engineering leaders: 100+ attendees, your speaker on stage. You host and cater, ELC runs the night"
       },
       "tiers": {
         "pilot-meetup": {
@@ -2930,9 +2930,11 @@
       "name": "ELC Conference pass",
       "value": "One day in Prague on 22 April 2027: main-stage talks, hands-on workshops and 1:1 mentoring. 15% off from 4 passes in one order, 25% off from 10. Rate the day below 4 out of 5, tell us why in one sentence, and the ticket money comes back.",
       "price": 395,
+      "price_czk": 9875,
       "next_price": {
         "from": "2027-03-12",
-        "price": 519
+        "price": 519,
+        "price_czk": 12973
       },
       "unit": "per_pass",
       "status": "live",
