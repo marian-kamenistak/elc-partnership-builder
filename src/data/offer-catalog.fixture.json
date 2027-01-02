@@ -3276,6 +3276,7 @@
           }
         ],
         "more": [
+          "circle-heads",
           "circle-talents"
         ]
       },
@@ -4519,6 +4520,62 @@
         ]
       },
       {
+        "id": "circle-heads",
+        "name": "12 Angry Heads",
+        "name_cs": "12 Angry Heads",
+        "title": "Heads of engineering: to the next level in 2 hours a week",
+        "title_cs": "Heads of Engineering: o úroveň výš za 2 hodiny týdně",
+        "tags": [
+          "12 weeks",
+          "Run #3"
+        ],
+        "tags_cs": [
+          "12 týdnů",
+          "3. běh"
+        ],
+        "categories": [
+          "circle"
+        ],
+        "tier": "lof",
+        "pays_eur": 990,
+        "charge": {
+          "amount": 990,
+          "currency": "EUR"
+        },
+        "charge_cs": {
+          "amount": 24750,
+          "currency": "CZK"
+        },
+        "price": {
+          "amount": "€990",
+          "unit": "a run"
+        },
+        "price_cs": {
+          "amount": "24 750 Kč",
+          "unit": "za běh"
+        },
+        "goals": [
+          "leader"
+        ],
+        "situations": [
+          "new-role"
+        ],
+        "text": {
+          "leader": "12 Angry Heads, a peer group for managers of managers: heads, directors and VPs of engineering. 12 people, 12 weeks."
+        },
+        "text_cs": {
+          "leader": "12 Angry Heads, peer group pro manažery manažerů: heads, directors a VP of Engineering. 12 lidí, 12 týdnů."
+        },
+        "url": "https://www.engineeringleaders.io/peer-groups/managers-of-managers/",
+        "url_cs": "https://www.engineeringleaders.io/cs/peer-groups/managers-of-managers/",
+        "stripe": [
+          {
+            "id": "peer-moms",
+            "url": "https://buy.stripe.com/6oUbJ0ej30H67GQcHw87K0q"
+          }
+        ]
+      },
+      {
         "id": "circle-talents",
         "name": "12 Angry Talents",
         "name_cs": "12 Angry Talents",
@@ -5625,20 +5682,16 @@
           "unit": "za 2 dny"
         },
         "goals": [
-          "grow",
-          "engineers"
+          "grow"
         ],
         "situations": [
-          "grow",
-          "engineers"
+          "grow"
         ],
         "text": {
-          "grow": "In-house leadership workshop at your office, your team only, up to 12 people. Rated below 9 of 10, you do not pay.",
-          "engineers": "We come to your office and train your team only: up to 12 engineers, on your own codebase."
+          "grow": "In-house leadership workshop at your office, your team only, up to 12 people. Rated below 9 of 10, you do not pay."
         },
         "text_cs": {
-          "grow": "In-house leadership workshop u vás, jen váš tým, do 12 lidí. Při hodnocení pod 9 z 10 neplatíte.",
-          "engineers": "Přijedeme k vám a školíme jen váš tým: až 12 inženýrů, nad vaším kódem."
+          "grow": "In-house leadership workshop u vás, jen váš tým, do 12 lidí. Při hodnocení pod 9 z 10 neplatíte."
         },
         "url": "https://www.engineeringleaders.io/for-companies/#inhouse-workshop",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/#inhouse-workshop",
