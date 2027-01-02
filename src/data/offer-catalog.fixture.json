@@ -2418,7 +2418,7 @@
     {
       "id": "edu-inhouse-workshop",
       "name": "In-house workshop, 2 days",
-      "value": "Two days at your office for up to 12 of your managers or engineers, built on the Academy curriculum for your situation. EUR 2,048 a day. Rated below 9 of 10 on site, you do not pay.",
+      "value": "Two days for up to 12 of your managers or engineers, built on the Academy curriculum for your situation. EUR 2,048 a day. Where it runs we agree after the intro call. Rated below 9 of 10 on site, you do not pay.",
       "category": "addon-development",
       "interests": [
         "talent"
@@ -5688,10 +5688,10 @@
           "grow"
         ],
         "text": {
-          "grow": "In-house leadership workshop at your office, your team only, up to 12 people. Rated below 9 of 10, you do not pay."
+          "grow": "In-house leadership workshop, your team only, up to 12 people. Where it runs we agree after the intro call. Rated below 9 of 10, you do not pay."
         },
         "text_cs": {
-          "grow": "In-house leadership workshop u vás, jen váš tým, do 12 lidí. Při hodnocení pod 9 z 10 neplatíte."
+          "grow": "In-house leadership workshop, jen váš tým, do 12 lidí. Kde proběhne, domluvíme po úvodním callu. Při hodnocení pod 9 z 10 neplatíte."
         },
         "url": "https://www.engineeringleaders.io/for-companies/in-house-leadership-workshop/",
         "url_cs": "https://www.engineeringleaders.io/cs/for-companies/in-house-leadership-workshop/",

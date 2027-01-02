@@ -168,7 +168,7 @@ export const PROBLEMS: Problem[] = [
 			seatStep("starter", "Each engineer gets a place in 12 Angry Builders, the accelerator for product builders who ship with AI and do not manage a team.", "for one run"),
 			offerStep("ai-workshops", "Six live workshops for senior and staff engineers on their own work."),
 			{
-				...linkStep("inhouse-workshop", "In-house workshop", "Two days at your office for up to 12 people, your team only.", "/for-companies/in-house-leadership-workshop/", INHOUSE_WORKSHOP, "for 2 days"),
+				...linkStep("inhouse-workshop", "In-house workshop", "Two days for up to 12 people, your team only.", "/for-companies/in-house-leadership-workshop/", INHOUSE_WORKSHOP, "for 2 days"),
 				amount: (c) => INHOUSE_WORKSHOP * Math.ceil((c.people ?? 1) / 12),
 				note: (c) => `${(c.people ?? 1) > 12 ? `${Math.ceil(c.people! / 12)} groups of up to 12; ` : ""}rated below 9 of 10, you do not pay`,
 			},
